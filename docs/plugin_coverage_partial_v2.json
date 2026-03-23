@@ -1,0 +1,157 @@
+{
+  "plugin_summary": {
+    "coingecko": {
+      "templates": [
+        "coingecko_price"
+      ],
+      "count": 1,
+      "strict_success_rate": 1.0,
+      "average_score": 1.0
+    },
+    "taostats": {
+      "templates": [
+        "taostats_subnet_info"
+      ],
+      "count": 1,
+      "strict_success_rate": 1.0,
+      "average_score": 1.0
+    },
+    "hackernews": {
+      "templates": [
+        "hackernews_news_summary"
+      ],
+      "count": 1,
+      "strict_success_rate": 1.0,
+      "average_score": 1.0
+    },
+    "openmeteo": {
+      "templates": [
+        "openmeteo_comparison",
+        "openmeteo_current"
+      ],
+      "count": 2,
+      "strict_success_rate": 1.0,
+      "average_score": 1.0
+    },
+    "arxiv": {
+      "templates": [
+        "arxiv_category_comparison",
+        "arxiv_paper_info"
+      ],
+      "count": 2,
+      "strict_success_rate": 1.0,
+      "average_score": 1.0
+    },
+    "stooq": {
+      "templates": [
+        "stooq_comparison",
+        "stooq_currency",
+        "stooq_price"
+      ],
+      "count": 3,
+      "strict_success_rate": 0.0,
+      "average_score": 0.0
+    }
+  },
+  "template_summary": {
+    "coingecko_price": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 2.0,
+      "avg_wall_time": 11.299280881881714,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    },
+    "taostats_subnet_info": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 3.0,
+      "avg_wall_time": 31.925172805786133,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    },
+    "hackernews_news_summary": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 2.0,
+      "avg_wall_time": 48.795454263687134,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    },
+    "openmeteo_current": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 1.0,
+      "avg_wall_time": 4.669618129730225,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    },
+    "openmeteo_comparison": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 3.0,
+      "avg_wall_time": 17.767812252044678,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    },
+    "arxiv_paper_info": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 2.0,
+      "avg_wall_time": 6.871841192245483,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    },
+    "arxiv_category_comparison": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 3.0,
+      "avg_wall_time": 15.515106916427612,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    },
+    "stooq_price": {
+      "strict_success_rate": 0.0,
+      "average_score": 0.0,
+      "avg_steps": 2.0,
+      "avg_wall_time": 77.71118545532227,
+      "failure_taxonomy": {
+        "stooq_prefetch_timeout": 1
+      }
+    },
+    "stooq_currency": {
+      "strict_success_rate": 0.0,
+      "average_score": 0.0,
+      "avg_steps": 2.0,
+      "avg_wall_time": 59.371323585510254,
+      "failure_taxonomy": {
+        "stooq_api_data_missing": 1
+      }
+    },
+    "stooq_comparison": {
+      "strict_success_rate": 0.0,
+      "average_score": 0.0,
+      "avg_steps": 3.0,
+      "avg_wall_time": 178.79178476333618,
+      "failure_taxonomy": {
+        "stooq_prefetch_timeout": 1
+      }
+    }
+  },
+  "trainable_templates": [
+    "arxiv_category_comparison",
+    "arxiv_paper_info",
+    "coingecko_price",
+    "hackernews_news_summary",
+    "openmeteo_comparison",
+    "openmeteo_current",
+    "taostats_subnet_info"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "task": {
+    "task_id": 1,
+    "seed": 0,
+    "templates": [
+      [
+        "stooq",
+        "stooq_price"
+      ]
+    ],
+    "subtasks": [
+      {
+        "plugin_name": "stooq",
+        "template_name": "stooq_price",
+        "intent": "What is the current current price of JPMorgan Chase (JPM)?",
+        "answer_tag": "answer1",
+        "start_url": "https://stooq.com/q/?s=jpm.us",
+        "validation_info": {
+          "symbol": "jpm.us",
+          "instrument_type": "stock",
+          "instrument_name": "JPMorgan Chase (JPM)",
+          "metric": "last_price",
+          "is_percentage": false,
+          "template_name": "stooq_price"
+        },
+        "expected_steps": 5,
+        "required_domains": [],
+        "target_assets": []
+      }
+    ],
+    "combined_intent": "## Tasks to Complete\n\n1. What is the current current price of JPMorgan Chase (JPM)?\n   Answer tag: answer1\n\n\n## Output Requirements\n\nWhen you have completed all tasks, use the \"stop\" action with your answers in this JSON format:\n\n```json\n{\"answers\": {\"answer1\": \"...\"}}\n```\n\nEach answer should be a concise, direct response to the corresponding task.\n",
+    "required_domains": [],
+    "target_assets": [],
+    "num_subtasks": 1
+  },
+  "plan": {
+    "task_id": 1,
+    "subplans": [
+      {
+        "solver_name": "GenericStartUrlCanonicalSolver",
+        "plugin_name": "stooq",
+        "template_name": "stooq_price",
+        "actions": [
+          {
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=jpm.us"
+              }
+            },
+            "reason": "Visit the template start_url to trigger required GT collection.",
+            "subtask_template": "stooq_price"
+          },
+          {
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "reason": "Allow the target page to settle before final answer synthesis.",
+            "subtask_template": "stooq_price"
+          }
+        ],
+        "stop_condition": "Stop after canonical page visit and validator-backed answer synthesis.",
+        "fallback": [],
+        "metadata": {
+          "start_url": "https://stooq.com/q/?s=jpm.us",
+          "wait_ms": 250
+        }
+      }
+    ],
+    "actions": [
+      {
+        "action": {
+          "action_type": "goto",
+          "params": {
+            "url": "https://stooq.com/q/?s=jpm.us"
+          }
+        },
+        "reason": "Visit the template start_url to trigger required GT collection.",
+        "subtask_template": "stooq_price"
+      },
+      {
+        "action": {
+          "action_type": "wait",
+          "params": {
+            "ms": 250
+          }
+        },
+        "reason": "Allow the target page to settle before final answer synthesis.",
+        "subtask_template": "stooq_price"
+      }
+    ],
+    "metadata": {
+      "planner": "domain_aware_v1",
+      "domains": [
+        "stooq.com"
+      ],
+      "deduped_gotos": 1
+    }
+  }
+}

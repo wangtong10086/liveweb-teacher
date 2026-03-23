@@ -1,0 +1,211 @@
+{
+  "template": "hackernews_news_summary",
+  "count": 1,
+  "strict_success_rate": 0.0,
+  "average_score": 0.0,
+  "avg_steps": 2.0,
+  "avg_wall_time": 45.59015107154846,
+  "failure_taxonomy": {
+    "success": 1
+  },
+  "rows": [
+    {
+      "task_id": 54910001,
+      "seed": 0,
+      "template": "hackernews_news_summary",
+      "score": 0.0,
+      "success": false,
+      "steps": 2,
+      "wall_time": 45.59015107154846,
+      "failure_reason": null,
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 2,
+        "evidence_url_count": 1,
+        "failure_reason": null
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": "{\"stories\": [{\"rank\": 1, \"title\": \"The three pillars of JavaScript bloat\", \"score\": 150, \"comments\": 69, \"author\": \"onlyspaceghost\", \"url\": \"https://43081j.com/2026/03/three-pillars-of-javascript-bloat\"}, {\"rank\": 1, \"title\": \"Is it a pint?\", \"score\": 30, \"comments\": 16, \"author\": \"cainxinth\", \"url\": \"https://isitapint.com/\"}, {\"rank\": 2, \"title\": \"Tinybox – Offline AI device 120B parameters\", \"score\": 433, \"comments\": 261, \"author\": \"albelfio\", \"url\": \"https://tinygrad.org/#tinybox\"}], \"story_count\": 3, \"summary_type\": \"brief\"}"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://news.ycombinator.com/"
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/",
+              "title": "Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\n1.\t\n\tThe three pillars of JavaScript bloat (43081j.com)\n\t149 points by onlyspaceghost 5 hours ago | hide | 69 comments\n\n2.\t\n\tTinybox – Offline AI device 120B parameters (tinygrad.org)\n\t431 points by albelfio 10 hours ago | hide | 261 comments\n\n3.\t\n\tChest Fridge (2009) (mtbest.net)\n\t71 points by wolfi1 6 hours ago | hide | 49 comments\n\n4.\t\n\tSome things just take time (pocoo.org)\n\t619 points by vaylian 16 hours ago | hide | 195 comments\n\n5.\t\n\tProfessional video editing, right in the browser with WebGPU and WASM (tooscut.app)\n\t217 points by mohebifar 9 hours ago | hide | 62 comments\n\n6.\t\n\tCloudflare flags archive.today as \"C&C/Botnet\"; no longer resolves via 1.1.1.2 (cloudflare.com)\n\t93 points by winkelmann 3 hours ago | hide | 38 comments\n\n7.\t\n\tFloci – A free, open-source local AWS emulator (github.com/hectorvent)\n\t143 points by shaicoleman 9 hours ago | hide | 35 comments\n\n8.\t\n\tBoomloom: Think with your hands (theboomloom.com)\n\t89 points by rasengan0 9 hours ago | hide | 8 comments\n\n9.\t\n\tElectronics for Kids, 2nd Edition (nostarch.com)\n\t155 points by 0x54MUR41 12 hours ago | hide | 29 comments\n\n10.\t\n\tDo Not Turn Child Protection into Internet Access Control (dyne.org)\n\t623 points by smartmic 10 hours ago | hide | 329 comments\n\n11.\t\n\tAlpha Micro AM-1000E and AM-1200 (oldvcr.blogspot.com)\n\t11 points by goldenskye 3 hours ago | hide | 1 comment\n\n12.\t\n\tBayesian statistics for confused data scientists (nchagnet.pages.dev)\n\t92 points by speckx 10 hours ago | hide | 24 comments\n\n13.\t\n\tGrafeo – A fast, lean, embeddable graph database built in Rust (grafeo.dev)\n\t210 points by 0x1997 16 hours ago | hide | 69 comments\n\n14.\t\n\tIt's Their Mona Lisa (ironicsans.ghost.io)\n\t15 points by ramimac 3 hours ago | hide | 1 comment\n\n15.\t\n\tHide macOS Tahoe's Menu Icons (512pixels.net)\n\t174 points by soheilpro 13 hours ago | hide | 60 comments\n\n16.\t\n\tTrivy ecosystem supply chain briefly compromised (github.com/aquasecurity)\n\t55 points by batch12 7 hours ago | hide | 20 comments\n\n17.\t\n\tShow HN: Termcraft – terminal-first 2D sandbox survival in Rust (github.com/pagel-s)\n\t108 points by sebosch 12 hours ago | hide | 19 comments\n\n18.\t\n\tCommon Lisp Development Tooling (creativetension.co)\n\t79 points by 0bytematt 11 hours ago | hide | 14 comments\n\n19.\t\n\tTraining Center for Maneuvering on Manned Model Ships (portrevel.com)\n\t6 points by mhb 2 hours ago | hide | 2 comments\n\n20.\t\n\tSashiko: An agentic Linux kernel code review system (sashiko.dev)\n\t11 points by Lwrless 3 hours ago | hide | 1 comment\n\n21.\t\n\tThinking Fast, Slow, and Artificial: How AI Is Reshaping Human Reasoning (ssrn.com)\n\t122 points by Anon84 15 hours ago | hide | 68 comments\n\n22.\t\n\tHow Invisalign became the biggest user of 3D printers (wired.com)\n\t153 points by mikhael 15 hours ago | hide | 115 comments\n\n23.\t\n\tThe paddle wheel aircraft carriers of Lake Michigan (signoregalilei.com)\n\t73 points by surprisetalk 11 hours ago | hide | 8 comments\n\n24.\t\n\tUbuntu 26.04 Ends 46 Years of Silent sudo Passwords (pbxscience.com)\n\t354 points by akersten 1 day ago | hide | 349 comments\n\n25.\t\n\tHow Ford burned $12B in Brazil (2021) (reuters.com)\n\t48 points by kaycebasques 9 hours ago | hide | 22 comments\n\n26.\t\n\tShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base (github.com/kenforthewin)\n\t85 points by kenforthewin 11 hours ago | hide | 15 comments\n\n27.\t\n\tA digital resource for studying the graffiti of Herculaneum and Pompeii (ancientgraffiti.org)\n\t17 points by thomassmith65 6 hours ago | hide | 1 comment\n\n28.\t\n\tSandboxing: Foolproof Boundaries vs. Unbounded Foolishness (2025) (acm.org)\n\t19 points by antlai 7 hours ago | hide | discuss\n\n29.\t\n\tZJIT removes redundant object loads and stores (railsatscale.com)\n\t83 points by tekknolagi 16 hours ago | hide | 16 comments\n\n30.\t\n\tMeta's Omnilingual MT for 1,600 Languages (meta.com)\n\t129 points by j0e1 21 hours ago | hide | 37 comments\n\n\n\tMore\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\n1.\nThe three pillars of JavaScript bloat\n(\n43081j.com\n)\n149 points\nby\nonlyspaceghost\n5 hours ago\nhide\n69 comments\n2.\nTinybox – Offline AI device 120B parameters\ntinygrad.org\n431 points\nalbelfio\n10 hours ago\n261 comments\n3.\nChest Fridge (2009)\nmtbest.net\n71 points\nwolfi1\n6 hours ago\n49 comments\n4.\nSome things just take time\npocoo.org\n619 points\nvaylian\n16 hours ago\n195 comments\n5.\nProfessional video editing, right in the browser with WebGPU and WASM\ntooscut.app\n217 points\nmohebifar\n9 hours ago\n62 comments\n6.\nCloudflare flags archive.today as \"C&C/Botnet\"; no longer resolves via 1.1.1.2\ncloudflare.com\n93 points\nwinkelmann\n3 hours ago\n38 comments\n7.\nFloci – A free, open-source local AWS emulator\ngithub.com/hectorvent\n143 points\nshaicoleman\n35 comments\n8.\nBoomloom: Think with your hands\ntheboomloom.com\n89 points\nrasengan0\n8 comments\n9.\nElectronics for Kids, 2nd Edition\nnostarch.com\n155 points\n0x54MUR41\n12 hours ago\n29 comments\n10.\nDo Not Turn Child Protection into Internet Access Control\ndyne.org\n623 points\nsmartmic\n329 comments\n11.\nAlpha Micro AM-1000E and AM-1200\noldvcr.blogspot.com\n11 points\ngoldenskye\n1 comment\n12.\nBayesian statistics for confused data scientists\nnchagnet.pages.dev\n92 points\nspeckx\n24 comments\n13.\nGrafeo – A fast, lean, embeddable graph database built in Rust\ngrafeo.dev\n210 points\n0x1997\n14.\nIt's Their Mona Lisa\nironicsans.ghost.io\n15 points\nramimac\n15.\nHide macOS Tahoe's Menu Icons\n512pixels.net\n174 points\nsoheilpro\n13 hours ago\n60 comments\n16.\nTrivy ecosystem supply chain briefly compromised\ngithub.com/aquasecurity\n55 points\nbatch12\n7 hours ago\n20 comments\n17.\nShow HN: Termcraft – terminal-first 2D sandbox survival in Rust\ngithub.com/pagel-s\n108 points\nsebosch\n19 comments\n18.\nCommon Lisp Development Tooling\ncreativetension.co\n79 points\n0bytematt\n11 hours ago\n14 comments\n19.\nTraining Center for Maneuvering on Manned Model Ships\nportrevel.com\n6 points\nmhb\n2 hours ago\n2 comments\n20.\nSashiko: An agentic Linux kernel code review system\nsashiko.dev\nLwrless\n21.\nThinking Fast, Slow, and Artificial: How AI Is Reshaping Human Reasoning\nssrn.com\n122 points\nAnon84\n15 hours ago\n68 comments\n22.\nHow Invisalign became the biggest user of 3D printers\nwired.com\n153 points\nmikhael\n115 comments\n23.\nThe paddle wheel aircraft carriers of Lake Michigan\nsignoregalilei.com\n73 points\nsurprisetalk\n24.\nUbuntu 26.04 Ends 46 Years of Silent sudo Passwords\npbxscience.com\n354 points\nakersten\n1 day ago\n349 comments\n25.\nHow Ford burned $12B in Brazil (2021)\nreuters.com\n48 points\nkaycebasques\n22 comments\n26.\nShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base\ngithub.com/kenforthewin\n85 points\nkenforthewin\n15 comments\n27.\nA digital resource for studying the graffiti of Herculaneum and Pompeii\nancientgraffiti.org\n17 points\nthomassmith65\n28.\nSandboxing: Foolproof Boundaries vs. Unbounded Foolishness (2025)\nacm.org\n19 points\nantlai\ndiscuss\n29.\nZJIT removes redundant object loads and stores\nrailsatscale.com\n83 points\ntekknolagi\n16 comments\n30.\nMeta's Omnilingual MT for 1,600 Languages\nmeta.com\n129 points\nj0e1\n21 hours ago\n37 comments\nMore\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/",
+              "title": "Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\n1.\t\n\tThe three pillars of JavaScript bloat (43081j.com)\n\t149 points by onlyspaceghost 5 hours ago | hide | 69 comments\n\n2.\t\n\tTinybox – Offline AI device 120B parameters (tinygrad.org)\n\t431 points by albelfio 10 hours ago | hide | 261 comments\n\n3.\t\n\tChest Fridge (2009) (mtbest.net)\n\t71 points by wolfi1 6 hours ago | hide | 49 comments\n\n4.\t\n\tSome things just take time (pocoo.org)\n\t619 points by vaylian 16 hours ago | hide | 195 comments\n\n5.\t\n\tProfessional video editing, right in the browser with WebGPU and WASM (tooscut.app)\n\t217 points by mohebifar 9 hours ago | hide | 62 comments\n\n6.\t\n\tCloudflare flags archive.today as \"C&C/Botnet\"; no longer resolves via 1.1.1.2 (cloudflare.com)\n\t93 points by winkelmann 3 hours ago | hide | 38 comments\n\n7.\t\n\tFloci – A free, open-source local AWS emulator (github.com/hectorvent)\n\t143 points by shaicoleman 9 hours ago | hide | 35 comments\n\n8.\t\n\tBoomloom: Think with your hands (theboomloom.com)\n\t89 points by rasengan0 9 hours ago | hide | 8 comments\n\n9.\t\n\tElectronics for Kids, 2nd Edition (nostarch.com)\n\t155 points by 0x54MUR41 12 hours ago | hide | 29 comments\n\n10.\t\n\tDo Not Turn Child Protection into Internet Access Control (dyne.org)\n\t623 points by smartmic 10 hours ago | hide | 329 comments\n\n11.\t\n\tAlpha Micro AM-1000E and AM-1200 (oldvcr.blogspot.com)\n\t11 points by goldenskye 3 hours ago | hide | 1 comment\n\n12.\t\n\tBayesian statistics for confused data scientists (nchagnet.pages.dev)\n\t92 points by speckx 10 hours ago | hide | 24 comments\n\n13.\t\n\tGrafeo – A fast, lean, embeddable graph database built in Rust (grafeo.dev)\n\t210 points by 0x1997 16 hours ago | hide | 69 comments\n\n14.\t\n\tIt's Their Mona Lisa (ironicsans.ghost.io)\n\t15 points by ramimac 3 hours ago | hide | 1 comment\n\n15.\t\n\tHide macOS Tahoe's Menu Icons (512pixels.net)\n\t174 points by soheilpro 13 hours ago | hide | 60 comments\n\n16.\t\n\tTrivy ecosystem supply chain briefly compromised (github.com/aquasecurity)\n\t55 points by batch12 7 hours ago | hide | 20 comments\n\n17.\t\n\tShow HN: Termcraft – terminal-first 2D sandbox survival in Rust (github.com/pagel-s)\n\t108 points by sebosch 12 hours ago | hide | 19 comments\n\n18.\t\n\tCommon Lisp Development Tooling (creativetension.co)\n\t79 points by 0bytematt 11 hours ago | hide | 14 comments\n\n19.\t\n\tTraining Center for Maneuvering on Manned Model Ships (portrevel.com)\n\t6 points by mhb 2 hours ago | hide | 2 comments\n\n20.\t\n\tSashiko: An agentic Linux kernel code review system (sashiko.dev)\n\t11 points by Lwrless 3 hours ago | hide | 1 comment\n\n21.\t\n\tThinking Fast, Slow, and Artificial: How AI Is Reshaping Human Reasoning (ssrn.com)\n\t122 points by Anon84 15 hours ago | hide | 68 comments\n\n22.\t\n\tHow Invisalign became the biggest user of 3D printers (wired.com)\n\t153 points by mikhael 15 hours ago | hide | 115 comments\n\n23.\t\n\tThe paddle wheel aircraft carriers of Lake Michigan (signoregalilei.com)\n\t73 points by surprisetalk 11 hours ago | hide | 8 comments\n\n24.\t\n\tUbuntu 26.04 Ends 46 Years of Silent sudo Passwords (pbxscience.com)\n\t354 points by akersten 1 day ago | hide | 349 comments\n\n25.\t\n\tHow Ford burned $12B in Brazil (2021) (reuters.com)\n\t48 points by kaycebasques 9 hours ago | hide | 22 comments\n\n26.\t\n\tShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base (github.com/kenforthewin)\n\t85 points by kenforthewin 11 hours ago | hide | 15 comments\n\n27.\t\n\tA digital resource for studying the graffiti of Herculaneum and Pompeii (ancientgraffiti.org)\n\t17 points by thomassmith65 6 hours ago | hide | 1 comment\n\n28.\t\n\tSandboxing: Foolproof Boundaries vs. Unbounded Foolishness (2025) (acm.org)\n\t19 points by antlai 7 hours ago | hide | discuss\n\n29.\t\n\tZJIT removes redundant object loads and stores (railsatscale.com)\n\t83 points by tekknolagi 16 hours ago | hide | 16 comments\n\n30.\t\n\tMeta's Omnilingual MT for 1,600 Languages (meta.com)\n\t129 points by j0e1 21 hours ago | hide | 37 comments\n\n\n\tMore\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\n1.\nThe three pillars of JavaScript bloat\n(\n43081j.com\n)\n149 points\nby\nonlyspaceghost\n5 hours ago\nhide\n69 comments\n2.\nTinybox – Offline AI device 120B parameters\ntinygrad.org\n431 points\nalbelfio\n10 hours ago\n261 comments\n3.\nChest Fridge (2009)\nmtbest.net\n71 points\nwolfi1\n6 hours ago\n49 comments\n4.\nSome things just take time\npocoo.org\n619 points\nvaylian\n16 hours ago\n195 comments\n5.\nProfessional video editing, right in the browser with WebGPU and WASM\ntooscut.app\n217 points\nmohebifar\n9 hours ago\n62 comments\n6.\nCloudflare flags archive.today as \"C&C/Botnet\"; no longer resolves via 1.1.1.2\ncloudflare.com\n93 points\nwinkelmann\n3 hours ago\n38 comments\n7.\nFloci – A free, open-source local AWS emulator\ngithub.com/hectorvent\n143 points\nshaicoleman\n35 comments\n8.\nBoomloom: Think with your hands\ntheboomloom.com\n89 points\nrasengan0\n8 comments\n9.\nElectronics for Kids, 2nd Edition\nnostarch.com\n155 points\n0x54MUR41\n12 hours ago\n29 comments\n10.\nDo Not Turn Child Protection into Internet Access Control\ndyne.org\n623 points\nsmartmic\n329 comments\n11.\nAlpha Micro AM-1000E and AM-1200\noldvcr.blogspot.com\n11 points\ngoldenskye\n1 comment\n12.\nBayesian statistics for confused data scientists\nnchagnet.pages.dev\n92 points\nspeckx\n24 comments\n13.\nGrafeo – A fast, lean, embeddable graph database built in Rust\ngrafeo.dev\n210 points\n0x1997\n14.\nIt's Their Mona Lisa\nironicsans.ghost.io\n15 points\nramimac\n15.\nHide macOS Tahoe's Menu Icons\n512pixels.net\n174 points\nsoheilpro\n13 hours ago\n60 comments\n16.\nTrivy ecosystem supply chain briefly compromised\ngithub.com/aquasecurity\n55 points\nbatch12\n7 hours ago\n20 comments\n17.\nShow HN: Termcraft – terminal-first 2D sandbox survival in Rust\ngithub.com/pagel-s\n108 points\nsebosch\n19 comments\n18.\nCommon Lisp Development Tooling\ncreativetension.co\n79 points\n0bytematt\n11 hours ago\n14 comments\n19.\nTraining Center for Maneuvering on Manned Model Ships\nportrevel.com\n6 points\nmhb\n2 hours ago\n2 comments\n20.\nSashiko: An agentic Linux kernel code review system\nsashiko.dev\nLwrless\n21.\nThinking Fast, Slow, and Artificial: How AI Is Reshaping Human Reasoning\nssrn.com\n122 points\nAnon84\n15 hours ago\n68 comments\n22.\nHow Invisalign became the biggest user of 3D printers\nwired.com\n153 points\nmikhael\n115 comments\n23.\nThe paddle wheel aircraft carriers of Lake Michigan\nsignoregalilei.com\n73 points\nsurprisetalk\n24.\nUbuntu 26.04 Ends 46 Years of Silent sudo Passwords\npbxscience.com\n354 points\nakersten\n1 day ago\n349 comments\n25.\nHow Ford burned $12B in Brazil (2021)\nreuters.com\n48 points\nkaycebasques\n22 comments\n26.\nShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base\ngithub.com/kenforthewin\n85 points\nkenforthewin\n15 comments\n27.\nA digital resource for studying the graffiti of Herculaneum and Pompeii\nancientgraffiti.org\n17 points\nthomassmith65\n28.\nSandboxing: Foolproof Boundaries vs. Unbounded Foolishness (2025)\nacm.org\n19 points\nantlai\ndiscuss\n29.\nZJIT removes redundant object loads and stores\nrailsatscale.com\n83 points\ntekknolagi\n16 comments\n30.\nMeta's Omnilingual MT for 1,600 Languages\nmeta.com\n129 points\nj0e1\n21 hours ago\n37 comments\nMore\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://news.ycombinator.com/"
+        ],
+        "stats": {
+          "trajectory_steps": 2,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 3,
+          "stooq_expected_symbols": [],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 60
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "hackernews",
+              "template_name": "hackernews_news_summary",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "{\"stories\": [{\"rank\": 1, \"title\": \"The three pillars of JavaScript bloat\", \"score\": 150, \"comments\": 69, \"author\": \"onlyspaceghost\", \"url\": \"https://43081j.com/2026/03/three-pillars-of-javascript-bloat\"}, {\"rank\": 1, \"title\": \"Is it a pint?\", \"score\": 30, \"comments\": 16, \"author\": \"cainxinth\", \"url\": \"https://isitapint.com/\"}, {\"rank\": 2, \"title\": \"Tinybox – Offline AI device 120B parameters\", \"score\": 433, \"comments\": 261, \"author\": \"albelfio\", \"url\": \"https://tinygrad.org/#tinybox\"}], \"story_count\": 3, \"summary_type\": \"brief\"}",
+              "details": "Ground truth unavailable: No GT collector available"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 54910001,
+          "subplans": [
+            {
+              "solver_name": "HackerNewsTemplateSolver",
+              "plugin_name": "hackernews",
+              "template_name": "hackernews_news_summary",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hackernews_news_summary.",
+                  "subtask_template": "hackernews_news_summary"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "hackernews_news_summary"
+                }
+              ],
+              "stop_condition": "Stop after visiting the HN listing pages that expose the required story set.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for hackernews_news_summary.",
+                  "subtask_template": "hackernews_news_summary"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://news.ycombinator.com/"
+                ],
+                "domains": [
+                  "news.ycombinator.com"
+                ],
+                "page_kind": "list",
+                "asset_keys": [],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://news.ycombinator.com/"
+                ],
+                "template_hints": {
+                  "plugin": "hackernews",
+                  "required_story_count": 3
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://news.ycombinator.com/"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hackernews_news_summary.",
+              "subtask_template": "hackernews_news_summary"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "hackernews_news_summary"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "news.ycombinator.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "hackernews_news_summary"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

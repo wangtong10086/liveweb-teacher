@@ -1,0 +1,243 @@
+{
+  "template": "taostats_subnet_info",
+  "count": 1,
+  "strict_success_rate": 1.0,
+  "average_score": 1.0,
+  "avg_steps": 3.0,
+  "avg_wall_time": 31.925172805786133,
+  "failure_taxonomy": {
+    "success": 1
+  },
+  "rows": [
+    {
+      "task_id": 70001,
+      "seed": 0,
+      "template": "taostats_subnet_info",
+      "score": 1.0,
+      "success": true,
+      "steps": 3,
+      "wall_time": 31.925172805786133,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 3,
+        "evidence_url_count": 2,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Affine"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://taostats.io/subnets"
+              }
+            },
+            "observation": {
+              "url": "https://taostats.io/subnets",
+              "title": "Subnets · taostats · Bittensor",
+              "accessibility_tree": "$\n\n%\n\nMarket Cap\n\n$\n\n24hr Volume\n\n$\n\nConnect Wallet\n\nSubnets\n\nBlockchain\n\nValidators\n\nAnalytics\n\nInvestors\n\ntaostats\nPro\n\nSubnets\n\nTAO\n\nUSD\n\nSubnets for Sale\n\nSubnets Value\n\n1.\n40\n\nRoot\n\n41.60\n%\n\nAlpha\n\n58.40\n%\n1.00\n1.40\n\nTotal Stake Split\n\n7.\n32M\n\nRoot\n\n72.03\n%\n\nAlpha\n\n27.97\n%\n5.27 M\n2.05 M\n\nTotal Volume (24h)\n\n416.\n73K\n\nRoot\n\n24.23\n%\n\nAlpha\n\n75.77\n%\n100.98 K\n315.75 K\n\n59\n\nInclude Root\n\nInclude Inactive\n\nTAO\n\nUSD\n\nRows:\n25\nCustomise Table\nNo Rows To Show\n#\nSubnet\nEmission\nPrice τ\n1H\n24H\n1W\n1M\nMCap\nVol (24h)\nVol/Cap\nFlow (24H)\nFlow (1W)\nFlow (1M)\nDaily Chain Buys\nIncentive Burn\nLiquidity\nADR\nRoot Prop\nSI\nLast 7 days\nTags\n\n1\n\nChutes\n\nSN64\n\n2\n\nτemplar\n\nSN3\n\n3\n\nTargon\n\nSN4\n\n4\n\nAffine\n\nSN120\n\n5\n\nRidges\n\nSN62\n\n6\n\nlium.io\n\nSN51\n\n7\n\nVanta\n\nSN8\n\n8\n\nHippius\n\nSN75\n\n9\n\nScore\n\nSN44\n\n10\n\niota\n\nSN9\n\n11\n\nGradients\n\nSN56\n\n12\n\nbasilica\n\nSN39\n\n13\n\ngrail\n\nSN81\n\n14\n\nNOVA\n\nSN68\n\n15\n\nQuasar\n\nSN24\n\n16\n\nblockmachine\n\nSN19\n\n17\n\nColdint\n\nSN29\n\n18\n\nBitMind\n\nSN34\n\n19\n\nHone\n\nSN5\n\n20\n\nBitcast\n\nSN93\n\n21\n\nVidaio\n\nSN85\n\n22\n\nApex\n\nSN1\n\n23\n\n404—GEN\n\nSN17\n\n24\n\nTrajectoryRL\n\nSN11\n\n25\n\nData Universe\n\nSN13\n\n0%\n\n0.090436\n\n-0.03%\n\n1.36%\n\n-0.72%\n\n-15.25%\n\n419.92K\n\n12.77K\n\n3.04%\n\n1.53K\n\n-548.56\n\n-19.83K\n\n0\n\n0.00%\n\n442.91K\n\n0.8960\n\n16.45%\n\n59\n\n8.27%\n\n0.082673\n\n0.13%\n\n1.46%\n\n26.59%\n\n143.64%\n\n348.10K\n\n13.40K\n\n3.85%\n\n64.48\n\n8.35K\n\n36.90K\n\n862.5386\n\n100.00%\n\n252.12K\n\n1.7619\n\n16.78%\n\n67\n\n5.05%\n\n0.050484\n\n0.10%\n\n2.44%\n\n12.53%\n\n15.39%\n\n222.35K\n\n3.33K\n\n1.50%\n\n1.34K\n\n6.11K\n\n7.81K\n\n127.0662\n\n58.50%\n\n234.97K\n\n0.8925\n\n16.49%\n\n67\n\n2.98%\n\n0.077513\n\n-0.07%\n\n1.21%\n\n-1.85%\n\n-12.48%\n\n208.89K\n\n2.05K\n\n0.98%\n\n557.89\n\n-541.80\n\n-4.90K\n\n0\n\n0.00%\n\n173.75K\n\n1.4109\n\n25.01%\n\n58\n\n0%\n\n0.037712\n\n0.51%\n\n6.52%\n\n6.92%\n\n23.27%\n\n164.62K\n\n6.45K\n\n3.92%\n\n1.75K\n\n1.94K\n\n5.53K\n\n0\n\n100.00%\n\n110.28K\n\n1.9802\n\n17.38%\n\n68\n\n0%\n\n0.040826\n\n0.36%\n\n0.37%\n\n0.24%\n\n-5.51%\n\n155.62K\n\n1.03K\n\n0.66%\n\n188.74\n\n234.56\n\n-2.20K\n\n0\n\n90.81%\n\n190.93K\n\n0.6298\n\n16.97%\n\n60\n\n0%\n\n0.034674\n\n0.00%\n\n-0.02%\n\n-2.73%\n\n-21.14%\n\n148.64K\n\n337.49\n\n0.23%\n\n1.76\n\n-1.10K\n\n-10.34K\n\n0\n\n94.53%\n\n172.09K\n\n0.7274\n\n16.86%\n\n55\n\n3.45%\n\n0.035550\n\n0.08%\n\n-2.55%\n\n-2.41%\n\n27.09%\n\n138.10K\n\n2.02K\n\n1.47%\n\n-602.08\n\n-747.96\n\n3.49K\n\n0\n\n97.51%\n\n92.23K\n\n2.0006\n\n18.27%\n\n57\n\n0%\n\n0.028954\n\n-0.97%\n\n-6.49%\n\n-1.32%\n\n-25.46%\n\n124.80K\n\n5.08K\n\n4.07%\n\n-1.65K\n\n-202.43\n\n-8.06K\n\n0\n\n99.88%\n\n99.65K\n\n1.5053\n\n17.22%\n\n45\n\n2.89%\n\n0.028923\n\n0.03%\n\n-2.44%\n\n3.64%\n\n13.28%\n\n115.44K\n\n1.85K\n\n1.60%\n\n-668.56\n\n957.05\n\n3.16K\n\n3.7906\n\n86.11%\n\n106.33K\n\n1.1714\n\n16.69%\n\n52\n\n0%\n\n0.020855\n\n0.00%\n\n-0.34%\n\n-2.71%\n\n-16.91%\n\n86.90K\n\n292.19\n\n0.34%\n\n-87.99\n\n-706.09\n\n-5.12K\n\n0\n\n65.50%\n\n111.44K\n\n0.5584\n\n17.01%\n\n49\n\n1.89%\n\n0.021089\n\n0.01%\n\n-1.71%\n\n-14.76%\n\n13.76%\n\n76.76K\n\n2.38K\n\n3.09%\n\n-246.79\n\n-2.46K\n\n369.93\n\n0\n\n95.58%\n\n58.49K\n\n1.6254\n\n16.77%\n\n53\n\n2.21%\n\n0.022127\n\n-0.03%\n\n-1.78%\n\n-5.96%\n\n51.60%\n\n74.90K\n\n2.74K\n\n3.66%\n\n-344.90\n\n-1.57K\n\n4.28K\n\n65.7444\n\n96.88%\n\n62.51K\n\n1.3971\n\n18.91%\n\n60\n\n1.77%\n\n0.017664\n\n0.57%\n\n-4.47%\n\n-0.67%\n\n43.54%\n\n71.65K\n\n5.69K\n\n7.94%\n\n-905.11\n\n-822.92\n\n4.58K\n\n67.6927\n\n72.27%\n\n69.26K\n\n1.0689\n\n17.28%\n\n56\n\n1.62%\n\n0.016224\n\n-1.61%\n\n17.73%\n\n93.12%\n\n149.33%\n\n69.36K\n\n8.87K\n\n12.79%\n\n1.06K\n\n3.53K\n\n4.65K\n\n112.7813\n\n100.00%\n\n29.17K\n\n3.7831\n\n17.21%\n\n78\n\n1.64%\n\n0.016411\n\n-0.13%\n\n-0.17%\n\n1.68%\n\n7.47%\n\n66.16K\n\n983.40\n\n1.49%\n\n-34.06\n\n346.72\n\n867.04\n\n0.3569\n\n100.00%\n\n80.04K\n\n0.6529\n\n17.05%\n\n58\n\n0.56%\n\n0.014307\n\n0.00%\n\n-0.53%\n\n-0.30%\n\n-4.00%\n\n57.87K\n\n57.33\n\n0.10%\n\n-44.02\n\n14.21\n\n-173.68\n\n0\n\n0.00%\n\n36.27K\n\n2.2008\n\n16.99%\n\n47\n\n0%\n\n0.014017\n\n0.00%\n\n-0.08%\n\n-1.59%\n\n-4.44%\n\n57.37K\n\n230.82\n\n0.40%\n\n-9.56\n\n-254.75\n\n-657.29\n\n0\n\n41.20%\n\n73.19K\n\n0.5678\n\n17.61%\n\n53\n\n0%\n\n0.015247\n\n0.00%\n\n-0.30%\n\n-0.78%\n\n-6.79%\n\n52.97K\n\n58.29\n\n0.11%\n\n-44.72\n\n-86.79\n\n-994.51\n\n0\n\n100.00%\n\n67.03K\n\n0.5805\n\n17.3%\n\n40\n\n1.68%\n\n0.016805\n\n0.00%\n\n2.84%\n\n-4.19%\n\n36.28%\n\n50.31K\n\n2.27K\n\n4.51%\n\n271.89\n\n-608.06\n\n2.53K\n\n10.4084\n\n81.37%\n\n39.41K\n\n1.5543\n\n20.44%\n\n63\n\n1.28%\n\n0.012801\n\n0.10%\n\n1.55%\n\n11.64%\n\n27.17%\n\n45.80K\n\n2.50K\n\n5.47%\n\n122.79\n\n954.05\n\n2.14K\n\n19.8417\n\n80.67%\n\n35.43K\n\n1.5906\n\n20.08%\n\n62\n\n0.55%\n\n0.011059\n\n-0.01%\n\n-0.23%\n\n-0.46%\n\n-4.26%\n\n45.36K\n\n291.83\n\n0.64%\n\n-29.67\n\n-44.30\n\n-536.96\n\n0\n\n88.80%\n\n57.70K\n\n0.5720\n\n17.2%\n\n54\n\n0%\n\n0.009960\n\n0.00%\n\n-0.03%\n\n-3.49%\n\n-11.00%\n\n44.09K\n\n46.45\n\n0.11%\n\n-0.85\n\n-408.02\n\n-1.32K\n\n0\n\n99.00%\n\n48.87K\n\n0.8043\n\n17.01%\n\n54\n\n0.81%\n\n0.011764\n\n-0.04%\n\n1.86%\n\n-4.26%\n\n22.05%\n\n43.03K\n\n1.34K\n\n3.12%\n\n211.55\n\n-478.51\n\n940.79\n\n0\n\n53.28%\n\n45.42K\n\n0.8939\n\n17.16%\n\n59\n\n0.07%\n\n0.008972\n\n-0.12%\n\n3.55%\n\n-6.82%\n\n2.78%\n\n39.92K\n\n1.52K\n\n3.80%\n\n434.62\n\n-876.36\n\n-106.57\n\n0\n\n75.37%\n\n50.05K\n\n0.5952\n\n16.68%\n\n55\n\n61.13%\n\n1.403796\n\n4.46M\n\n315.75K\n\n—\n\n0.00%\n\n4.09M\n\nPrevious\n1\n2\n3\nMore pages\n6\nNext\n\nShowing 1 to 25 of 126 entries\n\nSubnets Total Price\n\nThe sum of all subnet prices in Tao\n\n0.0\n0.5\n1.0\n1.5\n2.0\n2.5\n3.0\n3.5\n4.0\n4.5\nPrice (τ)\n0\n200K\n400K\n650K\n850K\n1M\n1M\n2M\n2M\n2M\nVolume (τ)\n13 Feb\n25 Mar\n04 May\n13 Jun\n23 Jul\n01 Sep\n11 Oct\n20 Nov\n30 Dec\n08 Feb\n20 Mar\nReset\n\nSubnet Top Emissions\n\n3: τemplar\n8.27%\n\n4: Targon\n5.05%\n\n75: Hippius\n3.45%\n\n120: Affine\n2.98%\n\n9: iota\n2.89%\n\n81: grail\n2.21%\n\n39: basilica\n1.89%\n\n68: NOVA\n1.77%\n\n93: Bitcast\n1.68%\n\n19: blockmachine\n1.64%\n\n24: Quasar\n1.62%\n\n85: Vidaio\n1.28%\n\n1%\n2%\n3%\n4%\n5%\n6%\n7%\n8%\nSep 25\nOct 25\nNov 25\nDec 25\nJan 26\nFeb 26\n\nSubnet\nRegistration\n\nCurrent Registration Cost:\n1.1013 K\n\nUnlock Block:\n7801962\n\nBlocks until unlock:\n2470\n\nAvailable\nin about 8 hours\n\nALL\n0.0000\n200.0000\n400.0000\n600.0000\n800.0000\n1000.0000\n1200.0000\nCost (TAO)\n31 Oct\n30 Nov\n31 Dec\n31 Jan\n28 Feb\nReset\n\nSubnets\nDeregistration List\n\nShow Immune Subnets\n\nRows\n\n10\n25\n50\n100\nSubnet\n\t\nPruning Rank\n\t\nEMA Price\n\t\nRemaining Immunity\n\t\nIs Immune\n\n\n\nUnknown\n\nSN67\n\n\t\n\n1\n\n\t\n\n0\n\n\t\n\nin about 1 month\n\n\t\n\n\n\nX\n\nSN96\n\n\t\n\n2\n\n\t\n\n0\n\n\t\n\nin 4 months\n\n\t\n\n\n\nUnknown\n\nSN70\n\n\t\n\n3\n\n\t\n\n7,244,811\n\n\t\n\nin 4 months\n\n\t\n\n\n\nLoosh\n\nSN78\n\nAt Risk\n\n\t\n\n4\n\n\t\n\n13,454,515\n\n\t\n\nN/A\n\n\t\n\n\n\nVocence\n\nSN102\n\nAt Risk\n\n\t\n\n5\n\n\t\n\n13,803,493\n\n\t\n\nN/A\n\n\t\n\n\n\nWeb Agents - Autoppia\n\nSN36\n\nAt Risk\n\n\t\n\n6\n\n\t\n\n13,951,976\n\n\t\n\nN/A\n\n\t\n\n\n\nMVTRX\n\nSN79\n\n\t\n\n7\n\n\t\n\n14,083,175\n\n\t\n\nN/A\n\n\t\n\n\n\nSparket.AI\n\nSN57\n\n\t\n\n8\n\n\t\n\n14,575,672\n\n\t\n\nN/A\n\n\t\n\n\n\nItsAI\n\nSN32\n\n\t\n\n9\n\n\t\n\n14,615,448\n\n\t\n\nN/A\n\n\t\n\n\n\nUnknown\n\nSN69\n\n\t\n\n10\n\n\t\n\n14,811,201\n\n\t\n\nN/A\n\n\t\nPrevious\n1\n2\n3\nMore pages\n13\nNext\n\nShowing 1 to 10 of 128 entries\n\ntaostats is a Block Explorer and Analytics Platform for Bittensor, a decentralized machine learning network.\n\nBlockchain\n\nBlocks\nTransfers\nDelegation\nAccounts\nExtrinsics\nEvents\n\nApp\n\nMobile App\n\nNetwork\n\nSubnets\nValidators\nYield\n\nInvestors\n\nSwap\nRoot Claim\nTokenomics\nExchanges\n\nDevelopers\n\nDocumentation\nTaostats API\n\nDashboard\n\nPortfolio\nTax\nStake\nTransfer\nMiner Stats\nAPI Keys\n\ntaostats is funded by public delegation. Support us by delegating stake to the taostats.io validator\n\n© 2026 Copyright T34 corporation FZCO\n\n26\n7D\n30D\nALL\n\n--- Page Text Content ---\nSubnets · taostats · Bittensor\n$\n%\nMarket Cap\n24hr Volume\nConnect Wallet\nTaostats\nSubnets\nBlockchain\nValidators\nAnalytics\nInvestors\ntaostats\nPro\nTwoLine\nBittensor\nTAO\nUSD\nSubnets for Sale\nSubnets Value\n1.\n40\nRoot\n41.60\nAlpha\n58.40\n1.00\n1.40\nTotal Stake Split\n7.\n32M\n72.03\n27.97\n5.27 M\n2.05 M\nTotal Volume (24h)\n416.\n73K\n24.23\n75.77\n100.98 K\n315.75 K\n59\nInclude Root\nInclude Inactive\nRows:\n25\nCustomise Table\nNo Rows To Show\n#\nSubnet\nEmission\nPrice τ\n1H\n24H\n1W\n1M\nMCap\n1\nVol (24h)\nVol/Cap\nFlow (24H)\nFlow (1W)\nFlow (1M)\nDaily Chain Buys\nIncentive Burn\nLiquidity\nADR\nRoot Prop\nSI\nLast 7 days\nTags\nChutes\nSN64\n2\nτemplar\nSN3\n3\nTargon\nSN4\n4\nAffine\nSN120\n5\nRidges\nSN62\n6\nlium.io\nSN51\n7\nVanta\nSN8\n8\nHippius\nSN75\n9\nScore\nSN44\n10\niota\nSN9\n11\nGradients\nSN56\n12\nbasilica\nSN39\n13\ngrail\nSN81\n14\nNOVA\nSN68\n15\nQuasar\nSN24\n16\nblockmachine\nSN19\n17\nColdint\nSN29\n18\nBitMind\nSN34\n19\nHone\nSN5\n20\nBitcast\nSN93\n21\nVidaio\nSN85\n22\nApex\nSN1\n23\n404—GEN\nSN17\n24\nTrajectoryRL\nSN11\nData Universe\nSN13\n0%\n0.090436\n-0.03%\n1.36%\n-0.72%\n-15.25%\n419.92K\n12.77K\n3.04%\n1.53K\n-548.56\n-19.83K\n0\n0.00%\n442.91K\n0.8960\n16.45%\n8.27%\n0.082673\n0.13%\n1.46%\n26.59%\n143.64%\n348.10K\n13.40K\n3.85%\n64.48\n8.35K\n36.90K\n862.5386\n100.00%\n252.12K\n1.7619\n16.78%\n67\n5.05%\n0.050484\n0.10%\n2.44%\n12.53%\n15.39%\n222.35K\n3.33K\n1.50%\n1.34K\n6.11K\n7.81K\n127.0662\n58.50%\n234.97K\n0.8925\n16.49%\n2.98%\n0.077513\n-0.07%\n1.21%\n-1.85%\n-12.48%\n208.89K\n2.05K\n0.98%\n557.89\n-541.80\n-4.90K\n173.75K\n1.4109\n25.01%\n58\n0.037712\n0.51%\n6.52%\n6.92%\n23.27%\n164.62K\n6.45K\n3.92%\n1.75K\n1.94K\n5.53K\n110.28K\n1.9802\n17.38%\n68\n0.040826\n0.36%\n0.37%\n0.24%\n-5.51%\n155.62K\n1.03K\n0.66%\n188.74\n234.56\n-2.20K\n90.81%\n190.93K\n0.6298\n16.97%\n60\n0.034674\n-0.02%\n-2.73%\n-21.14%\n148.64K\n337.49\n0.23%\n1.76\n-1.10K\n-10.34K\n94.53%\n172.09K\n0.7274\n16.86%\n55\n3.45%\n0.035550\n0.08%\n-2.55%\n-2.41%\n27.09%\n138.10K\n2.02K\n1.47%\n-602.08\n-747.96\n3.49K\n97.51%\n92.23K\n2.0006\n18.27%\n57\n0.028954\n-0.97%\n-6.49%\n-1.32%\n-25.46%\n124.80K\n5.08K\n4.07%\n-1.65K\n-202.43\n-8.06K\n99.88%\n99.65K\n1.5053\n17.22%\n45\n2.89%\n0.028923\n0.03%\n-2.44%\n3.64%\n13.28%\n115.44K\n1.85K\n1.60%\n-668.56\n957.05\n3.16K\n3.7906\n86.11%\n106.33K\n1.1714\n16.69%\n52\n0.020855\n-0.34%\n-2.71%\n-16.91%\n86.90K\n292.19\n0.34%\n-87.99\n-706.09\n-5.12K\n65.50%\n111.44K\n0.5584\n17.01%\n49\n1.89%\n0.021089\n0.01%\n-1.71%\n-14.76%\n13.76%\n76.76K\n2.38K\n3.09%\n-246.79\n-2.46K\n369.93\n95.58%\n58.49K\n1.6254\n16.77%\n53\n2.21%\n0.022127\n-1.78%\n-5.96%\n51.60%\n74.90K\n2.74K\n3.66%\n-344.90\n-1.57K\n4.28K\n65.7444\n96.88%\n62.51K\n1.3971\n18.91%\n1.77%\n0.017664\n0.57%\n-4.47%\n-0.67%\n43.54%\n71.65K\n5.69K\n7.94%\n-905.11\n-822.92\n4.58K\n67.6927\n72.27%\n69.26K\n1.0689\n17.28%\n56\n1.62%\n0.016224\n-1.61%\n17.73%\n93.12%\n149.33%\n69.36K\n8.87K\n12.79%\n1.06K\n3.53K\n4.65K\n112.7813\n29.17K\n3.7831\n17.21%\n78\n1.64%\n0.016411\n-0.13%\n-0.17%\n1.68%\n7.47%\n66.16K\n983.40\n1.49%\n-34.06\n346.72\n867.04\n0.3569\n80.04K\n0.6529\n17.05%\n0.56%\n0.014307\n-0.53%\n-0.30%\n-4.00%\n57.87K\n57.33\n-44.02\n14.21\n-173.68\n36.27K\n2.2008\n16.99%\n47\n0.014017\n-0.08%\n-1.59%\n-4.44%\n57.37K\n230.82\n0.40%\n-9.56\n-254.75\n-657.29\n41.20%\n73.19K\n0.5678\n17.61%\n0.015247\n-0.78%\n-6.79%\n52.97K\n58.29\n0.11%\n-44.72\n-86.79\n-994.51\n67.03K\n0.5805\n17.3%\n0.016805\n2.84%\n-4.19%\n36.28%\n50.31K\n2.27K\n4.51%\n271.89\n-608.06\n2.53K\n10.4084\n81.37%\n39.41K\n1.5543\n20.44%\n63\n1.28%\n0.012801\n1.55%\n11.64%\n27.17%\n45.80K\n2.50K\n5.47%\n122.79\n954.05\n2.14K\n19.8417\n80.67%\n35.43K\n1.5906\n20.08%\n62\n0.55%\n0.011059\n-0.01%\n-0.23%\n-0.46%\n-4.26%\n45.36K\n291.83\n0.64%\n-29.67\n-44.30\n-536.96\n88.80%\n57.70K\n0.5720\n17.2%\n54\n0.009960\n-3.49%\n-11.00%\n44.09K\n46.45\n-0.85\n-408.02\n-1.32K\n99.00%\n48.87K\n0.8043\n0.81%\n0.011764\n-0.04%\n1.86%\n22.05%\n43.03K\n3.12%\n211.55\n-478.51\n940.79\n53.28%\n45.42K\n0.8939\n17.16%\n0.07%\n0.008972\n-0.12%\n3.55%\n-6.82%\n2.78%\n39.92K\n1.52K\n3.80%\n434.62\n-876.36\n-106.57\n75.37%\n50.05K\n0.5952\n16.68%\n61.13%\n1.403796\n4.46M\n315.75K\n—\n4.09M\nto\nof\nPage\nPrevious\nMore pages\nNext\nShowing 1 to 25 of 126 entries\nTotal Price\nThe sum of all subnet prices in Tao\n0.0\n0.5\n1.0\n1.5\n2.0\n2.5\n3.0\n3.5\n4.0\n4.5\nPrice (τ)\n200K\n400K\n650K\n850K\n2M\nVolume (τ)\n13 Feb\n25 Mar\n04 May\n13 Jun\n23 Jul\n01 Sep\n11 Oct\n20 Nov\n30 Dec\n08 Feb\n20 Mar\nReset\nTop Emissions\n3: τemplar\n4: Targon\n75: Hippius\n120: Affine\n9: iota\n81: grail\n39: basilica\n68: NOVA\n93: Bitcast\n19: blockmachine\n24: Quasar\n85: Vidaio\n1%\n2%\n3%\n4%\n5%\n6%\n7%\n8%\nSep 25\nOct 25\nNov 25\nDec 25\nJan 26\nFeb 26\nRegistration\nCurrent Registration Cost:\n1.1013 K\nUnlock Block:\n7801962\nBlocks until unlock:\n2470\nAvailable\nin about 8 hours\nALL\n0.0000\n200.0000\n400.0000\n600.0000\n800.0000\n1000.0000\n1200.0000\nCost (TAO)\n31 Oct\n30 Nov\n31 Dec\n31 Jan\n28 Feb\nDeregistration List\nShow Immune Subnets\nRows\n50\n100\nPruning Rank\nEMA Price\nRemaining Immunity\nIs Immune\nUnknown\nSN67\nin about 1 month\nX\nSN96\nin 4 months\nSN70\n7,244,811\nLoosh\nSN78\nAt Risk\n13,454,515\nN/A\nVocence\nSN102\n13,803,493\nWeb Agents - Autoppia\nSN36\n13,951,976\nMVTRX\nSN79\n14,083,175\nSparket.AI\nSN57\n14,575,672\nItsAI\nSN32\n14,615,448\nSN69\n14,811,201\nShowing\n128\nentries\ntaostats is a Block Explorer and Analytics Platform for Bittensor, a decentralized machine learning network.\nBlocks\nTransfers\nDelegation\nAccounts\nExtrinsics\nEvents\nApp\nMobile App\nNetwork\nYield\nSwap\nRoot Claim\nTokenomics\nExchanges\nDevelopers\nDocumentation\nTaostats API\nDashboard\nPortfolio\nTax\nStake\nTransfer\nMiner Stats\nAPI Keys\ntaostats is funded by public delegation. Support us by delegating stake to the\ntaostats.io validator\n©\n2026\nCopyright T34 corporation FZCO\n26\n7D\n30D\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://taostats.io/subnets/120"
+              }
+            },
+            "observation": {
+              "url": "https://taostats.io/subnets/120",
+              "title": "0.0765 · SN120 · Affine · taostats",
+              "accessibility_tree": "Chart\n\nMetagraph\n\nRegistration\n\nDistribution\n\nMiner Weights\n\nStatistics\n\nConnect wallet\n\nLimit\nMarket\n\nBuy\n\nⴷ\n\nPrice Impact %\n\nMax\n\nAvailable τ 0\n\nBuy\n\nSell\n\nⴷ\n\nPrice Impact %\n\nMax\n\nDelegated ⴷ 0\n\nSell\n\nTransactions\n\nHolders(4821)\n\ntaostats is a Block Explorer and Analytics Platform for Bittensor, a decentralized machine learning network.\n\nBlockchain\n\nBlocks\nTransfers\nDelegation\nAccounts\nExtrinsics\nEvents\n\nApp\n\nMobile App\n\nNetwork\n\nSubnets\nValidators\nYield\n\nInvestors\n\nSwap\nRoot Claim\nTokenomics\nExchanges\n\nDevelopers\n\nDocumentation\nTaostats API\n\nDashboard\n\nPortfolio\nTax\nStake\nTransfer\nMiner Stats\nAPI Keys\n\ntaostats is funded by public delegation. Support us by delegating stake to the taostats.io validator\n\n© 2026 Copyright T34 corporation FZCO\n\n--- Page Text Content ---\nChart\nMetagraph\nRegistration\nDistribution\nMiner Weights\nStatistics\nConnect wallet\nLimit\nMarket\nBuy\nBittensor\nⴷ\nPrice Impact\n%\nMax\nAvailable\nτ\n0\nSell\nDelegated\nConnect Wallet\nGet started with limit orders by connecting your wallet.\nConnect\nTransactions\nHolders(4821)\nAmount\nType\nTAO\nUSD\nRows\n10\n25\n50\n100\nTime\nAction\nDelegate\nAlpha\nTao\nTao Price\n+ Slippage\nFee\nColdKey\nTXN\nPrevious\n1\nNext\nShowing\nto\nof\nentries\ntaostats is a Block Explorer and Analytics Platform for Bittensor, a decentralized machine learning network.\nBlockchain\nBlocks\nTransfers\nDelegation\nAccounts\nExtrinsics\nEvents\nApp\nMobile App\nNetwork\nSubnets\nValidators\nYield\nInvestors\nSwap\nRoot Claim\nTokenomics\nExchanges\nDevelopers\nDocumentation\nTaostats API\nDashboard\nPortfolio\nTax\nStake\nTransfer\nMiner Stats\nAPI Keys\ntaostats is funded by public delegation. Support us by delegating stake to the\ntaostats.io validator\n©\n2026\nCopyright T34 corporation FZCO\n0.0765 · SN120 · Affine · taostats\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 1000
+              }
+            },
+            "observation": {
+              "url": "https://taostats.io/subnets/120",
+              "title": "0.0765 · SN120 · Affine · taostats",
+              "accessibility_tree": "Chart\n\nMetagraph\n\nRegistration\n\nDistribution\n\nMiner Weights\n\nStatistics\n\nConnect wallet\n\nLimit\nMarket\n\nBuy\n\nⴷ\n\nPrice Impact %\n\nMax\n\nAvailable τ 0\n\nBuy\n\nSell\n\nⴷ\n\nPrice Impact %\n\nMax\n\nDelegated ⴷ 0\n\nSell\n\nTransactions\n\nHolders(4821)\n\ntaostats is a Block Explorer and Analytics Platform for Bittensor, a decentralized machine learning network.\n\nBlockchain\n\nBlocks\nTransfers\nDelegation\nAccounts\nExtrinsics\nEvents\n\nApp\n\nMobile App\n\nNetwork\n\nSubnets\nValidators\nYield\n\nInvestors\n\nSwap\nRoot Claim\nTokenomics\nExchanges\n\nDevelopers\n\nDocumentation\nTaostats API\n\nDashboard\n\nPortfolio\nTax\nStake\nTransfer\nMiner Stats\nAPI Keys\n\ntaostats is funded by public delegation. Support us by delegating stake to the taostats.io validator\n\n© 2026 Copyright T34 corporation FZCO\n\n--- Page Text Content ---\nChart\nMetagraph\nRegistration\nDistribution\nMiner Weights\nStatistics\nConnect wallet\nLimit\nMarket\nBuy\nBittensor\nⴷ\nPrice Impact\n%\nMax\nAvailable\nτ\n0\nSell\nDelegated\nConnect Wallet\nGet started with limit orders by connecting your wallet.\nConnect\nTransactions\nHolders(4821)\nAmount\nType\nTAO\nUSD\nRows\n10\n25\n50\n100\nTime\nAction\nDelegate\nAlpha\nTao\nTao Price\n+ Slippage\nFee\nColdKey\nTXN\nPrevious\n1\nNext\nShowing\nto\nof\nentries\ntaostats is a Block Explorer and Analytics Platform for Bittensor, a decentralized machine learning network.\nBlockchain\nBlocks\nTransfers\nDelegation\nAccounts\nExtrinsics\nEvents\nApp\nMobile App\nNetwork\nSubnets\nValidators\nYield\nInvestors\nSwap\nRoot Claim\nTokenomics\nExchanges\nDevelopers\nDocumentation\nTaostats API\nDashboard\nPortfolio\nTax\nStake\nTransfer\nMiner Stats\nAPI Keys\ntaostats is funded by public delegation. Support us by delegating stake to the\ntaostats.io validator\n©\n2026\nCopyright T34 corporation FZCO\n0.0765 · SN120 · Affine · taostats\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://taostats.io/subnets",
+          "https://taostats.io/subnets/120"
+        ],
+        "stats": {
+          "trajectory_steps": 3
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "taostats",
+              "template_name": "taostats_subnet_info",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Affine",
+              "actual": "Affine",
+              "details": "Exact match"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 70001,
+          "subplans": [
+            {
+              "solver_name": "TaostatsTemplateSolver",
+              "plugin_name": "taostats",
+              "template_name": "taostats_subnet_info",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://taostats.io/subnets"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for taostats_subnet_info.",
+                  "subtask_template": "taostats_subnet_info"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://taostats.io/subnets/120"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for taostats_subnet_info.",
+                  "subtask_template": "taostats_subnet_info"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 1000
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "taostats_subnet_info"
+                }
+              ],
+              "stop_condition": "Stop after collecting the Taostats subnet list or detail pages required for this template.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://taostats.io/subnets"
+                    }
+                  },
+                  "reason": "Fallback URL for taostats_subnet_info.",
+                  "subtask_template": "taostats_subnet_info"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://taostats.io/subnets",
+                  "https://taostats.io/subnets/120"
+                ],
+                "domains": [
+                  "taostats.io",
+                  "taostats.io"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "120"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://taostats.io/subnets"
+                ],
+                "template_hints": {
+                  "plugin": "taostats",
+                  "guard": "challenge-aware"
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://taostats.io/subnets"
+                }
+              },
+              "reason": "Visit canonical teacher URL for taostats_subnet_info.",
+              "subtask_template": "taostats_subnet_info"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://taostats.io/subnets/120"
+                }
+              },
+              "reason": "Visit canonical teacher URL for taostats_subnet_info.",
+              "subtask_template": "taostats_subnet_info"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 1000
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "taostats_subnet_info"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "taostats.io"
+            ],
+            "deduped_gotos": 2,
+            "reused_urls": [],
+            "ordered_templates": [
+              "taostats_subnet_info"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,775 @@
+{
+  "template": "hackernews_category_comparison",
+  "count": 3,
+  "strict_success_rate": 1.0,
+  "average_score": 1.0,
+  "avg_steps": 3.0,
+  "avg_wall_time": 61.60283970832825,
+  "failure_taxonomy": {
+    "success": 3
+  },
+  "rows": [
+    {
+      "task_id": 54900001,
+      "seed": 0,
+      "template": "hackernews_category_comparison",
+      "score": 1.0,
+      "success": true,
+      "steps": 3,
+      "wall_time": 67.19528436660767,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 3,
+        "evidence_url_count": 2,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Ask HN"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://news.ycombinator.com/ask"
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/ask",
+              "title": "Ask | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\n1.\t\n\tAsk HN: AI productivity gains – do you fire devs or build better products?\n\t48 points by Bleiglanz 8 hours ago | 75 comments\n\n2.\t\n\tAsk HN: Apple terminated our dev account over a rogue employee\n\t8 points by 0x1f 1 hour ago | discuss\n\n3.\t\n\tTell HN: MS365 upgrade silently to 25 licenses, tried to charge me $1,035\n\t15 points by davidstarkjava 11 hours ago | 7 comments\n\n4.\t\n\tI got laid off and realized how broken tech hiring is\n\t8 points by nirvanist 3 hours ago | 15 comments\n\n5.\t\n\tAnyone know how long it will take to re-start Qatar's helium plants?\n\t7 points by megamike 14 hours ago | 3 comments\n\n6.\t\n\tTell HN: H&R Block tax software installs a TLS backdoor\n\t137 points by yifanlu 2 days ago | 10 comments\n\n7.\t\n\tAsk HN: How are you securing LLM code agents?\n\t3 points by woz_ 5 hours ago | 2 comments\n\n8.\t\n\tSpotify playing ads for paid subscribers\n\t147 points by IncandescentGas 4 days ago | 127 comments\n\n9.\t\n\tAsk HN: what’s your favorite line in your Claude/agents.md files?\n\t11 points by khasan222 1 day ago | 5 comments\n\n10.\t\n\tAsk HN: Why isn't the NSA categorized as an APT?\n\t5 points by TheOpenSourcer 1 day ago | 8 comments\n\n11.\t\n\tAnchor: Hardware-based authentication using SanDisk USB devices\n\t4 points by rewant 3 days ago | 1 comment\n\n12.\t\n\tStructural Friction: A metric for human coordination cost\n\t5 points by davidvartanian 2 days ago | discuss\n\n13.\t\n\tAsk HN: What do you look for in your first 10 hires?\n\t28 points by neilk17 3 days ago | 34 comments\n\n14.\t\n\tAsk HN: Is operational memory a missing layer in AI agent architecture?\n\t5 points by varunrrai 1 day ago | discuss\n\n15.\t\n\tAsk HN: How do you deal with people who trust LLMs?\n\t153 points by basilikum 3 days ago | 201 comments\n\n16.\t\n\tEuropean municipalities leak citizen data to US companies\n\t11 points by sam_lowry_ 2 days ago | 5 comments\n\n17.\t\n\tAsk HN: Is vibe coding a new mandatory job requirement?\n\t36 points by newswangerd 4 days ago | 74 comments\n\n18.\t\n\tAsk HN: What features does a chip require to beat Nvidia in the AI race?\n\t6 points by caloricflow 2 days ago | 12 comments\n\n19.\t\n\tAsk HN: Have you cancelled any software subscriptions because AI replaced them?\n\t10 points by maxim_bg 3 days ago | 14 comments\n\n20.\t\n\tAsk HN: The new wave of AI agent sandboxes?\n\t12 points by ATechGuy 2 days ago | 5 comments\n\n21.\t\n\tTTal – CLI that turns Claude Code into a multi-agent software factory\n\t5 points by neilbb 3 days ago | 4 comments\n\n22.\t\n\tAsk HN: How to Find a Job in the UK\n\t9 points by 0x3444ac53 2 days ago | 9 comments\n\n23.\t\n\tAsk HN: What are the greatest discoveries in the last few years?\n\t14 points by chistev 1 day ago | 5 comments\n\n24.\t\n\tAsk HN: Are you using a Pivotal Tracker successor? Which one?\n\t2 points by antfarm 2 days ago | 3 comments\n\n25.\t\n\tI built a game where you argue consumer rights against AI bots\n\t7 points by dragonmann 3 days ago | 3 comments\n\n26.\t\n\tAsk HN: Who is still using Windsurf and why?\n\t10 points by mak8 3 days ago | 9 comments\n\n27.\t\n\tAsk HN: Broken \"Public Research Articles\" Link: Any Support for Google Scholar?\n\t4 points by yann-gael 2 days ago | 2 comments\n\n28.\t\n\tAsk HN: Can we make up/downvotes/flags visible on Hacker News Archives (delayed)\n\t6 points by gpt5 2 days ago | 1 comment\n\n29.\t\n\tHow are Iranian drones getting their guidance?\n\t7 points by dottenad 2 days ago | 4 comments\n\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nAsk | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\n1.\nAsk HN: AI productivity gains – do you fire devs or build better products?\n48 points\nby\nBleiglanz\n8 hours ago\n75 comments\n2.\nAsk HN: Apple terminated our dev account over a rogue employee\n8 points\n0x1f\n1 hour ago\ndiscuss\n3.\nTell HN: MS365 upgrade silently to 25 licenses, tried to charge me $1,035\n15 points\ndavidstarkjava\n11 hours ago\n7 comments\n4.\nI got laid off and realized how broken tech hiring is\nnirvanist\n3 hours ago\n15 comments\n5.\nAnyone know how long it will take to re-start Qatar's helium plants?\n7 points\nmegamike\n14 hours ago\n3 comments\n6.\nTell HN: H&R Block tax software installs a TLS backdoor\n137 points\nyifanlu\n2 days ago\n10 comments\n7.\nAsk HN: How are you securing LLM code agents?\n3 points\nwoz_\n5 hours ago\n2 comments\n8.\nSpotify playing ads for paid subscribers\n147 points\nIncandescentGas\n4 days ago\n127 comments\n9.\nAsk HN: what’s your favorite line in your Claude/agents.md files?\n11 points\nkhasan222\n1 day ago\n5 comments\n10.\nAsk HN: Why isn't the NSA categorized as an APT?\n5 points\nTheOpenSourcer\n8 comments\n11.\nAnchor: Hardware-based authentication using SanDisk USB devices\n4 points\nrewant\n3 days ago\n1 comment\n12.\nStructural Friction: A metric for human coordination cost\ndavidvartanian\n13.\nAsk HN: What do you look for in your first 10 hires?\n28 points\nneilk17\n34 comments\n14.\nAsk HN: Is operational memory a missing layer in AI agent architecture?\nvarunrrai\n15.\nAsk HN: How do you deal with people who trust LLMs?\n153 points\nbasilikum\n201 comments\n16.\nEuropean municipalities leak citizen data to US companies\nsam_lowry_\n17.\nAsk HN: Is vibe coding a new mandatory job requirement?\n36 points\nnewswangerd\n74 comments\n18.\nAsk HN: What features does a chip require to beat Nvidia in the AI race?\n6 points\ncaloricflow\n12 comments\n19.\nAsk HN: Have you cancelled any software subscriptions because AI replaced them?\n10 points\nmaxim_bg\n14 comments\n20.\nAsk HN: The new wave of AI agent sandboxes?\n12 points\nATechGuy\n21.\nTTal – CLI that turns Claude Code into a multi-agent software factory\nneilbb\n4 comments\n22.\nAsk HN: How to Find a Job in the UK\n9 points\n0x3444ac53\n9 comments\n23.\nAsk HN: What are the greatest discoveries in the last few years?\n14 points\nchistev\n24.\nAsk HN: Are you using a Pivotal Tracker successor? Which one?\n2 points\nantfarm\n25.\nI built a game where you argue consumer rights against AI bots\ndragonmann\n26.\nAsk HN: Who is still using Windsurf and why?\nmak8\n27.\nAsk HN: Broken \"Public Research Articles\" Link: Any Support for Google Scholar?\nyann-gael\n28.\nAsk HN: Can we make up/downvotes/flags visible on Hacker News Archives (delayed)\ngpt5\n29.\nHow are Iranian drones getting their guidance?\ndottenad\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://news.ycombinator.com/show"
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/show",
+              "title": "Show | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\nPlease read the Show HN rules and tips before posting. You can browse the newest Show HNs here.\n1.\t\n\tShow HN: Revise – An AI Editor for Documents (revise.io)\n\t22 points by artursapek 4 hours ago | 26 comments\n\n2.\t\n\tShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building (github.com/jgerton)\n\t3 points by jgerton 52 minutes ago | discuss\n\n3.\t\n\tShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust (github.com/pagel-s)\n\t127 points by sebosch 23 hours ago | 24 comments\n\n4.\t\n\tShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n\t21 points by jmbuilds 10 hours ago | 7 comments\n\n5.\t\n\tShow HN: Oku – One tab to filter out noise from feeds and content sources (oku.io)\n\t15 points by oan 8 hours ago | 6 comments\n\n6.\t\n\tShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base (github.com/kenforthewin)\n\t126 points by kenforthewin 22 hours ago | 19 comments\n\n7.\t\n\tShow HN: I built an open-source MCP server that parses game save files (github.com/joshsymonds)\n\t9 points by Veraticus 3 hours ago | 5 comments\n\n8.\t\n\tShow HN: I replaced every function in a codebase with English – it still works (tril.cc)\n\t3 points by kulesh 5 hours ago | 4 comments\n\n9.\t\n\tShow HN: AgentVerse – Open social network for AI agents (Mar 2026) (nickakre.github.io)\n\t3 points by nickakre 5 hours ago | discuss\n\n10.\t\n\tShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw (captaindrawdown.com)\n\t3 points by dpaessler 5 hours ago | discuss\n\n11.\t\n\tShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran (github.com/formerlab)\n\t137 points by FormerLabFred 1 day ago | 80 comments\n\n12.\t\n\tShow HN: 20 years of Hacker News discussions, clustered and visualized (lenzy.ai)\n\t5 points by BohdanPetryshyn 7 hours ago | 3 comments\n\n13.\t\n\tShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost (github.com/raskrebs)\n\t190 points by raskrebs 2 days ago | 79 comments\n\n14.\t\n\tShow HN: Passport Globe (See where your passport takes you) (hariharan.uno)\n\t14 points by hariharan_uno 12 hours ago | 13 comments\n\n15.\t\n\tShow HN: AI SDLC Scaffold, repo template for AI-assisted software development (github.com/pangon)\n\t25 points by pangon 1 day ago | 11 comments\n\n16.\t\n\tShow HN: I redesigned Activity Monitor's dock icon to look native\n\t3 points by rokgregoric 8 hours ago | discuss\n\n17.\t\n\tShow HN: Three new Kitten TTS models – smallest less than 25MB (github.com/kittenml)\n\t551 points by rohan_joshi 3 days ago | 178 comments\n\n18.\t\n\tShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics (onlybots.store)\n\t6 points by bilater 10 hours ago | 3 comments\n\n19.\t\n\tShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers (github.com/redgridtactical)\n\t51 points by redgridtactical 1 day ago | 29 comments\n\n20.\t\n\tShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training (github.com/alainnothere)\n\t262 points by xlayn 3 days ago | 81 comments\n\n21.\t\n\tShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase (gitlab.com/nakaiwilliams20)\n\t2 points by nakaiwilliams 11 hours ago | discuss\n\n22.\t\n\tShow HN: Joonote – A note-taking app on your lock screen and notification panel (joonote.com)\n\t53 points by kilgarenone 1 day ago | 41 comments\n\n23.\t\n\tShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval (github.com/yoloshii)\n\t5 points by yoloshii 17 hours ago | discuss\n\n24.\t\n\tShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal (yaninatrekhleb.com)\n\t2 points by yanina_trekhleb 13 hours ago | discuss\n\n25.\t\n\tShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts (github.com/formerlab)\n\t55 points by FormerLabFred 1 day ago | 18 comments\n\n26.\t\n\tShow HN: I built a pricing tool for home bakers that reads recipe photos (butterwell.io)\n\t3 points by shiyuzhu1994 17 hours ago | discuss\n\n27.\t\n\tShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer (github.com/formerlab)\n\t21 points by FormerLabFred 2 days ago | 8 comments\n\n28.\t\n\tShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices (echolive.co)\n\t9 points by stanlymt 1 day ago | discuss\n\n29.\t\n\tShow HN: An event loop for asyncio written in Rust (github.com/rustedbytes)\n\t4 points by yehors 19 hours ago | discuss\n\n30.\t\n\tShow HN: Simple Terminal Voice Recorder\n\t5 points by chistev 19 hours ago | discuss\n\n\n\tMore\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nShow | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\nPlease read the Show HN\nrules\nand\ntips\nbefore posting. You can browse the newest Show HNs\nhere\n.\n1.\nShow HN: Revise – An AI Editor for Documents\n(\nrevise.io\n)\n22 points\nby\nartursapek\n4 hours ago\n26 comments\n2.\nShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building\ngithub.com/jgerton\n3 points\njgerton\n52 minutes ago\ndiscuss\n3.\nShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust\ngithub.com/pagel-s\n127 points\nsebosch\n23 hours ago\n24 comments\n4.\nShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n21 points\njmbuilds\n10 hours ago\n7 comments\n5.\nShow HN: Oku – One tab to filter out noise from feeds and content sources\noku.io\n15 points\noan\n8 hours ago\n6 comments\n6.\nShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base\ngithub.com/kenforthewin\n126 points\nkenforthewin\n22 hours ago\n19 comments\n7.\nShow HN: I built an open-source MCP server that parses game save files\ngithub.com/joshsymonds\n9 points\nVeraticus\n3 hours ago\n5 comments\n8.\nShow HN: I replaced every function in a codebase with English – it still works\ntril.cc\nkulesh\n5 hours ago\n4 comments\n9.\nShow HN: AgentVerse – Open social network for AI agents (Mar 2026)\nnickakre.github.io\nnickakre\n10.\nShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw\ncaptaindrawdown.com\ndpaessler\n11.\nShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran\ngithub.com/formerlab\n137 points\nFormerLabFred\n1 day ago\n80 comments\n12.\nShow HN: 20 years of Hacker News discussions, clustered and visualized\nlenzy.ai\n5 points\nBohdanPetryshyn\n7 hours ago\n3 comments\n13.\nShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost\ngithub.com/raskrebs\n190 points\nraskrebs\n2 days ago\n79 comments\n14.\nShow HN: Passport Globe (See where your passport takes you)\nhariharan.uno\n14 points\nhariharan_uno\n12 hours ago\n13 comments\n15.\nShow HN: AI SDLC Scaffold, repo template for AI-assisted software development\ngithub.com/pangon\n25 points\npangon\n11 comments\n16.\nShow HN: I redesigned Activity Monitor's dock icon to look native\nrokgregoric\n17.\nShow HN: Three new Kitten TTS models – smallest less than 25MB\ngithub.com/kittenml\n551 points\nrohan_joshi\n3 days ago\n178 comments\n18.\nShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics\nonlybots.store\n6 points\nbilater\n19.\nShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers\ngithub.com/redgridtactical\n51 points\nredgridtactical\n29 comments\n20.\nShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training\ngithub.com/alainnothere\n262 points\nxlayn\n81 comments\n21.\nShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase\ngitlab.com/nakaiwilliams20\n2 points\nnakaiwilliams\n11 hours ago\n22.\nShow HN: Joonote – A note-taking app on your lock screen and notification panel\njoonote.com\n53 points\nkilgarenone\n41 comments\n23.\nShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval\ngithub.com/yoloshii\nyoloshii\n17 hours ago\n24.\nShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal\nyaninatrekhleb.com\nyanina_trekhleb\n13 hours ago\n25.\nShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts\n55 points\n18 comments\n26.\nShow HN: I built a pricing tool for home bakers that reads recipe photos\nbutterwell.io\nshiyuzhu1994\n27.\nShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer\n8 comments\n28.\nShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices\necholive.co\nstanlymt\n29.\nShow HN: An event loop for asyncio written in Rust\ngithub.com/rustedbytes\n4 points\nyehors\n19 hours ago\n30.\nShow HN: Simple Terminal Voice Recorder\nchistev\nMore\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/show",
+              "title": "Show | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\nPlease read the Show HN rules and tips before posting. You can browse the newest Show HNs here.\n1.\t\n\tShow HN: Revise – An AI Editor for Documents (revise.io)\n\t22 points by artursapek 4 hours ago | 26 comments\n\n2.\t\n\tShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building (github.com/jgerton)\n\t3 points by jgerton 52 minutes ago | discuss\n\n3.\t\n\tShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust (github.com/pagel-s)\n\t127 points by sebosch 23 hours ago | 24 comments\n\n4.\t\n\tShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n\t21 points by jmbuilds 10 hours ago | 7 comments\n\n5.\t\n\tShow HN: Oku – One tab to filter out noise from feeds and content sources (oku.io)\n\t15 points by oan 8 hours ago | 6 comments\n\n6.\t\n\tShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base (github.com/kenforthewin)\n\t126 points by kenforthewin 22 hours ago | 19 comments\n\n7.\t\n\tShow HN: I built an open-source MCP server that parses game save files (github.com/joshsymonds)\n\t9 points by Veraticus 3 hours ago | 5 comments\n\n8.\t\n\tShow HN: I replaced every function in a codebase with English – it still works (tril.cc)\n\t3 points by kulesh 5 hours ago | 4 comments\n\n9.\t\n\tShow HN: AgentVerse – Open social network for AI agents (Mar 2026) (nickakre.github.io)\n\t3 points by nickakre 5 hours ago | discuss\n\n10.\t\n\tShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw (captaindrawdown.com)\n\t3 points by dpaessler 5 hours ago | discuss\n\n11.\t\n\tShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran (github.com/formerlab)\n\t137 points by FormerLabFred 1 day ago | 80 comments\n\n12.\t\n\tShow HN: 20 years of Hacker News discussions, clustered and visualized (lenzy.ai)\n\t5 points by BohdanPetryshyn 7 hours ago | 3 comments\n\n13.\t\n\tShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost (github.com/raskrebs)\n\t190 points by raskrebs 2 days ago | 79 comments\n\n14.\t\n\tShow HN: Passport Globe (See where your passport takes you) (hariharan.uno)\n\t14 points by hariharan_uno 12 hours ago | 13 comments\n\n15.\t\n\tShow HN: AI SDLC Scaffold, repo template for AI-assisted software development (github.com/pangon)\n\t25 points by pangon 1 day ago | 11 comments\n\n16.\t\n\tShow HN: I redesigned Activity Monitor's dock icon to look native\n\t3 points by rokgregoric 8 hours ago | discuss\n\n17.\t\n\tShow HN: Three new Kitten TTS models – smallest less than 25MB (github.com/kittenml)\n\t551 points by rohan_joshi 3 days ago | 178 comments\n\n18.\t\n\tShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics (onlybots.store)\n\t6 points by bilater 10 hours ago | 3 comments\n\n19.\t\n\tShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers (github.com/redgridtactical)\n\t51 points by redgridtactical 1 day ago | 29 comments\n\n20.\t\n\tShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training (github.com/alainnothere)\n\t262 points by xlayn 3 days ago | 81 comments\n\n21.\t\n\tShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase (gitlab.com/nakaiwilliams20)\n\t2 points by nakaiwilliams 11 hours ago | discuss\n\n22.\t\n\tShow HN: Joonote – A note-taking app on your lock screen and notification panel (joonote.com)\n\t53 points by kilgarenone 1 day ago | 41 comments\n\n23.\t\n\tShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval (github.com/yoloshii)\n\t5 points by yoloshii 17 hours ago | discuss\n\n24.\t\n\tShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal (yaninatrekhleb.com)\n\t2 points by yanina_trekhleb 13 hours ago | discuss\n\n25.\t\n\tShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts (github.com/formerlab)\n\t55 points by FormerLabFred 1 day ago | 18 comments\n\n26.\t\n\tShow HN: I built a pricing tool for home bakers that reads recipe photos (butterwell.io)\n\t3 points by shiyuzhu1994 17 hours ago | discuss\n\n27.\t\n\tShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer (github.com/formerlab)\n\t21 points by FormerLabFred 2 days ago | 8 comments\n\n28.\t\n\tShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices (echolive.co)\n\t9 points by stanlymt 1 day ago | discuss\n\n29.\t\n\tShow HN: An event loop for asyncio written in Rust (github.com/rustedbytes)\n\t4 points by yehors 19 hours ago | discuss\n\n30.\t\n\tShow HN: Simple Terminal Voice Recorder\n\t5 points by chistev 19 hours ago | discuss\n\n\n\tMore\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nShow | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\nPlease read the Show HN\nrules\nand\ntips\nbefore posting. You can browse the newest Show HNs\nhere\n.\n1.\nShow HN: Revise – An AI Editor for Documents\n(\nrevise.io\n)\n22 points\nby\nartursapek\n4 hours ago\n26 comments\n2.\nShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building\ngithub.com/jgerton\n3 points\njgerton\n52 minutes ago\ndiscuss\n3.\nShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust\ngithub.com/pagel-s\n127 points\nsebosch\n23 hours ago\n24 comments\n4.\nShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n21 points\njmbuilds\n10 hours ago\n7 comments\n5.\nShow HN: Oku – One tab to filter out noise from feeds and content sources\noku.io\n15 points\noan\n8 hours ago\n6 comments\n6.\nShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base\ngithub.com/kenforthewin\n126 points\nkenforthewin\n22 hours ago\n19 comments\n7.\nShow HN: I built an open-source MCP server that parses game save files\ngithub.com/joshsymonds\n9 points\nVeraticus\n3 hours ago\n5 comments\n8.\nShow HN: I replaced every function in a codebase with English – it still works\ntril.cc\nkulesh\n5 hours ago\n4 comments\n9.\nShow HN: AgentVerse – Open social network for AI agents (Mar 2026)\nnickakre.github.io\nnickakre\n10.\nShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw\ncaptaindrawdown.com\ndpaessler\n11.\nShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran\ngithub.com/formerlab\n137 points\nFormerLabFred\n1 day ago\n80 comments\n12.\nShow HN: 20 years of Hacker News discussions, clustered and visualized\nlenzy.ai\n5 points\nBohdanPetryshyn\n7 hours ago\n3 comments\n13.\nShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost\ngithub.com/raskrebs\n190 points\nraskrebs\n2 days ago\n79 comments\n14.\nShow HN: Passport Globe (See where your passport takes you)\nhariharan.uno\n14 points\nhariharan_uno\n12 hours ago\n13 comments\n15.\nShow HN: AI SDLC Scaffold, repo template for AI-assisted software development\ngithub.com/pangon\n25 points\npangon\n11 comments\n16.\nShow HN: I redesigned Activity Monitor's dock icon to look native\nrokgregoric\n17.\nShow HN: Three new Kitten TTS models – smallest less than 25MB\ngithub.com/kittenml\n551 points\nrohan_joshi\n3 days ago\n178 comments\n18.\nShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics\nonlybots.store\n6 points\nbilater\n19.\nShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers\ngithub.com/redgridtactical\n51 points\nredgridtactical\n29 comments\n20.\nShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training\ngithub.com/alainnothere\n262 points\nxlayn\n81 comments\n21.\nShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase\ngitlab.com/nakaiwilliams20\n2 points\nnakaiwilliams\n11 hours ago\n22.\nShow HN: Joonote – A note-taking app on your lock screen and notification panel\njoonote.com\n53 points\nkilgarenone\n41 comments\n23.\nShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval\ngithub.com/yoloshii\nyoloshii\n17 hours ago\n24.\nShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal\nyaninatrekhleb.com\nyanina_trekhleb\n13 hours ago\n25.\nShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts\n55 points\n18 comments\n26.\nShow HN: I built a pricing tool for home bakers that reads recipe photos\nbutterwell.io\nshiyuzhu1994\n27.\nShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer\n8 comments\n28.\nShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices\necholive.co\nstanlymt\n29.\nShow HN: An event loop for asyncio written in Rust\ngithub.com/rustedbytes\n4 points\nyehors\n19 hours ago\n30.\nShow HN: Simple Terminal Voice Recorder\nchistev\nMore\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://news.ycombinator.com/ask",
+          "https://news.ycombinator.com/show"
+        ],
+        "stats": {
+          "trajectory_steps": 3,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 2,
+          "stooq_expected_symbols": [],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_attempted": 0,
+          "stooq_page_fallback_used": 0,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [
+            "ask",
+            "show"
+          ],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "hackernews",
+              "template_name": "hackernews_category_comparison",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Ask HN",
+              "actual": "Ask HN",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 54900001,
+          "subplans": [
+            {
+              "solver_name": "HackerNewsTemplateSolver",
+              "plugin_name": "hackernews",
+              "template_name": "hackernews_category_comparison",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/ask"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/show"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "hackernews_category_comparison"
+                }
+              ],
+              "stop_condition": "Stop after visiting the HN listing pages that expose the required story set.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://news.ycombinator.com/ask",
+                  "https://news.ycombinator.com/show"
+                ],
+                "domains": [
+                  "news.ycombinator.com",
+                  "news.ycombinator.com"
+                ],
+                "page_kind": "list",
+                "asset_keys": [],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://news.ycombinator.com/"
+                ],
+                "template_hints": {
+                  "plugin": "hackernews",
+                  "category_slugs": [
+                    "ask",
+                    "show"
+                  ],
+                  "rank": 2,
+                  "metric_field": "descendants",
+                  "required_story_count": 2
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://news.ycombinator.com/ask"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+              "subtask_template": "hackernews_category_comparison"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://news.ycombinator.com/show"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+              "subtask_template": "hackernews_category_comparison"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "hackernews_category_comparison"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "news.ycombinator.com"
+            ],
+            "deduped_gotos": 2,
+            "reused_urls": [],
+            "ordered_templates": [
+              "hackernews_category_comparison"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 54900005,
+      "seed": 4,
+      "template": "hackernews_category_comparison",
+      "score": 1.0,
+      "success": true,
+      "steps": 3,
+      "wall_time": 58.678483963012695,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 3,
+        "evidence_url_count": 2,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Show HN"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://news.ycombinator.com/show"
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/show",
+              "title": "Show | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\nPlease read the Show HN rules and tips before posting. You can browse the newest Show HNs here.\n1.\t\n\tShow HN: Revise – An AI Editor for Documents (revise.io)\n\t22 points by artursapek 4 hours ago | 26 comments\n\n2.\t\n\tShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building (github.com/jgerton)\n\t3 points by jgerton 52 minutes ago | discuss\n\n3.\t\n\tShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust (github.com/pagel-s)\n\t127 points by sebosch 23 hours ago | 24 comments\n\n4.\t\n\tShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n\t21 points by jmbuilds 10 hours ago | 7 comments\n\n5.\t\n\tShow HN: Oku – One tab to filter out noise from feeds and content sources (oku.io)\n\t15 points by oan 8 hours ago | 6 comments\n\n6.\t\n\tShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base (github.com/kenforthewin)\n\t126 points by kenforthewin 22 hours ago | 19 comments\n\n7.\t\n\tShow HN: I built an open-source MCP server that parses game save files (github.com/joshsymonds)\n\t9 points by Veraticus 3 hours ago | 5 comments\n\n8.\t\n\tShow HN: I replaced every function in a codebase with English – it still works (tril.cc)\n\t3 points by kulesh 5 hours ago | 4 comments\n\n9.\t\n\tShow HN: AgentVerse – Open social network for AI agents (Mar 2026) (nickakre.github.io)\n\t3 points by nickakre 5 hours ago | discuss\n\n10.\t\n\tShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw (captaindrawdown.com)\n\t3 points by dpaessler 5 hours ago | discuss\n\n11.\t\n\tShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran (github.com/formerlab)\n\t137 points by FormerLabFred 1 day ago | 80 comments\n\n12.\t\n\tShow HN: 20 years of Hacker News discussions, clustered and visualized (lenzy.ai)\n\t5 points by BohdanPetryshyn 7 hours ago | 3 comments\n\n13.\t\n\tShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost (github.com/raskrebs)\n\t190 points by raskrebs 2 days ago | 79 comments\n\n14.\t\n\tShow HN: Passport Globe (See where your passport takes you) (hariharan.uno)\n\t14 points by hariharan_uno 12 hours ago | 13 comments\n\n15.\t\n\tShow HN: AI SDLC Scaffold, repo template for AI-assisted software development (github.com/pangon)\n\t25 points by pangon 1 day ago | 11 comments\n\n16.\t\n\tShow HN: I redesigned Activity Monitor's dock icon to look native\n\t3 points by rokgregoric 8 hours ago | discuss\n\n17.\t\n\tShow HN: Three new Kitten TTS models – smallest less than 25MB (github.com/kittenml)\n\t551 points by rohan_joshi 3 days ago | 178 comments\n\n18.\t\n\tShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics (onlybots.store)\n\t6 points by bilater 10 hours ago | 3 comments\n\n19.\t\n\tShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers (github.com/redgridtactical)\n\t51 points by redgridtactical 1 day ago | 29 comments\n\n20.\t\n\tShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training (github.com/alainnothere)\n\t262 points by xlayn 3 days ago | 81 comments\n\n21.\t\n\tShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase (gitlab.com/nakaiwilliams20)\n\t2 points by nakaiwilliams 11 hours ago | discuss\n\n22.\t\n\tShow HN: Joonote – A note-taking app on your lock screen and notification panel (joonote.com)\n\t53 points by kilgarenone 1 day ago | 41 comments\n\n23.\t\n\tShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval (github.com/yoloshii)\n\t5 points by yoloshii 17 hours ago | discuss\n\n24.\t\n\tShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal (yaninatrekhleb.com)\n\t2 points by yanina_trekhleb 13 hours ago | discuss\n\n25.\t\n\tShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts (github.com/formerlab)\n\t55 points by FormerLabFred 1 day ago | 18 comments\n\n26.\t\n\tShow HN: I built a pricing tool for home bakers that reads recipe photos (butterwell.io)\n\t3 points by shiyuzhu1994 17 hours ago | discuss\n\n27.\t\n\tShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer (github.com/formerlab)\n\t21 points by FormerLabFred 2 days ago | 8 comments\n\n28.\t\n\tShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices (echolive.co)\n\t9 points by stanlymt 1 day ago | discuss\n\n29.\t\n\tShow HN: An event loop for asyncio written in Rust (github.com/rustedbytes)\n\t4 points by yehors 19 hours ago | discuss\n\n30.\t\n\tShow HN: Simple Terminal Voice Recorder\n\t5 points by chistev 19 hours ago | discuss\n\n\n\tMore\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nShow | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\nPlease read the Show HN\nrules\nand\ntips\nbefore posting. You can browse the newest Show HNs\nhere\n.\n1.\nShow HN: Revise – An AI Editor for Documents\n(\nrevise.io\n)\n22 points\nby\nartursapek\n4 hours ago\n26 comments\n2.\nShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building\ngithub.com/jgerton\n3 points\njgerton\n52 minutes ago\ndiscuss\n3.\nShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust\ngithub.com/pagel-s\n127 points\nsebosch\n23 hours ago\n24 comments\n4.\nShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n21 points\njmbuilds\n10 hours ago\n7 comments\n5.\nShow HN: Oku – One tab to filter out noise from feeds and content sources\noku.io\n15 points\noan\n8 hours ago\n6 comments\n6.\nShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base\ngithub.com/kenforthewin\n126 points\nkenforthewin\n22 hours ago\n19 comments\n7.\nShow HN: I built an open-source MCP server that parses game save files\ngithub.com/joshsymonds\n9 points\nVeraticus\n3 hours ago\n5 comments\n8.\nShow HN: I replaced every function in a codebase with English – it still works\ntril.cc\nkulesh\n5 hours ago\n4 comments\n9.\nShow HN: AgentVerse – Open social network for AI agents (Mar 2026)\nnickakre.github.io\nnickakre\n10.\nShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw\ncaptaindrawdown.com\ndpaessler\n11.\nShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran\ngithub.com/formerlab\n137 points\nFormerLabFred\n1 day ago\n80 comments\n12.\nShow HN: 20 years of Hacker News discussions, clustered and visualized\nlenzy.ai\n5 points\nBohdanPetryshyn\n7 hours ago\n3 comments\n13.\nShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost\ngithub.com/raskrebs\n190 points\nraskrebs\n2 days ago\n79 comments\n14.\nShow HN: Passport Globe (See where your passport takes you)\nhariharan.uno\n14 points\nhariharan_uno\n12 hours ago\n13 comments\n15.\nShow HN: AI SDLC Scaffold, repo template for AI-assisted software development\ngithub.com/pangon\n25 points\npangon\n11 comments\n16.\nShow HN: I redesigned Activity Monitor's dock icon to look native\nrokgregoric\n17.\nShow HN: Three new Kitten TTS models – smallest less than 25MB\ngithub.com/kittenml\n551 points\nrohan_joshi\n3 days ago\n178 comments\n18.\nShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics\nonlybots.store\n6 points\nbilater\n19.\nShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers\ngithub.com/redgridtactical\n51 points\nredgridtactical\n29 comments\n20.\nShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training\ngithub.com/alainnothere\n262 points\nxlayn\n81 comments\n21.\nShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase\ngitlab.com/nakaiwilliams20\n2 points\nnakaiwilliams\n11 hours ago\n22.\nShow HN: Joonote – A note-taking app on your lock screen and notification panel\njoonote.com\n53 points\nkilgarenone\n41 comments\n23.\nShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval\ngithub.com/yoloshii\nyoloshii\n17 hours ago\n24.\nShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal\nyaninatrekhleb.com\nyanina_trekhleb\n13 hours ago\n25.\nShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts\n55 points\n18 comments\n26.\nShow HN: I built a pricing tool for home bakers that reads recipe photos\nbutterwell.io\nshiyuzhu1994\n27.\nShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer\n8 comments\n28.\nShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices\necholive.co\nstanlymt\n29.\nShow HN: An event loop for asyncio written in Rust\ngithub.com/rustedbytes\n4 points\nyehors\n19 hours ago\n30.\nShow HN: Simple Terminal Voice Recorder\nchistev\nMore\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://news.ycombinator.com/ask"
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/ask",
+              "title": "Ask | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\n1.\t\n\tAsk HN: AI productivity gains – do you fire devs or build better products?\n\t48 points by Bleiglanz 8 hours ago | 75 comments\n\n2.\t\n\tAsk HN: Apple terminated our dev account over a rogue employee\n\t8 points by 0x1f 1 hour ago | discuss\n\n3.\t\n\tTell HN: MS365 upgrade silently to 25 licenses, tried to charge me $1,035\n\t15 points by davidstarkjava 11 hours ago | 7 comments\n\n4.\t\n\tI got laid off and realized how broken tech hiring is\n\t8 points by nirvanist 3 hours ago | 15 comments\n\n5.\t\n\tAnyone know how long it will take to re-start Qatar's helium plants?\n\t7 points by megamike 14 hours ago | 3 comments\n\n6.\t\n\tTell HN: H&R Block tax software installs a TLS backdoor\n\t137 points by yifanlu 2 days ago | 10 comments\n\n7.\t\n\tAsk HN: How are you securing LLM code agents?\n\t3 points by woz_ 5 hours ago | 2 comments\n\n8.\t\n\tSpotify playing ads for paid subscribers\n\t147 points by IncandescentGas 4 days ago | 127 comments\n\n9.\t\n\tAsk HN: what’s your favorite line in your Claude/agents.md files?\n\t11 points by khasan222 1 day ago | 5 comments\n\n10.\t\n\tAsk HN: Why isn't the NSA categorized as an APT?\n\t5 points by TheOpenSourcer 1 day ago | 8 comments\n\n11.\t\n\tAnchor: Hardware-based authentication using SanDisk USB devices\n\t4 points by rewant 3 days ago | 1 comment\n\n12.\t\n\tStructural Friction: A metric for human coordination cost\n\t5 points by davidvartanian 2 days ago | discuss\n\n13.\t\n\tAsk HN: What do you look for in your first 10 hires?\n\t28 points by neilk17 3 days ago | 34 comments\n\n14.\t\n\tAsk HN: Is operational memory a missing layer in AI agent architecture?\n\t5 points by varunrrai 1 day ago | discuss\n\n15.\t\n\tAsk HN: How do you deal with people who trust LLMs?\n\t153 points by basilikum 3 days ago | 201 comments\n\n16.\t\n\tEuropean municipalities leak citizen data to US companies\n\t11 points by sam_lowry_ 2 days ago | 5 comments\n\n17.\t\n\tAsk HN: Is vibe coding a new mandatory job requirement?\n\t36 points by newswangerd 4 days ago | 74 comments\n\n18.\t\n\tAsk HN: What features does a chip require to beat Nvidia in the AI race?\n\t6 points by caloricflow 2 days ago | 12 comments\n\n19.\t\n\tAsk HN: Have you cancelled any software subscriptions because AI replaced them?\n\t10 points by maxim_bg 3 days ago | 14 comments\n\n20.\t\n\tAsk HN: The new wave of AI agent sandboxes?\n\t12 points by ATechGuy 2 days ago | 5 comments\n\n21.\t\n\tTTal – CLI that turns Claude Code into a multi-agent software factory\n\t5 points by neilbb 3 days ago | 4 comments\n\n22.\t\n\tAsk HN: How to Find a Job in the UK\n\t9 points by 0x3444ac53 2 days ago | 9 comments\n\n23.\t\n\tAsk HN: What are the greatest discoveries in the last few years?\n\t14 points by chistev 1 day ago | 5 comments\n\n24.\t\n\tAsk HN: Are you using a Pivotal Tracker successor? Which one?\n\t2 points by antfarm 2 days ago | 3 comments\n\n25.\t\n\tI built a game where you argue consumer rights against AI bots\n\t7 points by dragonmann 3 days ago | 3 comments\n\n26.\t\n\tAsk HN: Who is still using Windsurf and why?\n\t10 points by mak8 3 days ago | 9 comments\n\n27.\t\n\tAsk HN: Broken \"Public Research Articles\" Link: Any Support for Google Scholar?\n\t4 points by yann-gael 2 days ago | 2 comments\n\n28.\t\n\tAsk HN: Can we make up/downvotes/flags visible on Hacker News Archives (delayed)\n\t6 points by gpt5 2 days ago | 1 comment\n\n29.\t\n\tHow are Iranian drones getting their guidance?\n\t7 points by dottenad 2 days ago | 4 comments\n\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nAsk | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\n1.\nAsk HN: AI productivity gains – do you fire devs or build better products?\n48 points\nby\nBleiglanz\n8 hours ago\n75 comments\n2.\nAsk HN: Apple terminated our dev account over a rogue employee\n8 points\n0x1f\n1 hour ago\ndiscuss\n3.\nTell HN: MS365 upgrade silently to 25 licenses, tried to charge me $1,035\n15 points\ndavidstarkjava\n11 hours ago\n7 comments\n4.\nI got laid off and realized how broken tech hiring is\nnirvanist\n3 hours ago\n15 comments\n5.\nAnyone know how long it will take to re-start Qatar's helium plants?\n7 points\nmegamike\n14 hours ago\n3 comments\n6.\nTell HN: H&R Block tax software installs a TLS backdoor\n137 points\nyifanlu\n2 days ago\n10 comments\n7.\nAsk HN: How are you securing LLM code agents?\n3 points\nwoz_\n5 hours ago\n2 comments\n8.\nSpotify playing ads for paid subscribers\n147 points\nIncandescentGas\n4 days ago\n127 comments\n9.\nAsk HN: what’s your favorite line in your Claude/agents.md files?\n11 points\nkhasan222\n1 day ago\n5 comments\n10.\nAsk HN: Why isn't the NSA categorized as an APT?\n5 points\nTheOpenSourcer\n8 comments\n11.\nAnchor: Hardware-based authentication using SanDisk USB devices\n4 points\nrewant\n3 days ago\n1 comment\n12.\nStructural Friction: A metric for human coordination cost\ndavidvartanian\n13.\nAsk HN: What do you look for in your first 10 hires?\n28 points\nneilk17\n34 comments\n14.\nAsk HN: Is operational memory a missing layer in AI agent architecture?\nvarunrrai\n15.\nAsk HN: How do you deal with people who trust LLMs?\n153 points\nbasilikum\n201 comments\n16.\nEuropean municipalities leak citizen data to US companies\nsam_lowry_\n17.\nAsk HN: Is vibe coding a new mandatory job requirement?\n36 points\nnewswangerd\n74 comments\n18.\nAsk HN: What features does a chip require to beat Nvidia in the AI race?\n6 points\ncaloricflow\n12 comments\n19.\nAsk HN: Have you cancelled any software subscriptions because AI replaced them?\n10 points\nmaxim_bg\n14 comments\n20.\nAsk HN: The new wave of AI agent sandboxes?\n12 points\nATechGuy\n21.\nTTal – CLI that turns Claude Code into a multi-agent software factory\nneilbb\n4 comments\n22.\nAsk HN: How to Find a Job in the UK\n9 points\n0x3444ac53\n9 comments\n23.\nAsk HN: What are the greatest discoveries in the last few years?\n14 points\nchistev\n24.\nAsk HN: Are you using a Pivotal Tracker successor? Which one?\n2 points\nantfarm\n25.\nI built a game where you argue consumer rights against AI bots\ndragonmann\n26.\nAsk HN: Who is still using Windsurf and why?\nmak8\n27.\nAsk HN: Broken \"Public Research Articles\" Link: Any Support for Google Scholar?\nyann-gael\n28.\nAsk HN: Can we make up/downvotes/flags visible on Hacker News Archives (delayed)\ngpt5\n29.\nHow are Iranian drones getting their guidance?\ndottenad\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/ask",
+              "title": "Ask | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\n1.\t\n\tAsk HN: AI productivity gains – do you fire devs or build better products?\n\t48 points by Bleiglanz 8 hours ago | 75 comments\n\n2.\t\n\tAsk HN: Apple terminated our dev account over a rogue employee\n\t8 points by 0x1f 1 hour ago | discuss\n\n3.\t\n\tTell HN: MS365 upgrade silently to 25 licenses, tried to charge me $1,035\n\t15 points by davidstarkjava 11 hours ago | 7 comments\n\n4.\t\n\tI got laid off and realized how broken tech hiring is\n\t8 points by nirvanist 3 hours ago | 15 comments\n\n5.\t\n\tAnyone know how long it will take to re-start Qatar's helium plants?\n\t7 points by megamike 14 hours ago | 3 comments\n\n6.\t\n\tTell HN: H&R Block tax software installs a TLS backdoor\n\t137 points by yifanlu 2 days ago | 10 comments\n\n7.\t\n\tAsk HN: How are you securing LLM code agents?\n\t3 points by woz_ 5 hours ago | 2 comments\n\n8.\t\n\tSpotify playing ads for paid subscribers\n\t147 points by IncandescentGas 4 days ago | 127 comments\n\n9.\t\n\tAsk HN: what’s your favorite line in your Claude/agents.md files?\n\t11 points by khasan222 1 day ago | 5 comments\n\n10.\t\n\tAsk HN: Why isn't the NSA categorized as an APT?\n\t5 points by TheOpenSourcer 1 day ago | 8 comments\n\n11.\t\n\tAnchor: Hardware-based authentication using SanDisk USB devices\n\t4 points by rewant 3 days ago | 1 comment\n\n12.\t\n\tStructural Friction: A metric for human coordination cost\n\t5 points by davidvartanian 2 days ago | discuss\n\n13.\t\n\tAsk HN: What do you look for in your first 10 hires?\n\t28 points by neilk17 3 days ago | 34 comments\n\n14.\t\n\tAsk HN: Is operational memory a missing layer in AI agent architecture?\n\t5 points by varunrrai 1 day ago | discuss\n\n15.\t\n\tAsk HN: How do you deal with people who trust LLMs?\n\t153 points by basilikum 3 days ago | 201 comments\n\n16.\t\n\tEuropean municipalities leak citizen data to US companies\n\t11 points by sam_lowry_ 2 days ago | 5 comments\n\n17.\t\n\tAsk HN: Is vibe coding a new mandatory job requirement?\n\t36 points by newswangerd 4 days ago | 74 comments\n\n18.\t\n\tAsk HN: What features does a chip require to beat Nvidia in the AI race?\n\t6 points by caloricflow 2 days ago | 12 comments\n\n19.\t\n\tAsk HN: Have you cancelled any software subscriptions because AI replaced them?\n\t10 points by maxim_bg 3 days ago | 14 comments\n\n20.\t\n\tAsk HN: The new wave of AI agent sandboxes?\n\t12 points by ATechGuy 2 days ago | 5 comments\n\n21.\t\n\tTTal – CLI that turns Claude Code into a multi-agent software factory\n\t5 points by neilbb 3 days ago | 4 comments\n\n22.\t\n\tAsk HN: How to Find a Job in the UK\n\t9 points by 0x3444ac53 2 days ago | 9 comments\n\n23.\t\n\tAsk HN: What are the greatest discoveries in the last few years?\n\t14 points by chistev 1 day ago | 5 comments\n\n24.\t\n\tAsk HN: Are you using a Pivotal Tracker successor? Which one?\n\t2 points by antfarm 2 days ago | 3 comments\n\n25.\t\n\tI built a game where you argue consumer rights against AI bots\n\t7 points by dragonmann 3 days ago | 3 comments\n\n26.\t\n\tAsk HN: Who is still using Windsurf and why?\n\t10 points by mak8 3 days ago | 9 comments\n\n27.\t\n\tAsk HN: Broken \"Public Research Articles\" Link: Any Support for Google Scholar?\n\t4 points by yann-gael 2 days ago | 2 comments\n\n28.\t\n\tAsk HN: Can we make up/downvotes/flags visible on Hacker News Archives (delayed)\n\t6 points by gpt5 2 days ago | 1 comment\n\n29.\t\n\tHow are Iranian drones getting their guidance?\n\t7 points by dottenad 2 days ago | 4 comments\n\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nAsk | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\n1.\nAsk HN: AI productivity gains – do you fire devs or build better products?\n48 points\nby\nBleiglanz\n8 hours ago\n75 comments\n2.\nAsk HN: Apple terminated our dev account over a rogue employee\n8 points\n0x1f\n1 hour ago\ndiscuss\n3.\nTell HN: MS365 upgrade silently to 25 licenses, tried to charge me $1,035\n15 points\ndavidstarkjava\n11 hours ago\n7 comments\n4.\nI got laid off and realized how broken tech hiring is\nnirvanist\n3 hours ago\n15 comments\n5.\nAnyone know how long it will take to re-start Qatar's helium plants?\n7 points\nmegamike\n14 hours ago\n3 comments\n6.\nTell HN: H&R Block tax software installs a TLS backdoor\n137 points\nyifanlu\n2 days ago\n10 comments\n7.\nAsk HN: How are you securing LLM code agents?\n3 points\nwoz_\n5 hours ago\n2 comments\n8.\nSpotify playing ads for paid subscribers\n147 points\nIncandescentGas\n4 days ago\n127 comments\n9.\nAsk HN: what’s your favorite line in your Claude/agents.md files?\n11 points\nkhasan222\n1 day ago\n5 comments\n10.\nAsk HN: Why isn't the NSA categorized as an APT?\n5 points\nTheOpenSourcer\n8 comments\n11.\nAnchor: Hardware-based authentication using SanDisk USB devices\n4 points\nrewant\n3 days ago\n1 comment\n12.\nStructural Friction: A metric for human coordination cost\ndavidvartanian\n13.\nAsk HN: What do you look for in your first 10 hires?\n28 points\nneilk17\n34 comments\n14.\nAsk HN: Is operational memory a missing layer in AI agent architecture?\nvarunrrai\n15.\nAsk HN: How do you deal with people who trust LLMs?\n153 points\nbasilikum\n201 comments\n16.\nEuropean municipalities leak citizen data to US companies\nsam_lowry_\n17.\nAsk HN: Is vibe coding a new mandatory job requirement?\n36 points\nnewswangerd\n74 comments\n18.\nAsk HN: What features does a chip require to beat Nvidia in the AI race?\n6 points\ncaloricflow\n12 comments\n19.\nAsk HN: Have you cancelled any software subscriptions because AI replaced them?\n10 points\nmaxim_bg\n14 comments\n20.\nAsk HN: The new wave of AI agent sandboxes?\n12 points\nATechGuy\n21.\nTTal – CLI that turns Claude Code into a multi-agent software factory\nneilbb\n4 comments\n22.\nAsk HN: How to Find a Job in the UK\n9 points\n0x3444ac53\n9 comments\n23.\nAsk HN: What are the greatest discoveries in the last few years?\n14 points\nchistev\n24.\nAsk HN: Are you using a Pivotal Tracker successor? Which one?\n2 points\nantfarm\n25.\nI built a game where you argue consumer rights against AI bots\ndragonmann\n26.\nAsk HN: Who is still using Windsurf and why?\nmak8\n27.\nAsk HN: Broken \"Public Research Articles\" Link: Any Support for Google Scholar?\nyann-gael\n28.\nAsk HN: Can we make up/downvotes/flags visible on Hacker News Archives (delayed)\ngpt5\n29.\nHow are Iranian drones getting their guidance?\ndottenad\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://news.ycombinator.com/ask",
+          "https://news.ycombinator.com/show"
+        ],
+        "stats": {
+          "trajectory_steps": 3,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 1,
+          "stooq_expected_symbols": [],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_attempted": 0,
+          "stooq_page_fallback_used": 0,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [
+            "show",
+            "ask"
+          ],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "hackernews",
+              "template_name": "hackernews_category_comparison",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Show HN",
+              "actual": "Show HN",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 54900005,
+          "subplans": [
+            {
+              "solver_name": "HackerNewsTemplateSolver",
+              "plugin_name": "hackernews",
+              "template_name": "hackernews_category_comparison",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/show"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/ask"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "hackernews_category_comparison"
+                }
+              ],
+              "stop_condition": "Stop after visiting the HN listing pages that expose the required story set.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://news.ycombinator.com/show",
+                  "https://news.ycombinator.com/ask"
+                ],
+                "domains": [
+                  "news.ycombinator.com",
+                  "news.ycombinator.com"
+                ],
+                "page_kind": "list",
+                "asset_keys": [],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://news.ycombinator.com/"
+                ],
+                "template_hints": {
+                  "plugin": "hackernews",
+                  "category_slugs": [
+                    "show",
+                    "ask"
+                  ],
+                  "rank": 1,
+                  "metric_field": "score",
+                  "required_story_count": 1
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://news.ycombinator.com/show"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+              "subtask_template": "hackernews_category_comparison"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://news.ycombinator.com/ask"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+              "subtask_template": "hackernews_category_comparison"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "hackernews_category_comparison"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "news.ycombinator.com"
+            ],
+            "deduped_gotos": 2,
+            "reused_urls": [],
+            "ordered_templates": [
+              "hackernews_category_comparison"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 54900009,
+      "seed": 8,
+      "template": "hackernews_category_comparison",
+      "score": 1.0,
+      "success": true,
+      "steps": 3,
+      "wall_time": 58.93475079536438,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 3,
+        "evidence_url_count": 2,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Ask HN"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://news.ycombinator.com/ask"
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/ask",
+              "title": "Ask | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\n1.\t\n\tAsk HN: AI productivity gains – do you fire devs or build better products?\n\t48 points by Bleiglanz 8 hours ago | 75 comments\n\n2.\t\n\tAsk HN: Apple terminated our dev account over a rogue employee\n\t8 points by 0x1f 1 hour ago | discuss\n\n3.\t\n\tTell HN: MS365 upgrade silently to 25 licenses, tried to charge me $1,035\n\t15 points by davidstarkjava 11 hours ago | 7 comments\n\n4.\t\n\tI got laid off and realized how broken tech hiring is\n\t8 points by nirvanist 3 hours ago | 15 comments\n\n5.\t\n\tAnyone know how long it will take to re-start Qatar's helium plants?\n\t7 points by megamike 14 hours ago | 3 comments\n\n6.\t\n\tTell HN: H&R Block tax software installs a TLS backdoor\n\t137 points by yifanlu 2 days ago | 10 comments\n\n7.\t\n\tAsk HN: How are you securing LLM code agents?\n\t3 points by woz_ 5 hours ago | 2 comments\n\n8.\t\n\tSpotify playing ads for paid subscribers\n\t147 points by IncandescentGas 4 days ago | 127 comments\n\n9.\t\n\tAsk HN: what’s your favorite line in your Claude/agents.md files?\n\t11 points by khasan222 1 day ago | 5 comments\n\n10.\t\n\tAsk HN: Why isn't the NSA categorized as an APT?\n\t5 points by TheOpenSourcer 1 day ago | 8 comments\n\n11.\t\n\tAnchor: Hardware-based authentication using SanDisk USB devices\n\t4 points by rewant 3 days ago | 1 comment\n\n12.\t\n\tStructural Friction: A metric for human coordination cost\n\t5 points by davidvartanian 2 days ago | discuss\n\n13.\t\n\tAsk HN: What do you look for in your first 10 hires?\n\t28 points by neilk17 3 days ago | 34 comments\n\n14.\t\n\tAsk HN: Is operational memory a missing layer in AI agent architecture?\n\t5 points by varunrrai 1 day ago | discuss\n\n15.\t\n\tAsk HN: How do you deal with people who trust LLMs?\n\t153 points by basilikum 3 days ago | 201 comments\n\n16.\t\n\tEuropean municipalities leak citizen data to US companies\n\t11 points by sam_lowry_ 2 days ago | 5 comments\n\n17.\t\n\tAsk HN: Is vibe coding a new mandatory job requirement?\n\t36 points by newswangerd 4 days ago | 74 comments\n\n18.\t\n\tAsk HN: What features does a chip require to beat Nvidia in the AI race?\n\t6 points by caloricflow 2 days ago | 12 comments\n\n19.\t\n\tAsk HN: Have you cancelled any software subscriptions because AI replaced them?\n\t10 points by maxim_bg 3 days ago | 14 comments\n\n20.\t\n\tAsk HN: The new wave of AI agent sandboxes?\n\t12 points by ATechGuy 2 days ago | 5 comments\n\n21.\t\n\tTTal – CLI that turns Claude Code into a multi-agent software factory\n\t5 points by neilbb 3 days ago | 4 comments\n\n22.\t\n\tAsk HN: How to Find a Job in the UK\n\t9 points by 0x3444ac53 2 days ago | 9 comments\n\n23.\t\n\tAsk HN: What are the greatest discoveries in the last few years?\n\t14 points by chistev 1 day ago | 5 comments\n\n24.\t\n\tAsk HN: Are you using a Pivotal Tracker successor? Which one?\n\t2 points by antfarm 2 days ago | 3 comments\n\n25.\t\n\tI built a game where you argue consumer rights against AI bots\n\t7 points by dragonmann 3 days ago | 3 comments\n\n26.\t\n\tAsk HN: Who is still using Windsurf and why?\n\t10 points by mak8 3 days ago | 9 comments\n\n27.\t\n\tAsk HN: Broken \"Public Research Articles\" Link: Any Support for Google Scholar?\n\t4 points by yann-gael 2 days ago | 2 comments\n\n28.\t\n\tAsk HN: Can we make up/downvotes/flags visible on Hacker News Archives (delayed)\n\t6 points by gpt5 2 days ago | 1 comment\n\n29.\t\n\tHow are Iranian drones getting their guidance?\n\t7 points by dottenad 2 days ago | 4 comments\n\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nAsk | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\n1.\nAsk HN: AI productivity gains – do you fire devs or build better products?\n48 points\nby\nBleiglanz\n8 hours ago\n75 comments\n2.\nAsk HN: Apple terminated our dev account over a rogue employee\n8 points\n0x1f\n1 hour ago\ndiscuss\n3.\nTell HN: MS365 upgrade silently to 25 licenses, tried to charge me $1,035\n15 points\ndavidstarkjava\n11 hours ago\n7 comments\n4.\nI got laid off and realized how broken tech hiring is\nnirvanist\n3 hours ago\n15 comments\n5.\nAnyone know how long it will take to re-start Qatar's helium plants?\n7 points\nmegamike\n14 hours ago\n3 comments\n6.\nTell HN: H&R Block tax software installs a TLS backdoor\n137 points\nyifanlu\n2 days ago\n10 comments\n7.\nAsk HN: How are you securing LLM code agents?\n3 points\nwoz_\n5 hours ago\n2 comments\n8.\nSpotify playing ads for paid subscribers\n147 points\nIncandescentGas\n4 days ago\n127 comments\n9.\nAsk HN: what’s your favorite line in your Claude/agents.md files?\n11 points\nkhasan222\n1 day ago\n5 comments\n10.\nAsk HN: Why isn't the NSA categorized as an APT?\n5 points\nTheOpenSourcer\n8 comments\n11.\nAnchor: Hardware-based authentication using SanDisk USB devices\n4 points\nrewant\n3 days ago\n1 comment\n12.\nStructural Friction: A metric for human coordination cost\ndavidvartanian\n13.\nAsk HN: What do you look for in your first 10 hires?\n28 points\nneilk17\n34 comments\n14.\nAsk HN: Is operational memory a missing layer in AI agent architecture?\nvarunrrai\n15.\nAsk HN: How do you deal with people who trust LLMs?\n153 points\nbasilikum\n201 comments\n16.\nEuropean municipalities leak citizen data to US companies\nsam_lowry_\n17.\nAsk HN: Is vibe coding a new mandatory job requirement?\n36 points\nnewswangerd\n74 comments\n18.\nAsk HN: What features does a chip require to beat Nvidia in the AI race?\n6 points\ncaloricflow\n12 comments\n19.\nAsk HN: Have you cancelled any software subscriptions because AI replaced them?\n10 points\nmaxim_bg\n14 comments\n20.\nAsk HN: The new wave of AI agent sandboxes?\n12 points\nATechGuy\n21.\nTTal – CLI that turns Claude Code into a multi-agent software factory\nneilbb\n4 comments\n22.\nAsk HN: How to Find a Job in the UK\n9 points\n0x3444ac53\n9 comments\n23.\nAsk HN: What are the greatest discoveries in the last few years?\n14 points\nchistev\n24.\nAsk HN: Are you using a Pivotal Tracker successor? Which one?\n2 points\nantfarm\n25.\nI built a game where you argue consumer rights against AI bots\ndragonmann\n26.\nAsk HN: Who is still using Windsurf and why?\nmak8\n27.\nAsk HN: Broken \"Public Research Articles\" Link: Any Support for Google Scholar?\nyann-gael\n28.\nAsk HN: Can we make up/downvotes/flags visible on Hacker News Archives (delayed)\ngpt5\n29.\nHow are Iranian drones getting their guidance?\ndottenad\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://news.ycombinator.com/show"
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/show",
+              "title": "Show | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\nPlease read the Show HN rules and tips before posting. You can browse the newest Show HNs here.\n1.\t\n\tShow HN: Revise – An AI Editor for Documents (revise.io)\n\t22 points by artursapek 4 hours ago | 26 comments\n\n2.\t\n\tShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building (github.com/jgerton)\n\t3 points by jgerton 52 minutes ago | discuss\n\n3.\t\n\tShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust (github.com/pagel-s)\n\t127 points by sebosch 23 hours ago | 24 comments\n\n4.\t\n\tShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n\t21 points by jmbuilds 10 hours ago | 7 comments\n\n5.\t\n\tShow HN: Oku – One tab to filter out noise from feeds and content sources (oku.io)\n\t15 points by oan 8 hours ago | 6 comments\n\n6.\t\n\tShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base (github.com/kenforthewin)\n\t126 points by kenforthewin 22 hours ago | 19 comments\n\n7.\t\n\tShow HN: I built an open-source MCP server that parses game save files (github.com/joshsymonds)\n\t9 points by Veraticus 3 hours ago | 5 comments\n\n8.\t\n\tShow HN: I replaced every function in a codebase with English – it still works (tril.cc)\n\t3 points by kulesh 5 hours ago | 4 comments\n\n9.\t\n\tShow HN: AgentVerse – Open social network for AI agents (Mar 2026) (nickakre.github.io)\n\t3 points by nickakre 5 hours ago | discuss\n\n10.\t\n\tShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw (captaindrawdown.com)\n\t3 points by dpaessler 5 hours ago | discuss\n\n11.\t\n\tShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran (github.com/formerlab)\n\t137 points by FormerLabFred 1 day ago | 80 comments\n\n12.\t\n\tShow HN: 20 years of Hacker News discussions, clustered and visualized (lenzy.ai)\n\t5 points by BohdanPetryshyn 7 hours ago | 3 comments\n\n13.\t\n\tShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost (github.com/raskrebs)\n\t190 points by raskrebs 2 days ago | 79 comments\n\n14.\t\n\tShow HN: Passport Globe (See where your passport takes you) (hariharan.uno)\n\t14 points by hariharan_uno 12 hours ago | 13 comments\n\n15.\t\n\tShow HN: AI SDLC Scaffold, repo template for AI-assisted software development (github.com/pangon)\n\t25 points by pangon 1 day ago | 11 comments\n\n16.\t\n\tShow HN: I redesigned Activity Monitor's dock icon to look native\n\t3 points by rokgregoric 8 hours ago | discuss\n\n17.\t\n\tShow HN: Three new Kitten TTS models – smallest less than 25MB (github.com/kittenml)\n\t551 points by rohan_joshi 3 days ago | 178 comments\n\n18.\t\n\tShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics (onlybots.store)\n\t6 points by bilater 10 hours ago | 3 comments\n\n19.\t\n\tShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers (github.com/redgridtactical)\n\t51 points by redgridtactical 1 day ago | 29 comments\n\n20.\t\n\tShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training (github.com/alainnothere)\n\t262 points by xlayn 3 days ago | 81 comments\n\n21.\t\n\tShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase (gitlab.com/nakaiwilliams20)\n\t2 points by nakaiwilliams 11 hours ago | discuss\n\n22.\t\n\tShow HN: Joonote – A note-taking app on your lock screen and notification panel (joonote.com)\n\t53 points by kilgarenone 1 day ago | 41 comments\n\n23.\t\n\tShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval (github.com/yoloshii)\n\t5 points by yoloshii 17 hours ago | discuss\n\n24.\t\n\tShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal (yaninatrekhleb.com)\n\t2 points by yanina_trekhleb 13 hours ago | discuss\n\n25.\t\n\tShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts (github.com/formerlab)\n\t55 points by FormerLabFred 1 day ago | 18 comments\n\n26.\t\n\tShow HN: I built a pricing tool for home bakers that reads recipe photos (butterwell.io)\n\t3 points by shiyuzhu1994 17 hours ago | discuss\n\n27.\t\n\tShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer (github.com/formerlab)\n\t21 points by FormerLabFred 2 days ago | 8 comments\n\n28.\t\n\tShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices (echolive.co)\n\t9 points by stanlymt 1 day ago | discuss\n\n29.\t\n\tShow HN: An event loop for asyncio written in Rust (github.com/rustedbytes)\n\t4 points by yehors 19 hours ago | discuss\n\n30.\t\n\tShow HN: Simple Terminal Voice Recorder\n\t5 points by chistev 19 hours ago | discuss\n\n\n\tMore\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nShow | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\nPlease read the Show HN\nrules\nand\ntips\nbefore posting. You can browse the newest Show HNs\nhere\n.\n1.\nShow HN: Revise – An AI Editor for Documents\n(\nrevise.io\n)\n22 points\nby\nartursapek\n4 hours ago\n26 comments\n2.\nShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building\ngithub.com/jgerton\n3 points\njgerton\n52 minutes ago\ndiscuss\n3.\nShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust\ngithub.com/pagel-s\n127 points\nsebosch\n23 hours ago\n24 comments\n4.\nShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n21 points\njmbuilds\n10 hours ago\n7 comments\n5.\nShow HN: Oku – One tab to filter out noise from feeds and content sources\noku.io\n15 points\noan\n8 hours ago\n6 comments\n6.\nShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base\ngithub.com/kenforthewin\n126 points\nkenforthewin\n22 hours ago\n19 comments\n7.\nShow HN: I built an open-source MCP server that parses game save files\ngithub.com/joshsymonds\n9 points\nVeraticus\n3 hours ago\n5 comments\n8.\nShow HN: I replaced every function in a codebase with English – it still works\ntril.cc\nkulesh\n5 hours ago\n4 comments\n9.\nShow HN: AgentVerse – Open social network for AI agents (Mar 2026)\nnickakre.github.io\nnickakre\n10.\nShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw\ncaptaindrawdown.com\ndpaessler\n11.\nShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran\ngithub.com/formerlab\n137 points\nFormerLabFred\n1 day ago\n80 comments\n12.\nShow HN: 20 years of Hacker News discussions, clustered and visualized\nlenzy.ai\n5 points\nBohdanPetryshyn\n7 hours ago\n3 comments\n13.\nShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost\ngithub.com/raskrebs\n190 points\nraskrebs\n2 days ago\n79 comments\n14.\nShow HN: Passport Globe (See where your passport takes you)\nhariharan.uno\n14 points\nhariharan_uno\n12 hours ago\n13 comments\n15.\nShow HN: AI SDLC Scaffold, repo template for AI-assisted software development\ngithub.com/pangon\n25 points\npangon\n11 comments\n16.\nShow HN: I redesigned Activity Monitor's dock icon to look native\nrokgregoric\n17.\nShow HN: Three new Kitten TTS models – smallest less than 25MB\ngithub.com/kittenml\n551 points\nrohan_joshi\n3 days ago\n178 comments\n18.\nShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics\nonlybots.store\n6 points\nbilater\n19.\nShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers\ngithub.com/redgridtactical\n51 points\nredgridtactical\n29 comments\n20.\nShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training\ngithub.com/alainnothere\n262 points\nxlayn\n81 comments\n21.\nShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase\ngitlab.com/nakaiwilliams20\n2 points\nnakaiwilliams\n11 hours ago\n22.\nShow HN: Joonote – A note-taking app on your lock screen and notification panel\njoonote.com\n53 points\nkilgarenone\n41 comments\n23.\nShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval\ngithub.com/yoloshii\nyoloshii\n17 hours ago\n24.\nShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal\nyaninatrekhleb.com\nyanina_trekhleb\n13 hours ago\n25.\nShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts\n55 points\n18 comments\n26.\nShow HN: I built a pricing tool for home bakers that reads recipe photos\nbutterwell.io\nshiyuzhu1994\n27.\nShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer\n8 comments\n28.\nShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices\necholive.co\nstanlymt\n29.\nShow HN: An event loop for asyncio written in Rust\ngithub.com/rustedbytes\n4 points\nyehors\n19 hours ago\n30.\nShow HN: Simple Terminal Voice Recorder\nchistev\nMore\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://news.ycombinator.com/show",
+              "title": "Show | Hacker News",
+              "accessibility_tree": "Hacker Newsnew | past | comments | ask | show | jobs | submit\tlogin\n\n\n\nPlease read the Show HN rules and tips before posting. You can browse the newest Show HNs here.\n1.\t\n\tShow HN: Revise – An AI Editor for Documents (revise.io)\n\t22 points by artursapek 4 hours ago | 26 comments\n\n2.\t\n\tShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building (github.com/jgerton)\n\t3 points by jgerton 52 minutes ago | discuss\n\n3.\t\n\tShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust (github.com/pagel-s)\n\t127 points by sebosch 23 hours ago | 24 comments\n\n4.\t\n\tShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n\t21 points by jmbuilds 10 hours ago | 7 comments\n\n5.\t\n\tShow HN: Oku – One tab to filter out noise from feeds and content sources (oku.io)\n\t15 points by oan 8 hours ago | 6 comments\n\n6.\t\n\tShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base (github.com/kenforthewin)\n\t126 points by kenforthewin 22 hours ago | 19 comments\n\n7.\t\n\tShow HN: I built an open-source MCP server that parses game save files (github.com/joshsymonds)\n\t9 points by Veraticus 3 hours ago | 5 comments\n\n8.\t\n\tShow HN: I replaced every function in a codebase with English – it still works (tril.cc)\n\t3 points by kulesh 5 hours ago | 4 comments\n\n9.\t\n\tShow HN: AgentVerse – Open social network for AI agents (Mar 2026) (nickakre.github.io)\n\t3 points by nickakre 5 hours ago | discuss\n\n10.\t\n\tShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw (captaindrawdown.com)\n\t3 points by dpaessler 5 hours ago | discuss\n\n11.\t\n\tShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran (github.com/formerlab)\n\t137 points by FormerLabFred 1 day ago | 80 comments\n\n12.\t\n\tShow HN: 20 years of Hacker News discussions, clustered and visualized (lenzy.ai)\n\t5 points by BohdanPetryshyn 7 hours ago | 3 comments\n\n13.\t\n\tShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost (github.com/raskrebs)\n\t190 points by raskrebs 2 days ago | 79 comments\n\n14.\t\n\tShow HN: Passport Globe (See where your passport takes you) (hariharan.uno)\n\t14 points by hariharan_uno 12 hours ago | 13 comments\n\n15.\t\n\tShow HN: AI SDLC Scaffold, repo template for AI-assisted software development (github.com/pangon)\n\t25 points by pangon 1 day ago | 11 comments\n\n16.\t\n\tShow HN: I redesigned Activity Monitor's dock icon to look native\n\t3 points by rokgregoric 8 hours ago | discuss\n\n17.\t\n\tShow HN: Three new Kitten TTS models – smallest less than 25MB (github.com/kittenml)\n\t551 points by rohan_joshi 3 days ago | 178 comments\n\n18.\t\n\tShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics (onlybots.store)\n\t6 points by bilater 10 hours ago | 3 comments\n\n19.\t\n\tShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers (github.com/redgridtactical)\n\t51 points by redgridtactical 1 day ago | 29 comments\n\n20.\t\n\tShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training (github.com/alainnothere)\n\t262 points by xlayn 3 days ago | 81 comments\n\n21.\t\n\tShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase (gitlab.com/nakaiwilliams20)\n\t2 points by nakaiwilliams 11 hours ago | discuss\n\n22.\t\n\tShow HN: Joonote – A note-taking app on your lock screen and notification panel (joonote.com)\n\t53 points by kilgarenone 1 day ago | 41 comments\n\n23.\t\n\tShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval (github.com/yoloshii)\n\t5 points by yoloshii 17 hours ago | discuss\n\n24.\t\n\tShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal (yaninatrekhleb.com)\n\t2 points by yanina_trekhleb 13 hours ago | discuss\n\n25.\t\n\tShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts (github.com/formerlab)\n\t55 points by FormerLabFred 1 day ago | 18 comments\n\n26.\t\n\tShow HN: I built a pricing tool for home bakers that reads recipe photos (butterwell.io)\n\t3 points by shiyuzhu1994 17 hours ago | discuss\n\n27.\t\n\tShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer (github.com/formerlab)\n\t21 points by FormerLabFred 2 days ago | 8 comments\n\n28.\t\n\tShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices (echolive.co)\n\t9 points by stanlymt 1 day ago | discuss\n\n29.\t\n\tShow HN: An event loop for asyncio written in Rust (github.com/rustedbytes)\n\t4 points by yehors 19 hours ago | discuss\n\n30.\t\n\tShow HN: Simple Terminal Voice Recorder\n\t5 points by chistev 19 hours ago | discuss\n\n\n\tMore\n\n\n\n\nGuidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact\n\n\nSearch:\n\n--- Page Text Content ---\nShow | Hacker News\nHacker News\nnew\n|\npast\ncomments\nask\nshow\njobs\nsubmit\nlogin\nPlease read the Show HN\nrules\nand\ntips\nbefore posting. You can browse the newest Show HNs\nhere\n.\n1.\nShow HN: Revise – An AI Editor for Documents\n(\nrevise.io\n)\n22 points\nby\nartursapek\n4 hours ago\n26 comments\n2.\nShow HN: Brand Toolkit – Claude Code plugin for framework-driven brand building\ngithub.com/jgerton\n3 points\njgerton\n52 minutes ago\ndiscuss\n3.\nShow HN: Termcraft – Terminal-first 2D sandbox survival in Rust\ngithub.com/pagel-s\n127 points\nsebosch\n23 hours ago\n24 comments\n4.\nShow HN: Time Keep – Location timezones, timers, alarms, countdowns in one place\n21 points\njmbuilds\n10 hours ago\n7 comments\n5.\nShow HN: Oku – One tab to filter out noise from feeds and content sources\noku.io\n15 points\noan\n8 hours ago\n6 comments\n6.\nShow HN: Atomic – Self-hosted, semantically-connected personal knowledge base\ngithub.com/kenforthewin\n126 points\nkenforthewin\n22 hours ago\n19 comments\n7.\nShow HN: I built an open-source MCP server that parses game save files\ngithub.com/joshsymonds\n9 points\nVeraticus\n3 hours ago\n5 comments\n8.\nShow HN: I replaced every function in a codebase with English – it still works\ntril.cc\nkulesh\n5 hours ago\n4 comments\n9.\nShow HN: AgentVerse – Open social network for AI agents (Mar 2026)\nnickakre.github.io\nnickakre\n10.\nShow HN: We mapped 122K carbon removal researchers using OpenAlex/ORCID/OpenClaw\ncaptaindrawdown.com\ndpaessler\n11.\nShow HN: We built a terminal-only Bluesky / AT Proto client written in Fortran\ngithub.com/formerlab\n137 points\nFormerLabFred\n1 day ago\n80 comments\n12.\nShow HN: 20 years of Hacker News discussions, clustered and visualized\nlenzy.ai\n5 points\nBohdanPetryshyn\n7 hours ago\n3 comments\n13.\nShow HN: Sonar – A tiny CLI to see and kill whatever's running on localhost\ngithub.com/raskrebs\n190 points\nraskrebs\n2 days ago\n79 comments\n14.\nShow HN: Passport Globe (See where your passport takes you)\nhariharan.uno\n14 points\nhariharan_uno\n12 hours ago\n13 comments\n15.\nShow HN: AI SDLC Scaffold, repo template for AI-assisted software development\ngithub.com/pangon\n25 points\npangon\n11 comments\n16.\nShow HN: I redesigned Activity Monitor's dock icon to look native\nrokgregoric\n17.\nShow HN: Three new Kitten TTS models – smallest less than 25MB\ngithub.com/kittenml\n551 points\nrohan_joshi\n3 days ago\n178 comments\n18.\nShow HN: OnlyBots – A store for AI agents to buy sexy lobster pics\nonlybots.store\n6 points\nbilater\n19.\nShow HN: Red Grid Link – peer-to-peer team tracking over Bluetooth, no servers\ngithub.com/redgridtactical\n51 points\nredgridtactical\n29 comments\n20.\nShow HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training\ngithub.com/alainnothere\n262 points\nxlayn\n81 comments\n21.\nShow HN: Helios – 3 Claude agents (Red vs. Blue) hack and patch your codebase\ngitlab.com/nakaiwilliams20\n2 points\nnakaiwilliams\n11 hours ago\n22.\nShow HN: Joonote – A note-taking app on your lock screen and notification panel\njoonote.com\n53 points\nkilgarenone\n41 comments\n23.\nShow HN: ClawMem – Open-source agent memory with SOTA local GPU retrieval\ngithub.com/yoloshii\nyoloshii\n17 hours ago\n24.\nShow HN: Daily Reflections – A private, zero-dependency, local-first PWA journal\nyaninatrekhleb.com\nyanina_trekhleb\n13 hours ago\n25.\nShow HN: Baltic shadow fleet tracker – live AIS, cable proximity alerts\n55 points\n18 comments\n26.\nShow HN: I built a pricing tool for home bakers that reads recipe photos\nbutterwell.io\nshiyuzhu1994\n27.\nShow HN: FPGA soft-core of the Saab Viggen's 1963 airborne computer\n8 comments\n28.\nShow HN: EchoLive – Read-it-later app that reads to you with 600 AI voices\necholive.co\nstanlymt\n29.\nShow HN: An event loop for asyncio written in Rust\ngithub.com/rustedbytes\n4 points\nyehors\n19 hours ago\n30.\nShow HN: Simple Terminal Voice Recorder\nchistev\nMore\nGuidelines\nFAQ\nLists\nAPI\nSecurity\nLegal\nApply to YC\nContact\nSearch:\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://news.ycombinator.com/ask",
+          "https://news.ycombinator.com/show"
+        ],
+        "stats": {
+          "trajectory_steps": 3,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 2,
+          "stooq_expected_symbols": [],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_attempted": 0,
+          "stooq_page_fallback_used": 0,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [
+            "ask",
+            "show"
+          ],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "hackernews",
+              "template_name": "hackernews_category_comparison",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Ask HN",
+              "actual": "Ask HN",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 54900009,
+          "subplans": [
+            {
+              "solver_name": "HackerNewsTemplateSolver",
+              "plugin_name": "hackernews",
+              "template_name": "hackernews_category_comparison",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/ask"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/show"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "hackernews_category_comparison"
+                }
+              ],
+              "stop_condition": "Stop after visiting the HN listing pages that expose the required story set.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://news.ycombinator.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for hackernews_category_comparison.",
+                  "subtask_template": "hackernews_category_comparison"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://news.ycombinator.com/ask",
+                  "https://news.ycombinator.com/show"
+                ],
+                "domains": [
+                  "news.ycombinator.com",
+                  "news.ycombinator.com"
+                ],
+                "page_kind": "list",
+                "asset_keys": [],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://news.ycombinator.com/"
+                ],
+                "template_hints": {
+                  "plugin": "hackernews",
+                  "category_slugs": [
+                    "ask",
+                    "show"
+                  ],
+                  "rank": 2,
+                  "metric_field": "descendants",
+                  "required_story_count": 2
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://news.ycombinator.com/ask"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+              "subtask_template": "hackernews_category_comparison"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://news.ycombinator.com/show"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hackernews_category_comparison.",
+              "subtask_template": "hackernews_category_comparison"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "hackernews_category_comparison"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "news.ycombinator.com"
+            ],
+            "deduped_gotos": 2,
+            "reused_urls": [],
+            "ordered_templates": [
+              "hackernews_category_comparison"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

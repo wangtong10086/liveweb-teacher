@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liveweb-teacher"
+version = "0.1.0"
+description = "Programmatic teacher trajectory generator for LiveWeb tasks."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-asyncio>=0.23",
+]
+
+[project.scripts]
+teacher-solve-task = "teacher.cli:solve_task_main"
+teacher-export-sft = "teacher.cli:export_sft_main"
+teacher-validate = "teacher.cli:validate_main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["teacher*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

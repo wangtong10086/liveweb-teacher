@@ -1,0 +1,108 @@
+{
+  "plugin_summary": {
+    "coingecko": {
+      "templates": [
+        "coingecko_price"
+      ],
+      "count": 1,
+      "strict_success_rate": 1.0,
+      "average_score": 1.0
+    },
+    "stooq": {
+      "templates": [
+        "stooq_price"
+      ],
+      "count": 1,
+      "strict_success_rate": 0.0,
+      "average_score": 0.0
+    },
+    "hackernews": {
+      "templates": [
+        "hackernews_news_summary"
+      ],
+      "count": 1,
+      "strict_success_rate": 0.0,
+      "average_score": 0.7
+    },
+    "openmeteo": {
+      "templates": [
+        "openmeteo_current"
+      ],
+      "count": 1,
+      "strict_success_rate": 0.0,
+      "average_score": 0.0
+    },
+    "arxiv": {
+      "templates": [
+        "arxiv_paper_info"
+      ],
+      "count": 1,
+      "strict_success_rate": 0.0,
+      "average_score": 0.0
+    },
+    "taostats": {
+      "templates": [
+        "taostats_subnet_info"
+      ],
+      "count": 1,
+      "strict_success_rate": 1.0,
+      "average_score": 1.0
+    }
+  },
+  "template_summary": {
+    "coingecko_price": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 2.0,
+      "avg_wall_time": 11.299280881881714,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    },
+    "stooq_price": {
+      "strict_success_rate": 0.0,
+      "average_score": 0.0,
+      "avg_steps": 2.0,
+      "avg_wall_time": 94.76288437843323,
+      "failure_taxonomy": {
+        "teacher_validation_failed": 1
+      }
+    },
+    "hackernews_news_summary": {
+      "strict_success_rate": 0.0,
+      "average_score": 0.7,
+      "avg_steps": 2.0,
+      "avg_wall_time": 47.45264196395874,
+      "failure_taxonomy": {
+        "teacher_validation_failed": 1
+      }
+    },
+    "openmeteo_current": {
+      "strict_success_rate": 0.0,
+      "average_score": 0.0,
+      "avg_steps": 1.0,
+      "avg_wall_time": 10.735748767852783,
+      "failure_taxonomy": {
+        "teacher_validation_failed": 1
+      }
+    },
+    "arxiv_paper_info": {
+      "strict_success_rate": 0.0,
+      "average_score": 0.0,
+      "avg_steps": 2.0,
+      "avg_wall_time": 14.240756273269653,
+      "failure_taxonomy": {
+        "teacher_validation_failed": 1
+      }
+    },
+    "taostats_subnet_info": {
+      "strict_success_rate": 1.0,
+      "average_score": 1.0,
+      "avg_steps": 3.0,
+      "avg_wall_time": 31.925172805786133,
+      "failure_taxonomy": {
+        "success": 1
+      }
+    }
+  }
+}

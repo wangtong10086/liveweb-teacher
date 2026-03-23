@@ -1,0 +1,182 @@
+{
+  "template": "openmeteo_current",
+  "count": 1,
+  "strict_success_rate": 1.0,
+  "average_score": 1.0,
+  "avg_steps": 1.0,
+  "avg_wall_time": 4.84938383102417,
+  "failure_taxonomy": {
+    "success": 1
+  },
+  "rows": [
+    {
+      "task_id": 107000001,
+      "seed": 0,
+      "template": "openmeteo_current",
+      "score": 1.0,
+      "success": true,
+      "steps": 1,
+      "wall_time": 4.84938383102417,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 1,
+        "evidence_url_count": 1,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "27.3°C"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+              }
+            },
+            "observation": {
+              "url": "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset",
+              "title": "🌦️ Docs | Open-Meteo.com",
+              "accessibility_tree": "... (content below, use view_more direction=down to see)\n{\n    \"latitude\": 52.52,\n    \"longitude\": 13.419,\n    \"elevation\": 44.812,\n    \"generationtime_ms\": 2.2119,\n    \"utc_offset_seconds\": 0,\n    \"timezone\": \"Europe/Berlin\",\n    \"timezone_abbreviation\": \"CEST\",\n    \"hourly\": {\n        \"time\": [\"2022-07-01T00:00\", \"2022-07-01T01:00\", \"2022-07-01T02:00\", ...],\n        \"temperature_2m\": [13, 12.7, 12.7, 12.5, 12.5, 12.8, 13, 12.9, 13.3, ...]\n    },\n    \"hourly_units\": {\n        \"temperature_2m\": \"°C\"\n    }\n}\n{\n    \"error\": true, \n    \"reason\": \"Cannot initialize WeatherVariable from invalid String value\n\t    tempeture_2m for key hourly\" \n}\n\n--- Page Text Content ---\n🌦️ Docs | Open-Meteo.com\nCurrent Weather\nTemperature\n27.3 C\nWind Speed\n5.6 km/h\nWind Direction\n63 deg\nDaily Forecast\nDate\nMax Temp\nMin Temp\nPrecip Prob\n2026-03-24\n31.6 C\n83%\n2026-03-25\n31.7 C\n26.9 C\n80%\n2026-03-26\n30.3 C\n27.0 C\n85%\nHourly Forecast (Today)\nTime\nTemp\nHumidity\n2026-03-24T00:00\n27.4 C\n96%\n7.5 km/h\n0%\n2026-03-24T01:00\n27.5 C\n7.3 km/h\n3%\n2026-03-24T02:00\n6.8 km/h\n2026-03-24T03:00\n6.2 km/h\n5%\n2026-03-24T04:00\n6.0 km/h\n8%\n2026-03-24T05:00\n5.8 km/h\n2026-03-24T06:00\n5.4 km/h\n2026-03-24T07:00\n2026-03-24T08:00\n28.7 C\n88%\n2026-03-24T09:00\n29.9 C\n81%\n6.3 km/h\n2026-03-24T10:00\n30.5 C\n77%\n7.4 km/h\n2026-03-24T11:00\n30.8 C\n7.9 km/h\n20%\n2026-03-24T12:00\n30.7 C\n7.7 km/h\n55%\n2026-03-24T13:00\n31.2 C\n78%\n2026-03-24T14:00\n76%\n4.9 km/h\n63%\n2026-03-24T15:00\n3.4 km/h\n75%\n2026-03-24T16:00\n2.5 km/h\n2026-03-24T17:00\n30.1 C\n82%\n1.1 km/h\n2026-03-24T18:00\n29.6 C\n1.0 km/h\n2026-03-24T19:00\n29.0 C\n86%\n2.3 km/h\n23%\n2026-03-24T20:00\n28.5 C\n91%\n2.9 km/h\n15%\n2026-03-24T21:00\n28.3 C\n93%\n10%\n2026-03-24T22:00\n28.2 C\n92%\n1.3 km/h\n2026-03-24T23:00\n28.0 C\n3.1 km/h\nOpen-Meteo\nHome\nFeatures\nPricing\nAPI Docs\nGitHub\nX\nToggle theme\nWeather Forecast API\nSeamless integration of high-resolution weather models with up 16 days forecast\nWeather Forecast\nHistorical Forecast\nPrevious Model Runs\nDWD Germany\nNOAA U.S.\nMétéo-France\nECMWF\nUK Met Office\nKMA Korea\nJMA Japan\nMeteoSwiss\nMET Norway\nGEM Canada\nBOM Australia\nCMA China\nKNMI Netherlands\nDMI Denmark\nItaliaMeteo\nHistorical Weather\nEnsemble Models\nSeasonal Forecast\nClimate Change\nMarine Forecast\nAir Quality\nSatellite Radiation\nGeocoding\nElevation\nFlood\nLocation and Time\nLocation:\nCoordinates\nList\nBounding box\nLatitude\nLongitude\nNot set (GMT+0)\nTimezone\nSearch\nTime:\nForecast Length\nTime Interval\n7 days (default)\nForecast days\n0 days (default)\nPast days\nBy default, we provide forecasts for 7 days, but you can access forecasts for up to 16 days. If you're interested in past weather data, you can use the\nPast Days\nfeature to access archived forecasts.\nHourly Weather Variables\nTemperature (2 m)\nRelative Humidity (2 m)\nDewpoint (2 m)\nApparent Temperature\nPrecipitation Probability\nPrecipitation (rain + showers + snow)\nRain\nShowers\nSnowfall\nSnow Depth\nWeather code\nSea Level Pressure\nSurface Pressure\nCloud Cover Total\nCloud Cover Low\nCloud Cover Mid\nCloud Cover High\nVisibility\nEvapotranspiration\nReference Evapotranspiration (ET₀)\nVapour Pressure Deficit\nWind Speed (10 m)\nWind Speed (80 m)\nWind Speed (120 m)\nWind Speed (180 m)\nWind Direction (10 m)\nWind Direction (80 m)\nWind Direction (120 m)\nWind Direction (180 m)\nWind Gusts (10 m)\nTemperature (80 m)\nTemperature (120 m)\nTemperature (180 m)\nSoil Temperature (0 cm)\nSoil Temperature (6 cm)\nSoil Temperature (18 cm)\nSoil Temperature (54 cm)\nSoil Moisture (0-1 cm)\nSoil Moisture (1-3 cm)\nSoil Moisture (3-9 cm)\nSoil Moisture (9-27 cm)\nSoil Moisture (27-81 cm)\nAdditional Variables And Options\nUV Index\nUV Index Clear Sky\nIs Day or Night\nSunshine Duration\nWet Bulb Temperature (2 m)\nTotal Column Integrated Water Vapour\nCAPE\nLifted Index\nConvective Inhibition\nFreezing Level Height\nBoundary Layer Height PBL\nNote: You can further adjust the forecast time range for hourly weather variables using\n&forecast_hours=\nand\n&past_hours=\nas shown below.\n- (default)\nForecast Hours\nPast Hours\n1 Hourly\nTemporal Resolution For Hourly Data\nTerrain Optimised, Prefers Land\nGrid Cell Selection\nSolar Radiation Variables\nShortwave Solar Radiation GHI\nDirect Solar Radiation\nDiffuse Solar Radiation DHI\nDirect Normal Irradiance DNI\nGlobal Tilted Radiation GTI\nTerrestrial Solar Radiation\nShortwave Solar Radiation GHI (Instant)\nDirect Solar Radiation (Instant)\nDiffuse Solar Radiation DHI (Instant)\nDirect Normal Irradiance DNI (Instant)\nGlobal Tilted Radiation GTI (Instant)\nTerrestrial Solar Radiation (Instant)\nNote: Solar radiation is averaged over the past hour. Use\ninstant\nfor radiation at the indicated time. For global tilted irradiance GTI please specify Tilt and Azimuth below.\nPanel Tilt (0° horizontal)\nPanel Azimuth (0° S, -90° E, 90° W, ±180° N)\nPressure Level Variables\nRelative Humidity\nCloud Cover\nGeopotential Height\n1000 hPa\n(110 m)\n975 hPa\n(320 m)\n950 hPa\n(500 m)\n925 hPa\n(800 m)\n900 hPa\n(1000 m)\n850 hPa\n(1500 m)\n800 hPa\n(1900 m)\n700 hPa\n(3 km)\n600 hPa\n(4.2 km)\n500 hPa\n(5.6 km)\n400 hPa\n(7.2 km)\n300 hPa\n(9.2 km)\n250 hPa\n(10.4 km)\n200 hPa\n(11.8 km)\n150 hPa\n(13.5 km)\n100 hPa\n(15.8 km)\n70 hPa\n(17.7 km)\n50 hPa\n(19.3 km)\n30 hPa\n(22 km)\nNote: Altitudes are approximate and in meters\nabove sea level\n(not above ground). Use\ngeopotential_height\nto get precise altitudes above sea level.\nWeather models\nBest match\nECMWF IFS HRES 9km\nECMWF IFS 0.25°\nECMWF AIFS 0.25° Single\nCMA GRAPES Global\nBOM ACCESS Global\nNCEP GFS Seamless\nNCEP GFS Global 0.11°/0.25°\nNCEP HRRR U.S. Conus\nNCEP NBM U.S. Conus\nNCEP NAM U.S. Conus\nNCEP GFS GraphCast\nNCEP AIGFS 0.25°\nNCEP HGEFS 0.25° Ensemble Mean\nJMA Seamless\nJMA MSM\nJMA GSM\nKMA Seamless\nKMA LDPS\nKMA GDPS\nDWD ICON Seamless\nDWD ICON Global\nDWD ICON EU\nDWD ICON D2\nGEM Seamless\nGEM Global\nGEM Regional\nGEM HRDPS Continental\nGEM HRDPS West\nMétéo-France Seamless\nMétéo-France ARPEGE World\nMétéo-France ARPEGE Europe\nMétéo-France AROME France\nMétéo-France AROME France HD\nItaliaMeteo ARPAE ICON 2I\nMET Norway Nordic Seamless (with ECMWF)\nMET Norway Nordic\nKNMI Seamless (with ECMWF)\nKNMI Harmonie Arome Europe\nKNMI Harmonie Arome Netherlands\nDMI Seamless (with ECMWF)\nDMI Harmonie Arome Europe\nUK Met Office Seamless\nUK Met Office Global 10km\nUK Met Office UK 2km\nMeteoSwiss ICON Seamless\nMeteoSwiss ICON CH1\nMeteoSwiss ICON CH2\nNote: The default\nBest Match\nprovides the best forecast for any given location worldwide.\nSeamless\ncombines all models from a given provider into a seamless prediction.\n15-Minutely Weather Variables\nSnowfall Height\nLightning Potential Index LPI\nNote: Only available in Central Europe and North America. Other regions use interpolated hourly data. Solar radiation is averaged over the 15 minutes. Use\nfor radiation at the indicated time.\nNote: You can further adjust the forecast time range for 15-minutely weather variables using\n&forecast_minutely_15=\n&past_minutely_15=\nForecast Minutely 15\nPast Minutely 15\nDaily Weather Variables\nMaximum Temperature (2 m)\nMinimum Temperature (2 m)\nMaximum Apparent Temperature (2 m)\nMinimum Apparent Temperature (2 m)\nSunrise\nSunset\nDaylight Duration\nRain Sum\nShowers Sum\nSnowfall Sum\nPrecipitation Sum\nPrecipitation Hours\nPrecipitation Probability Max\nMaximum Wind Speed (10 m)\nMaximum Wind Gusts (10 m)\nDominant Wind Direction (10 m)\nShortwave Radiation Sum\nAdditional Daily Variables\nMean Temperature (2 m)\nMean Apparent Temperature (2 m)\nMean CAPE\nMaximum CAPE\nMinimum CAPE\nMean Cloud Cover\nMaximum Cloud Cover\nMinimum Cloud Cover\nMean Dewpoint (2 m)\nMaximum Dewpoint (2 m)\nMinimum Dewpoint (2 m)\nReference Evapotranspiration Sum (ET₀)\nGrowing Degree Days Base 0 Limit 50\nMean Leaf Wetness Probability\nMean Precipitation Probability\nMinimum Precipitation Probability\nMean Relative Humidity (2 m)\nMaximum Relative Humidity (2 m)\nMinimum Relative Humidity (2 m)\nSnowfall Water Equivalent Sum\nMean Sea Level Pressure\nMaximum Sea Level Pressure\nMinimum Sea Level Pressure\nMean Surface Pressure\nMaximum Surface Pressure\nMinimum Surface Pressure\nMaximum Updraft\nMean Visibility\nMinimum Visibility\nMaximum Visibility\nDominant Wind Direction (10m)\nMean Wind Gusts (10 m)\nMean Wind Speed (10 m)\nMinimum Wind Gusts (10 m)\nMinimum Wind Speed (10 m)\nMean Wet Bulb Temperature (2 m)\nMaximum Wet Bulb Temperature (2 m)\nMinimum Wet Bulb Temperature (2 m)\nMaximum Vapour Pressure Deficit\nPrecipitation\nNote: Current conditions are based on 15-minutely weather model data. Every weather variable available in hourly data, is available as current condition as well.\nSettings\nCelsius °C\nTemperature Unit\nkm/h\nWind Speed Unit\nMillimeter\nPrecipitation Unit\nISO 8601 (e.g. 2026-03-24)\nTimeformat\nUsage licence:\nNon-Commercial\nCommercial\nSelf-Hosted\nOnly for\nnon-commercial use\nand less than 10.000 daily API calls. See\nTerms\nfor more details.\nAPI Response\nPreview:\nChart & URL\nPython\nTypeScript\nSwift\nOther\nCreated with Highcharts 12.5.0\n°C\n-13.88°N -171.75°E 0m above sea level\nGenerated in 0.06ms, downloaded in 1341ms, time in GMT+0\ntemperature_2m\n23 Mar\n24 Mar\n25 Mar\n26 Mar\n27 Mar\n28 Mar\n29 Mar\n30 Mar\n26\n27\n28\n29\n30\n31\n32\nOpen-Meteo.com\nDownload XLSX\nDownload CSV\nAPI URL\n(\nOpen in new tab\nor copy this URL into your application)\nData Sources\nOpen-Meteo weather forecast APIs use weather models from multiple national weather providers. For each location worldwide, the best models will be combined to provide the best possible forecast.\nWeather models cover different geographic areas at different resolutions and provide different weather variables. Depending on the model, data have been interpolated to hourly values or not all weather variables are available. With the drop down\n(just below the hourly variables), you can select and compare individual weather models.\nYou can find the update timings in the\nmodel updates documentation\n.\nWeather Model\nNational Weather Provider\nOrigin Country\nResolution\nUpdate frequency\nICON\nDeutscher Wetterdienst (DWD)\nGermany\n2 - 11 km\n7.5 days\nEvery 3 hours\nGFS & HRRR\nNOAA\nUnited States\n3 - 25 km\n16 days\nEvery hour\nARPEGE & AROME\nFrance\n1 - 25 km\n4 days\nIFS & AIFS\nEuropean Union\n9 - 25km\n15 days\nEvery 6 hours\nUKMO\nUnited Kingdom\n2 - 10 km\n7 days\nKMA\nKorea\n1.5 - 13 km\n12 days\nMSM & GSM\nJMA\nJapan\n5 - 55 km\n11 days\nICON CH\nSwitzerland\n1 - 2 km\n5 days\nMET Nordic\nNorway\n1 km\n2.5 days\nGEM\nCanadian Weather Service\nCanada\n2.5 km\n10 days\nACCESS-G\nAustralian Bureau of Meteorology (BOM)\nAustralia\n15 km\nGFS GRAPES\nChina Meteorological Administration (CMA)\nChina\nHARMONIE\nKNMI\nNetherlands\n2 km\nDMI\nDenmark\nARPAE\nItaly\n3 days\nEvery 12 hours\nAPI Documentation\nThe API endpoint\n/v1/forecast\naccepts a geographical coordinate, a list of weather variables and responds with a JSON hourly weather forecast for 7 days. Time always starts at 0:00 today and contains 168 hours. If\n&forecast_days=16\nis set, up to 16 days of forecast can be returned. All URL parameters are listed below:\nParameter\nFormat\nRequired\nDefault\nDescription\nlatitude, longitude\nFloating point\nYes\nGeographical WGS84 coordinates of the location. Multiple coordinates can be comma separated. E.g.\n&latitude=52.52,48.85&longitude=13.41,2.35\n. To return data for multiple locations the JSON output changes to a list of structures. CSV and XLSX formats add a column\nlocation_id\n. For North and South America locations use negative longitudes, because they lie west of Greenwich.\nelevation\nNo\nThe elevation used for statistical downscaling. Per default, a\n90 meter digital elevation model is used\n. You can manually set the elevation to correctly match mountain peaks. If\n&elevation=nan\nis specified, downscaling will be disabled and the API uses the average grid-cell height. For multiple locations, elevation can also be comma separated.\nhourly\nString array\nA list of weather variables which should be returned. Values can be comma separated, or multiple\n&hourly=\nparameter in the URL can be used.\ndaily\nA list of daily weather variable aggregations which should be returned. Values can be comma separated, or multiple\n&daily=\nparameter in the URL can be used. If daily weather variables are specified, parameter\ntimezone\nis required.\ncurrent\nA list of weather variables to get current conditions.\ntemperature_unit\nString\ncelsius\nIf\nfahrenheit\nis set, all temperature values are converted to Fahrenheit.\nwind_speed_unit\nkmh\nOther wind speed speed units:\nms\n,\nmph\nkn\nprecipitation_unit\nmm\nOther precipitation amount units:\ninch\ntimeformat\niso8601\nIf format\nunixtime\nis selected, all time values are returned in UNIX epoch time in seconds. Please note that all timestamp are in GMT+0! For daily values with unix timestamps, please apply\nutc_offset_seconds\nagain to get the correct date.\nGMT\nis set, all timestamps are returned as local-time and data is returned starting at 00:00 local-time. Any time zone name from the\ntime zone database\nis supported. If\nauto\nis set as a time zone, the coordinates will be automatically resolved to the local time zone. For multiple coordinates, a comma separated list of timezones can be specified.\npast_days\nInteger (0-92)\n0\nis set, yesterday or the day before yesterday data are also returned.\nforecast_days\nInteger (0-16)\n7\nPer default, only 7 days are returned. Up to 16 days of forecast are possible.\nforecast_hours\nforecast_minutely_15\npast_hours\npast_minutely_15\nInteger (>0)\nSimilar to forecast_days, the number of timesteps of hourly and 15-minutely data can controlled. Instead of using the current day as a reference, the current hour or the current 15-minute time-step is used.\nstart_date\nend_date\nString (yyyy-mm-dd)\nThe time interval to get weather data. A day must be specified as an ISO8601 date (e.g.\n2022-06-30\n).\nstart_hour\nend_hour\nstart_minutely_15\nend_minutely_15\nString (yyyy-mm-ddThh:mm)\nThe time interval to get weather data for hourly or 15 minutely data. Time must be specified as an ISO8601 date (e.g.\n2022-06-30T12:00\nmodels\nManually select one or more weather models. Per default, the best suitable weather models will be combined.\ncell_selection\nland\nSet a preference how grid-cells are selected. The default\nfinds a suitable grid-cell on land with\nsimilar elevation to the requested coordinates using a 90-meter digital elevation model\nsea\nprefers grid-cells on sea.\nnearest\nselects the nearest possible grid-cell.\napikey\nOnly required to commercial use to access reserved API resources for customers. The server URL requires the prefix\ncustomer-\n. See\npricing\nfor more information.\nAdditional optional URL parameters will be added. For API stability, no required parameters will be added in the future!\nHourly Parameter Definition\nThe parameter\naccepts the following values. Most weather variables are given as an instantaneous value for the indicated hour. Some variables like precipitation are calculated from the preceding hour as an average or sum.\nVariable\nValid time\nUnit\nInstant\n°C (°F)\nAir temperature at 2 meters above ground\nrelative_humidity_2m\n%\nRelative humidity at 2 meters above ground\ndew_point_2m\nDew point temperature at 2 meters above ground\napparent_temperature\nApparent temperature is the perceived feels-like temperature combining wind chill factor, relative humidity and solar radiation\npressure_msl\nsurface_pressure\nhPa\nAtmospheric air pressure reduced to mean sea level (msl) or pressure at surface. Typically pressure on mean sea level is used in meteorology. Surface pressure gets lower with increasing elevation.\ncloud_cover\nTotal cloud cover as an area fraction\ncloud_cover_low\nLow level clouds and fog up to 3 km altitude\ncloud_cover_mid\nMid level clouds from 3 to 8 km altitude\ncloud_cover_high\nHigh level clouds from 8 km altitude\nwind_speed_10m\nwind_speed_80m\nwind_speed_120m\nwind_speed_180m\nkm/h (mph, m/s, knots)\nWind speed at 10, 80, 120 or 180 meters above ground. Wind speed on 10 meters is the standard level.\nwind_direction_10m\nwind_direction_80m\nwind_direction_120m\nwind_direction_180m\n°\nWind direction at 10, 80, 120 or 180 meters above ground\nwind_gusts_10m\nPreceding hour max\nGusts at 10 meters above ground as a maximum of the preceding hour\nshortwave_radiation\nPreceding hour mean\nW/m²\nShortwave solar radiation as average of the preceding hour. This is equal to the total global horizontal irradiation\ndirect_radiation\ndirect_normal_irradiance\nDirect solar radiation as average of the preceding hour on the horizontal plane and the normal plane (perpendicular to the sun)\ndiffuse_radiation\nDiffuse solar radiation as average of the preceding hour\nglobal_tilted_irradiance\nTotal radiation received on a tilted pane as average of the preceding hour. The calculation is assuming a fixed albedo of 20% and in isotropic sky. Please specify tilt and azimuth parameter. Tilt ranges from 0° to 90° and is typically around 45°. Azimuth should be close to 0° (0° south, -90° east, 90° west, ±180 north). If azimuth is set to \"nan\", the calculation assumes a vertical tracker (east-west). If tilt is set to \"nan\", it is assumed that the panel has a horizontal tracker (up-down). If both are set to \"nan\", a bi-axial tracker is assumed.\nvapour_pressure_deficit\nkPa\nVapour Pressure Deficit (VPD) in kilopascal (kPa). For high VPD (>1.6), water transpiration of plants increases. For low VPD (<0.4), transpiration decreases\ncape\nJ/kg\nConvective available potential energy. See\nWikipedia\nevapotranspiration\nPreceding hour sum\nmm (inch)\nEvapotranspration from land surface and plants that weather models assumes for this location. Available soil water is considered. 1 mm evapotranspiration per hour equals 1 liter of water per spare meter.\net0_fao_evapotranspiration\nET₀ Reference Evapotranspiration of a well watered grass field. Based on\nFAO-56 Penman-Monteith equations\nET₀ is calculated from temperature, wind speed, humidity and solar radiation. Unlimited soil water is assumed. ET₀ is commonly used to estimate the required irrigation for plants.\nprecipitation\nTotal precipitation (rain, showers, snow) sum of the preceding hour\nsnowfall\ncm (inch)\nSnowfall amount of the preceding hour in centimeters. For the water equivalent in millimeter, divide by 7. E.g. 7 cm snow = 10 mm precipitation water equivalent\nprecipitation_probability\nPreceding hour probability\nProbability of precipitation with more than 0.1 mm of the preceding hour. Probability is based on ensemble weather models with 0.25° (~27 km) resolution. 30 different simulations are computed to better represent future weather conditions.\nrain\nRain from large scale weather systems of the preceding hour in millimeter\nshowers\nShowers from convective precipitation in millimeters from the preceding hour\nweather_code\nWMO code\nWeather condition as a numeric code. Follow WMO weather interpretation codes. See table below for details.\nsnow_depth\nmeters\nSnow depth on the ground\nfreezing_level_height\nAltitude above sea level of the 0°C level\nvisibility\nViewing distance in meters. Influenced by low clouds, humidity and aerosols.\nsoil_temperature_0cm\nsoil_temperature_6cm\nsoil_temperature_18cm\nsoil_temperature_54cm\nTemperature in the soil at 0, 6, 18 and 54 cm depths. 0 cm is the surface temperature on land or water surface temperature on water.\nsoil_moisture_0_to_1cm\nsoil_moisture_1_to_3cm\nsoil_moisture_3_to_9cm\nsoil_moisture_9_to_27cm\nsoil_moisture_27_to_81cm\nm³/m³\nAverage soil water content as volumetric mixing ratio at 0-1, 1-3, 3-9, 9-27 and 27-81 cm depths.\nis_day\nDimensionless\n1\nif the current time step has daylight,\nat night.\n15-Minutely Parameter Definition\n&minutely_15=\ncan be used to get 15-minutely data. This data is based on NOAA HRRR model for North America and DWD ICON-D2 and Météo-France AROME model for Central Europe. If 15-minutely data is requested for other regions data is interpolated from 1-hourly to 15-minutely.\n15-minutely data can be requested for other weather variables that are available for hourly data, but will use interpolation.\nHRRR\nICON-D2\nAROME\nx\nPreceding 15 minutes mean\nglobal_tilted_irradiance_instant\nsunshine_duration\nPreceding 15 minutes sum\nseconds\nlightning_potential\nsnowfall_height\nPreceding 15 min max\nPressure level variables do not have fixed altitudes. Altitude varies with atmospheric pressure. 1000 hPa is roughly between 60 and 160 meters above sea level. Estimated al\n\n[Page content truncated - use view_more action to see more content]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+        ],
+        "stats": {
+          "trajectory_steps": 1,
+          "openmeteo_required_coord_keys": [
+            "-13.83,-171.76"
+          ],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "openmeteo_collected_keys": [
+            "-13.83,-171.76"
+          ],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "openmeteo",
+              "template_name": "openmeteo_current",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "27.3°C",
+              "actual": "27.3°C",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 107000001,
+          "subplans": [
+            {
+              "solver_name": "OpenMeteoTemplateSolver",
+              "plugin_name": "openmeteo",
+              "template_name": "openmeteo_current",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for openmeteo_current.",
+                  "subtask_template": "openmeteo_current"
+                }
+              ],
+              "stop_condition": "Stop after visiting the docs URLs whose coordinates map to the required weather data.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://open-meteo.com/en/docs"
+                    }
+                  },
+                  "reason": "Fallback URL for openmeteo_current.",
+                  "subtask_template": "openmeteo_current"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+                ],
+                "domains": [
+                  "open-meteo.com"
+                ],
+                "page_kind": "api_docs",
+                "asset_keys": [
+                  "-13.83,-171.76"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://open-meteo.com/en/docs"
+                ],
+                "template_hints": {
+                  "plugin": "openmeteo",
+                  "required_coord_keys": [
+                    "-13.83,-171.76"
+                  ],
+                  "evidence_completion": "All required Open-Meteo coord keys must appear in collected API data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+                }
+              },
+              "reason": "Visit canonical teacher URL for openmeteo_current.",
+              "subtask_template": "openmeteo_current"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "open-meteo.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "openmeteo_current"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

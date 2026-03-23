@@ -1,0 +1,654 @@
+{
+  "template": "stooq_currency",
+  "count": 3,
+  "strict_success_rate": 1.0,
+  "average_score": 1.0,
+  "avg_steps": 2.0,
+  "avg_wall_time": 39.831932067871094,
+  "failure_taxonomy": {
+    "success": 3
+  },
+  "rows": [
+    {
+      "task_id": 40001,
+      "seed": 0,
+      "template": "stooq_currency",
+      "score": 1.0,
+      "success": true,
+      "steps": 2,
+      "wall_time": 19.146153211593628,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 2,
+        "evidence_url_count": 1,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "580.04 USD"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=eurusd"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=eurusd",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=eurusd\n\nURL: https://stooq.com/q/?s=eurusd\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=eurusd",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=eurusd\n\nURL: https://stooq.com/q/?s=eurusd\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=eurusd"
+        ],
+        "stats": {
+          "trajectory_steps": 2,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "eurusd"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "eurusd"
+          ],
+          "stooq_page_fallback_attempted": 2,
+          "stooq_page_fallback_used": 2,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_currency",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "580.04 USD",
+              "actual": "580.04 USD",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 40001,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_currency",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=eurusd"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_currency.",
+                  "subtask_template": "stooq_currency"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_currency"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_currency.",
+                  "subtask_template": "stooq_currency"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=eurusd"
+                ],
+                "domains": [
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "eurusd"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "eurusd"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=eurusd"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_currency.",
+              "subtask_template": "stooq_currency"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_currency"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_currency"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 40005,
+      "seed": 4,
+      "template": "stooq_currency",
+      "score": 1.0,
+      "success": true,
+      "steps": 2,
+      "wall_time": 23.298564910888672,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 2,
+        "evidence_url_count": 1,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "7286.03 USD"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=usdcad"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=usdcad",
+              "title": "USDCAD (-0.06%) - U.S. Dollar / Canadian Dollar - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 8:51 CET, NY 3:51, Londyn 7:51, Tokio 16:51, ^SPX -0.61%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t U.S. Dollar / Canadian Dollar (USDCAD)\t\n\t16 mar, 8:51  1.37071  -0.00087 (-0.06%)\n\t\nAQ\tON | OFF\nMore On USDCAD\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nUSDPLN\n \n-0.29%\nEURUSD\n \n+0.07%\nXAGUSD\n \n-1.51%\nCB.F\n \n+2.97%\nCADPLN\n \n-0.23%\n << \t USD/CAD (Currency:USDCAD) | Ticker Rank: 394 (+28) | ★ 1209\tSwitch to CAD/USD \nLast\n1.37071 C$\tDate\n2026-03-16\n08:51:52\t\nRates of Return: 1 Day: -0.06%, YTD: -0.13%\n\nChange\n-0.00087\n(-0.06%)\tHigh/Low\n1.37230\n1.37051\n52W Change\n-0.05861\n(-4.10%)\t52W High/Low\n1.44152\n1.34823\nOpen\n1.37136\tPrev.\n1.37158\nBid\n1.37060\n\tAsk\n1.37082\n\nVolume\n\tTurnover\n\nOpenInt\n\tNo. Trades\n\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 1971)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: USDCAD to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\n\t\n\tAdd to Favorites [edit]\n\tDownload Data\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nUSDCAD (-0.06%) - U.S. Dollar / Canadian Dollar - Stooq\npon,\n16 mar 2026\n, 8:51 CET, NY 3:51, Londyn 7:51, Tokio 16:51\n,\n^SPX\n-0.61%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nU.S. Dollar / Canadian Dollar (USDCAD)\n16 mar\n8:51\n1.37071\n-0.00087\n(-0.06%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On USDCAD\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nUlubione\nGPW\nWIG20\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nUSDPLN\n-0.29%\nEURUSD\n+0.07%\nXAGUSD\n-1.51%\nCB.F\n+2.97%\nCADPLN\n-0.23%\n<<\nUSD/CAD\n(\nCurrency\n:USDCAD) |\nTicker Rank\n:\n394\n(+28)\n★\n1209\nSwitch to\nCAD/USD\nLast\nC$\nDate\n2026-03-16\n08:51:52\nRates of Return\n: 1 Day:\n1.37158\n-0.06%\n, YTD:\n1.37255\n-0.13%\nChange\nHigh/Low\n1.37230\n1.37051\n52W Change\n-0.05861\n(-4.10%)\n52W High/Low\n1.44152\n1.34823\nOpen\n1.37136\nPrev.\nBid\n1.37060\nAsk\n1.37082\nVolume\nTurnover\nOpenInt\nNo. Trades\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 1971)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-13\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: USDCAD to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nAdd to Favorites\n[\nedit\n]\nDownload Data\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=usdcad",
+              "title": "USDCAD (-0.06%) - U.S. Dollar / Canadian Dollar - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 8:51 CET, NY 3:51, Londyn 7:51, Tokio 16:51, ^SPX -0.61%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t U.S. Dollar / Canadian Dollar (USDCAD)\t\n\t16 mar, 8:51  1.37071  -0.00087 (-0.06%)\n\t\nAQ\tON | OFF\nMore On USDCAD\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nUSDPLN\n \n-0.29%\nEURUSD\n \n+0.07%\nXAGUSD\n \n-1.51%\nCB.F\n \n+2.97%\nCADPLN\n \n-0.23%\n << \t USD/CAD (Currency:USDCAD) | Ticker Rank: 394 (+28) | ★ 1209\tSwitch to CAD/USD \nLast\n1.37071 C$\tDate\n2026-03-16\n08:51:52\t\nRates of Return: 1 Day: -0.06%, YTD: -0.13%\n\nChange\n-0.00087\n(-0.06%)\tHigh/Low\n1.37230\n1.37051\n52W Change\n-0.05861\n(-4.10%)\t52W High/Low\n1.44152\n1.34823\nOpen\n1.37136\tPrev.\n1.37158\nBid\n1.37060\n\tAsk\n1.37082\n\nVolume\n\tTurnover\n\nOpenInt\n\tNo. Trades\n\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 1971)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: USDCAD to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\n\t\n\tAdd to Favorites [edit]\n\tDownload Data\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nUSDCAD (-0.06%) - U.S. Dollar / Canadian Dollar - Stooq\npon,\n16 mar 2026\n, 8:51 CET, NY 3:51, Londyn 7:51, Tokio 16:51\n,\n^SPX\n-0.61%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nU.S. Dollar / Canadian Dollar (USDCAD)\n16 mar\n8:51\n1.37071\n-0.00087\n(-0.06%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On USDCAD\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nUlubione\nGPW\nWIG20\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nUSDPLN\n-0.29%\nEURUSD\n+0.07%\nXAGUSD\n-1.51%\nCB.F\n+2.97%\nCADPLN\n-0.23%\n<<\nUSD/CAD\n(\nCurrency\n:USDCAD) |\nTicker Rank\n:\n394\n(+28)\n★\n1209\nSwitch to\nCAD/USD\nLast\nC$\nDate\n2026-03-16\n08:51:52\nRates of Return\n: 1 Day:\n1.37158\n-0.06%\n, YTD:\n1.37255\n-0.13%\nChange\nHigh/Low\n1.37230\n1.37051\n52W Change\n-0.05861\n(-4.10%)\n52W High/Low\n1.44152\n1.34823\nOpen\n1.37136\nPrev.\nBid\n1.37060\nAsk\n1.37082\nVolume\nTurnover\nOpenInt\nNo. Trades\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 1971)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-13\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: USDCAD to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nAdd to Favorites\n[\nedit\n]\nDownload Data\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=usdcad"
+        ],
+        "stats": {
+          "trajectory_steps": 2,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "usdcad"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "usdcad"
+          ],
+          "stooq_page_fallback_attempted": 2,
+          "stooq_page_fallback_used": 2,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": "negative_cache",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_currency",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "7286.03 USD",
+              "actual": "7286.03 USD",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 40005,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_currency",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=usdcad"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_currency.",
+                  "subtask_template": "stooq_currency"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_currency"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_currency.",
+                  "subtask_template": "stooq_currency"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=usdcad"
+                ],
+                "domains": [
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "usdcad"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "usdcad"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=usdcad"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_currency.",
+              "subtask_template": "stooq_currency"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_currency"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_currency"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 40009,
+      "seed": 8,
+      "template": "stooq_currency",
+      "score": 1.0,
+      "success": true,
+      "steps": 2,
+      "wall_time": 77.05107808113098,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 2,
+        "evidence_url_count": 1,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "5799.60 USD"
+        },
+        "trajectory": [
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=eurusd"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=eurusd",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API negative cache hit for symbol=eurusd\n\nURL: https://stooq.com/q/?s=eurusd\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=eurusd",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API negative cache hit for symbol=eurusd\n\nURL: https://stooq.com/q/?s=eurusd\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=eurusd"
+        ],
+        "stats": {
+          "trajectory_steps": 2,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "eurusd"
+          ],
+          "stooq_prefetch_timeout": true,
+          "stooq_retry_count": 1,
+          "stooq_retry_succeeded": true,
+          "stooq_collected_symbols": [
+            "eurusd"
+          ],
+          "stooq_page_fallback_attempted": 3,
+          "stooq_page_fallback_used": 3,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": "request_error",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [
+            "stooq_prefetch_timeout"
+          ],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_currency",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "5799.60 USD",
+              "actual": "5799.60 USD",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 40009,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_currency",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=eurusd"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_currency.",
+                  "subtask_template": "stooq_currency"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_currency"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_currency.",
+                  "subtask_template": "stooq_currency"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=eurusd"
+                ],
+                "domains": [
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "eurusd"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "eurusd"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=eurusd"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_currency.",
+              "subtask_template": "stooq_currency"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_currency"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_currency"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

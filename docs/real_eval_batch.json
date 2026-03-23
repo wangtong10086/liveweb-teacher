@@ -1,0 +1,293 @@
+[
+  {
+    "task_id": 1,
+    "label": "stooq_price",
+    "templates": [
+      [
+        "stooq",
+        "stooq_price"
+      ]
+    ],
+    "summary": {
+      "success": false,
+      "score": 0.0,
+      "trajectory_steps": 2,
+      "evidence_url_count": 1,
+      "failure_reason": "teacher_validation_failed"
+    },
+    "validation": {
+      "score": 0.0,
+      "success": false,
+      "answer_details": [
+        {
+          "answer_tag": "answer1",
+          "plugin_name": "stooq",
+          "template_name": "stooq_price",
+          "score": 0.0,
+          "is_correct": false,
+          "expected": null,
+          "actual": "",
+          "details": "Ground truth unavailable: Agent did not visit Stooq page for 'jpm.us'. Required URL: https://stooq.com/q/?s=jpm.us | Visited: []"
+        }
+      ],
+      "failure_reason": "teacher_validation_failed",
+      "metadata": {
+        "num_subtasks": 1
+      }
+    },
+    "evidence_urls": [
+      "https://stooq.com/q/?s=jpm.us"
+    ],
+    "elapsed_seconds": 50.08
+  },
+  {
+    "task_id": 70001,
+    "label": "taostats_subnet_info",
+    "templates": [
+      [
+        "taostats",
+        "taostats_subnet_info"
+      ]
+    ],
+    "summary": {
+      "success": true,
+      "score": 1.0,
+      "trajectory_steps": 2,
+      "evidence_url_count": 1,
+      "failure_reason": null
+    },
+    "validation": {
+      "score": 1.0,
+      "success": true,
+      "answer_details": [
+        {
+          "answer_tag": "answer1",
+          "plugin_name": "taostats",
+          "template_name": "taostats_subnet_info",
+          "score": 1.0,
+          "is_correct": true,
+          "expected": "Affine",
+          "actual": "Affine",
+          "details": "Exact match"
+        }
+      ],
+      "failure_reason": null,
+      "metadata": {
+        "num_subtasks": 1
+      }
+    },
+    "evidence_urls": [
+      "https://taostats.io/subnets"
+    ],
+    "elapsed_seconds": 5.56
+  },
+  {
+    "task_id": 170001,
+    "label": "coingecko_price",
+    "templates": [
+      [
+        "coingecko",
+        "coingecko_price"
+      ]
+    ],
+    "summary": {
+      "success": true,
+      "score": 1.0,
+      "trajectory_steps": 2,
+      "evidence_url_count": 1,
+      "failure_reason": null
+    },
+    "validation": {
+      "score": 1.0,
+      "success": true,
+      "answer_details": [
+        {
+          "answer_tag": "answer1",
+          "plugin_name": "coingecko",
+          "template_name": "coingecko_price",
+          "score": 1.0,
+          "is_correct": true,
+          "expected": "$184.14 billion",
+          "actual": "$184.14 billion",
+          "details": "Within 5% tolerance (diff: 0.0%)"
+        }
+      ],
+      "failure_reason": null,
+      "metadata": {
+        "num_subtasks": 1
+      }
+    },
+    "evidence_urls": [
+      "https://www.coingecko.com/en/coins/tether"
+    ],
+    "elapsed_seconds": 4.89
+  },
+  {
+    "task_id": 250001,
+    "label": "hybrid_top_performer",
+    "templates": [
+      [
+        "hybrid",
+        "hybrid_top_performer"
+      ]
+    ],
+    "summary": {
+      "success": false,
+      "score": 0.0,
+      "trajectory_steps": 2,
+      "evidence_url_count": 1,
+      "failure_reason": "teacher_validation_failed"
+    },
+    "validation": {
+      "score": 0.0,
+      "success": false,
+      "answer_details": [
+        {
+          "answer_tag": "answer1",
+          "plugin_name": "hybrid",
+          "template_name": "hybrid_top_performer",
+          "score": 0.0,
+          "is_correct": false,
+          "expected": null,
+          "actual": "",
+          "details": "Ground truth unavailable: Could not fetch all asset data: Tesla: Agent did not visit Stooq page for 'tsla.us'. Required URL: https://stooq.com/q/?s=tsla.us | Visited Stooq: (none); Exxon Mobil: Agent did not visit Stooq page for 'xom.us'. Required URL: https://stooq.com/q/?s=xom.us | Visited Stooq: (none)"
+        }
+      ],
+      "failure_reason": "teacher_validation_failed",
+      "metadata": {
+        "num_subtasks": 1
+      }
+    },
+    "evidence_urls": [
+      "https://www.coingecko.com/"
+    ],
+    "elapsed_seconds": 5.24
+  },
+  {
+    "task_id": 54910001,
+    "label": "hackernews_news_summary",
+    "templates": [
+      [
+        "hackernews",
+        "hackernews_news_summary"
+      ]
+    ],
+    "summary": {
+      "success": false,
+      "score": 0.7,
+      "trajectory_steps": 2,
+      "evidence_url_count": 1,
+      "failure_reason": "teacher_validation_failed"
+    },
+    "validation": {
+      "score": 0.7,
+      "success": false,
+      "answer_details": [
+        {
+          "answer_tag": "answer1",
+          "plugin_name": "hackernews",
+          "template_name": "hackernews_news_summary",
+          "score": 0.7,
+          "is_correct": true,
+          "expected": "3 stories",
+          "actual": "{\"stories\": [{\"rank\": 1, \"title\": \"The three pillars of JavaScript bloat\", \"score\": 150, \"comments\": 69, \"author\": \"onlyspaceghost\", \"url\": \"https://43081j.com/2026/03/three-pillars-of-javascript-bloa",
+          "details": "Covered 3/3 stories (basic check, use LLM for full eval)"
+        }
+      ],
+      "failure_reason": "teacher_validation_failed",
+      "metadata": {
+        "num_subtasks": 1
+      }
+    },
+    "evidence_urls": [
+      "https://news.ycombinator.com/"
+    ],
+    "elapsed_seconds": 4.64
+  },
+  {
+    "task_id": 107000001,
+    "label": "openmeteo_current",
+    "templates": [
+      [
+        "openmeteo",
+        "openmeteo_current"
+      ]
+    ],
+    "summary": {
+      "success": false,
+      "score": 0.0,
+      "trajectory_steps": 1,
+      "evidence_url_count": 1,
+      "failure_reason": "teacher_validation_failed"
+    },
+    "validation": {
+      "score": 0.0,
+      "success": false,
+      "answer_details": [
+        {
+          "answer_tag": "answer1",
+          "plugin_name": "openmeteo",
+          "template_name": "openmeteo_current",
+          "score": 0.0,
+          "is_correct": false,
+          "expected": null,
+          "actual": "",
+          "details": "Use LLM validation"
+        }
+      ],
+      "failure_reason": "teacher_validation_failed",
+      "metadata": {
+        "num_subtasks": 1
+      }
+    },
+    "evidence_urls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "elapsed_seconds": 3.8
+  },
+  {
+    "task_id": 107040001,
+    "label": "arxiv_paper_info",
+    "templates": [
+      [
+        "stooq",
+        "stooq_price"
+      ],
+      [
+        "openmeteo",
+        "openmeteo_current"
+      ]
+    ],
+    "summary": {
+      "success": false,
+      "score": 0.0,
+      "trajectory_steps": 2,
+      "evidence_url_count": 1,
+      "failure_reason": "teacher_validation_failed"
+    },
+    "validation": {
+      "score": 0.0,
+      "success": false,
+      "answer_details": [
+        {
+          "answer_tag": "answer1",
+          "plugin_name": "stooq",
+          "template_name": "stooq_price",
+          "score": 0.0,
+          "is_correct": false,
+          "expected": null,
+          "actual": "",
+          "details": "Ground truth unavailable: Agent did not visit Stooq page for 'jpm.us'. Required URL: https://stooq.com/q/?s=jpm.us | Visited: []"
+        }
+      ],
+      "failure_reason": "teacher_validation_failed",
+      "metadata": {
+        "num_subtasks": 1
+      }
+    },
+    "evidence_urls": [
+      "https://stooq.com/q/?s=jpm.us"
+    ],
+    "elapsed_seconds": 49.66
+  }
+]

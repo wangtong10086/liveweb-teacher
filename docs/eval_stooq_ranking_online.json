@@ -1,0 +1,1186 @@
+{
+  "template": "stooq_ranking",
+  "count": 3,
+  "strict_success_rate": 0.0,
+  "average_score": 0.0,
+  "avg_steps": 6.0,
+  "avg_wall_time": 7.25471830368042,
+  "failure_taxonomy": {
+    "stooq_api_data_missing": 3
+  },
+  "rows": [
+    {
+      "task_id": 20001,
+      "seed": 0,
+      "template": "stooq_ranking",
+      "score": 0.0,
+      "success": false,
+      "steps": 6,
+      "wall_time": 7.290896654129028,
+      "failure_reason": "stooq_api_data_missing",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 6,
+        "evidence_url_count": 5,
+        "failure_reason": "stooq_api_data_missing"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27aapl.us%27%2C+%27apple%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('aapl.us', 'apple')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('msft.us', 'microsoft')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27msft.us%27%2C+%27microsoft%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('msft.us', 'microsoft')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('nvda.us', 'nvidia')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27nvda.us%27%2C+%27nvidia%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('nvda.us', 'nvidia')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('googl.us', 'alphabet')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27googl.us%27%2C+%27alphabet%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('googl.us', 'alphabet')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('meta.us', 'meta')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27meta.us%27%2C+%27meta%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('meta.us', 'meta')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 5,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27meta.us%27%2C+%27meta%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('meta.us', 'meta')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=%28%27aapl.us%27%2C+%27apple%27%29",
+          "https://stooq.com/q/?s=%28%27googl.us%27%2C+%27alphabet%27%29",
+          "https://stooq.com/q/?s=%28%27meta.us%27%2C+%27meta%27%29",
+          "https://stooq.com/q/?s=%28%27msft.us%27%2C+%27microsoft%27%29",
+          "https://stooq.com/q/?s=%28%27nvda.us%27%2C+%27nvidia%27%29"
+        ],
+        "stats": {
+          "trajectory_steps": 6,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "('aapl.us', 'apple')",
+            "('googl.us', 'alphabet')",
+            "('meta.us', 'meta')",
+            "('msft.us', 'microsoft')",
+            "('nvda.us', 'nvidia')"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_attempted": 0,
+          "stooq_page_fallback_used": 0,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": "stooq_api_data_missing",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 20001,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('msft.us', 'microsoft')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('nvda.us', 'nvidia')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('googl.us', 'alphabet')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('meta.us', 'meta')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=('aapl.us', 'apple')",
+                  "https://stooq.com/q/?s=('msft.us', 'microsoft')",
+                  "https://stooq.com/q/?s=('nvda.us', 'nvidia')",
+                  "https://stooq.com/q/?s=('googl.us', 'alphabet')",
+                  "https://stooq.com/q/?s=('meta.us', 'meta')"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail_set",
+                "asset_keys": [
+                  "('aapl.us', 'apple')",
+                  "('msft.us', 'microsoft')",
+                  "('nvda.us', 'nvidia')",
+                  "('googl.us', 'alphabet')",
+                  "('meta.us', 'meta')"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "('aapl.us', 'apple')",
+                    "('msft.us', 'microsoft')",
+                    "('nvda.us', 'nvidia')",
+                    "('googl.us', 'alphabet')",
+                    "('meta.us', 'meta')"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('msft.us', 'microsoft')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('nvda.us', 'nvidia')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('googl.us', 'alphabet')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('meta.us', 'meta')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 5,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_ranking"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 20005,
+      "seed": 4,
+      "template": "stooq_ranking",
+      "score": 0.0,
+      "success": false,
+      "steps": 6,
+      "wall_time": 7.266606092453003,
+      "failure_reason": "stooq_api_data_missing",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 6,
+        "evidence_url_count": 5,
+        "failure_reason": "stooq_api_data_missing"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27aapl.us%27%2C+%27apple%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('aapl.us', 'apple')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('jpm.us', 'jpmorgan chase')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27jpm.us%27%2C+%27jpmorgan+chase%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('jpm.us', 'jpmorgan chase')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('tsla.us', 'tesla')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27tsla.us%27%2C+%27tesla%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('tsla.us', 'tesla')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('dis.us', 'disney')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27dis.us%27%2C+%27disney%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('dis.us', 'disney')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('nke.us', 'nike')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27nke.us%27%2C+%27nike%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('nke.us', 'nike')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 5,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27nke.us%27%2C+%27nike%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('nke.us', 'nike')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=%28%27aapl.us%27%2C+%27apple%27%29",
+          "https://stooq.com/q/?s=%28%27dis.us%27%2C+%27disney%27%29",
+          "https://stooq.com/q/?s=%28%27jpm.us%27%2C+%27jpmorgan+chase%27%29",
+          "https://stooq.com/q/?s=%28%27nke.us%27%2C+%27nike%27%29",
+          "https://stooq.com/q/?s=%28%27tsla.us%27%2C+%27tesla%27%29"
+        ],
+        "stats": {
+          "trajectory_steps": 6,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "('aapl.us', 'apple')",
+            "('dis.us', 'disney')",
+            "('jpm.us', 'jpmorgan chase')",
+            "('nke.us', 'nike')",
+            "('tsla.us', 'tesla')"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_attempted": 0,
+          "stooq_page_fallback_used": 0,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": "stooq_api_data_missing",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 20005,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('jpm.us', 'jpmorgan chase')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('tsla.us', 'tesla')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('dis.us', 'disney')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('nke.us', 'nike')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=('aapl.us', 'apple')",
+                  "https://stooq.com/q/?s=('jpm.us', 'jpmorgan chase')",
+                  "https://stooq.com/q/?s=('tsla.us', 'tesla')",
+                  "https://stooq.com/q/?s=('dis.us', 'disney')",
+                  "https://stooq.com/q/?s=('nke.us', 'nike')"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail_set",
+                "asset_keys": [
+                  "('aapl.us', 'apple')",
+                  "('jpm.us', 'jpmorgan chase')",
+                  "('tsla.us', 'tesla')",
+                  "('dis.us', 'disney')",
+                  "('nke.us', 'nike')"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "('aapl.us', 'apple')",
+                    "('jpm.us', 'jpmorgan chase')",
+                    "('tsla.us', 'tesla')",
+                    "('dis.us', 'disney')",
+                    "('nke.us', 'nike')"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('jpm.us', 'jpmorgan chase')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('tsla.us', 'tesla')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('dis.us', 'disney')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('nke.us', 'nike')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 5,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_ranking"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 20009,
+      "seed": 8,
+      "template": "stooq_ranking",
+      "score": 0.0,
+      "success": false,
+      "steps": 6,
+      "wall_time": 7.2066521644592285,
+      "failure_reason": "stooq_api_data_missing",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 6,
+        "evidence_url_count": 5,
+        "failure_reason": "stooq_api_data_missing"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27aapl.us%27%2C+%27apple%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('aapl.us', 'apple')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('msft.us', 'microsoft')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27msft.us%27%2C+%27microsoft%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('msft.us', 'microsoft')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('nvda.us', 'nvidia')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27nvda.us%27%2C+%27nvidia%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('nvda.us', 'nvidia')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('googl.us', 'alphabet')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27googl.us%27%2C+%27alphabet%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('googl.us', 'alphabet')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=('meta.us', 'meta')"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27meta.us%27%2C+%27meta%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('meta.us', 'meta')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 5,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%28%27meta.us%27%2C+%27meta%27%29",
+              "title": "",
+              "accessibility_tree": "The page you requested does not exist\n\nor has been moved\n\nSymbol: ('meta.us', 'meta')\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=%28%27aapl.us%27%2C+%27apple%27%29",
+          "https://stooq.com/q/?s=%28%27googl.us%27%2C+%27alphabet%27%29",
+          "https://stooq.com/q/?s=%28%27meta.us%27%2C+%27meta%27%29",
+          "https://stooq.com/q/?s=%28%27msft.us%27%2C+%27microsoft%27%29",
+          "https://stooq.com/q/?s=%28%27nvda.us%27%2C+%27nvidia%27%29"
+        ],
+        "stats": {
+          "trajectory_steps": 6,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "('aapl.us', 'apple')",
+            "('googl.us', 'alphabet')",
+            "('meta.us', 'meta')",
+            "('msft.us', 'microsoft')",
+            "('nvda.us', 'nvidia')"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_attempted": 0,
+          "stooq_page_fallback_used": 0,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": "stooq_api_data_missing",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 20009,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('msft.us', 'microsoft')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('nvda.us', 'nvidia')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('googl.us', 'alphabet')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=('meta.us', 'meta')"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=('aapl.us', 'apple')",
+                  "https://stooq.com/q/?s=('msft.us', 'microsoft')",
+                  "https://stooq.com/q/?s=('nvda.us', 'nvidia')",
+                  "https://stooq.com/q/?s=('googl.us', 'alphabet')",
+                  "https://stooq.com/q/?s=('meta.us', 'meta')"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail_set",
+                "asset_keys": [
+                  "('aapl.us', 'apple')",
+                  "('msft.us', 'microsoft')",
+                  "('nvda.us', 'nvidia')",
+                  "('googl.us', 'alphabet')",
+                  "('meta.us', 'meta')"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "('aapl.us', 'apple')",
+                    "('msft.us', 'microsoft')",
+                    "('nvda.us', 'nvidia')",
+                    "('googl.us', 'alphabet')",
+                    "('meta.us', 'meta')"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('aapl.us', 'apple')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('msft.us', 'microsoft')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('nvda.us', 'nvidia')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('googl.us', 'alphabet')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=('meta.us', 'meta')"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 5,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_ranking"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

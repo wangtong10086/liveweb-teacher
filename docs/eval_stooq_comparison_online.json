@@ -1,0 +1,835 @@
+{
+  "template": "stooq_comparison",
+  "count": 3,
+  "strict_success_rate": 0.3333333333333333,
+  "average_score": 0.3333333333333333,
+  "avg_steps": 3.3333333333333335,
+  "avg_wall_time": 43.63537486394247,
+  "failure_taxonomy": {
+    "stooq_api_data_missing": 2,
+    "success": 1
+  },
+  "rows": [
+    {
+      "task_id": 10001,
+      "seed": 0,
+      "template": "stooq_comparison",
+      "score": 0.0,
+      "success": false,
+      "steps": 3,
+      "wall_time": 55.66116642951965,
+      "failure_reason": "stooq_api_data_missing",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 3,
+        "evidence_url_count": 2,
+        "failure_reason": "stooq_api_data_missing"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=jpm.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=jpm.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=jpm.us\n\nURL: https://stooq.com/q/?s=jpm.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=intc.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=intc.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=intc.us\n\nURL: https://stooq.com/q/?s=intc.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=intc.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=intc.us\n\nURL: https://stooq.com/q/?s=intc.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=intc.us",
+          "https://stooq.com/q/?s=jpm.us"
+        ],
+        "stats": {
+          "trajectory_steps": 3,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "intc.us",
+            "jpm.us"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "jpm.us"
+          ],
+          "stooq_page_fallback_attempted": 5,
+          "stooq_page_fallback_used": 1,
+          "stooq_page_fallback_failed": 4,
+          "stooq_last_failure_type": "negative_cache",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": "stooq_api_data_missing",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_comparison",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 10001,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_comparison",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=jpm.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=intc.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_comparison"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=jpm.us",
+                  "https://stooq.com/q/?s=intc.us"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "jpm.us",
+                  "intc.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "jpm.us",
+                    "intc.us"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=jpm.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_comparison.",
+              "subtask_template": "stooq_comparison"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=intc.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_comparison.",
+              "subtask_template": "stooq_comparison"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_comparison"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 2,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_comparison"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 10005,
+      "seed": 4,
+      "template": "stooq_comparison",
+      "score": 1.0,
+      "success": true,
+      "steps": 4,
+      "wall_time": 42.17177748680115,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 4,
+        "evidence_url_count": 3,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "CAC 40"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=^cac"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%5Ecac",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=^cac\n\nURL: https://stooq.com/q/?s=%5Ecac\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=^ukx"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%5Eukx",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=^ukx\n\nURL: https://stooq.com/q/?s=%5Eukx\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=^kospi"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%5Ekospi",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=^kospi\n\nURL: https://stooq.com/q/?s=%5Ekospi\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%5Ekospi",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=^kospi\n\nURL: https://stooq.com/q/?s=%5Ekospi\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=%5Ecac",
+          "https://stooq.com/q/?s=%5Ekospi",
+          "https://stooq.com/q/?s=%5Eukx"
+        ],
+        "stats": {
+          "trajectory_steps": 4,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "^cac",
+            "^kospi",
+            "^ukx"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "^cac",
+            "^ukx",
+            "^kospi"
+          ],
+          "stooq_page_fallback_attempted": 4,
+          "stooq_page_fallback_used": 4,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_comparison",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "CAC 40",
+              "actual": "CAC 40",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 10005,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_comparison",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=^cac"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=^ukx"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=^kospi"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_comparison"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=^cac",
+                  "https://stooq.com/q/?s=^ukx",
+                  "https://stooq.com/q/?s=^kospi"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "^cac",
+                  "^ukx",
+                  "^kospi"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "^cac",
+                    "^ukx",
+                    "^kospi"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=^cac"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_comparison.",
+              "subtask_template": "stooq_comparison"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=^ukx"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_comparison.",
+              "subtask_template": "stooq_comparison"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=^kospi"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_comparison.",
+              "subtask_template": "stooq_comparison"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_comparison"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 3,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_comparison"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 10009,
+      "seed": 8,
+      "template": "stooq_comparison",
+      "score": 0.0,
+      "success": false,
+      "steps": 3,
+      "wall_time": 33.07318067550659,
+      "failure_reason": "stooq_api_data_missing",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 3,
+        "evidence_url_count": 2,
+        "failure_reason": "stooq_api_data_missing"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=intc.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=intc.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API negative cache hit for symbol=intc.us\n\nURL: https://stooq.com/q/?s=intc.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=v.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=v.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=v.us\n\nURL: https://stooq.com/q/?s=v.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=v.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=v.us\n\nURL: https://stooq.com/q/?s=v.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=intc.us",
+          "https://stooq.com/q/?s=v.us"
+        ],
+        "stats": {
+          "trajectory_steps": 3,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "intc.us",
+            "v.us"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "v.us"
+          ],
+          "stooq_page_fallback_attempted": 4,
+          "stooq_page_fallback_used": 2,
+          "stooq_page_fallback_failed": 2,
+          "stooq_last_failure_type": "negative_cache",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": "stooq_api_data_missing",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_comparison",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 10009,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_comparison",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=intc.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=v.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_comparison"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_comparison.",
+                  "subtask_template": "stooq_comparison"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=intc.us",
+                  "https://stooq.com/q/?s=v.us"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "intc.us",
+                  "v.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "intc.us",
+                    "v.us"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=intc.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_comparison.",
+              "subtask_template": "stooq_comparison"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=v.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_comparison.",
+              "subtask_template": "stooq_comparison"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_comparison"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 2,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_comparison"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

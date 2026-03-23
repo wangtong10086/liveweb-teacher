@@ -1,0 +1,1204 @@
+{
+  "template": "stooq_ranking",
+  "count": 3,
+  "strict_success_rate": 1.0,
+  "average_score": 1.0,
+  "avg_steps": 6.0,
+  "avg_wall_time": 68.50384155909221,
+  "failure_taxonomy": {
+    "success": 3
+  },
+  "rows": [
+    {
+      "task_id": 20001,
+      "seed": 0,
+      "template": "stooq_ranking",
+      "score": 1.0,
+      "success": true,
+      "steps": 6,
+      "wall_time": 68.35629749298096,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 6,
+        "evidence_url_count": 5,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Meta"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=aapl.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=aapl.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=aapl.us\n\nURL: https://stooq.com/q/?s=aapl.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=msft.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=msft.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=msft.us\n\nURL: https://stooq.com/q/?s=msft.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=nvda.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=nvda.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=nvda.us\n\nURL: https://stooq.com/q/?s=nvda.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=googl.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=googl.us",
+              "title": "GOOGL.US (-0.42%) - Alphabet Inc - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 8:49 CET, NY 3:49, Londyn 7:49, Tokio 16:49, ^SPX -0.61%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t Alphabet Inc (GOOGL.US)\t\n\t13 Mar, 21:00  302.2800  -1.2700 (-0.42%)\n\t\nAQ\tON | OFF\nMore On GOOGL.US\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\tOperations\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nMSFT.US\n \n-1.57%\nAMZN.US\n \n-0.89%\nMETA.US\n \n-3.83%\nNVDA.US\n \n-1.58%\nAAPL.US\n \n-2.21%\n << \t ALPHABET INC (XNAS:GOOGL) | Ticker Rank: 174 (+6) | ★ 3187\nLast\n$ 302.2800\tDate\n2026-03-13\n21:00:18\t\nRates of Return: 1 Day: -0.42%, YTD: -3.42%\nOperations (▲): 2024-12-09 [Div. 0.11%], 2024-09-09 [Div. 0.13%], ...\n\nChange\n-1.2700\n(-0.42%)\tHigh/Low\n307.6900\n300.4400\n52W Change\n+139.5200\n(+85.72%)\t52W High/Low\n349.0000\n140.5300\nOpen\n307.0100\tPrev.\n303.5500\nBid\n301.5200\nx100\tAsk\n301.7500\nx200\nVolume\n23.7m\tTurnover\n4.26g\nOpenInt\n\tNo. Trades\n71 994\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 2004)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: GOOGL.US to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\t\n\tAdd to Favorites [edit]\n\tDownload Data\n\n\nHelp:\nWhy do other sites charts do not look the same?\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nGOOGL.US (-0.42%) - Alphabet Inc - Stooq\npon,\n16 mar 2026\n, 8:49 CET, NY 3:49, Londyn 7:49, Tokio 16:49\n,\n^SPX\n-0.61%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nAlphabet Inc (GOOGL.US)\n13 Mar\n21:00\n302.2800\n-1.2700\n(-0.42%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On GOOGL.US\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nOperations\nUlubione\nGPW\nWIG20\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nMSFT.US\n-1.57%\nAMZN.US\n-0.89%\nMETA.US\n-3.83%\nNVDA.US\n-1.58%\nAAPL.US\n-2.21%\n<<\nALPHABET INC\n(\nXNAS\n:GOOGL) |\nTicker Rank\n:\n174\n(+6)\n★\n3187\n20260313210018\n20260314005845\nAfter Hours (half-spread):\n14 Mar\n0:58\n301.6350\n-0.6450\n(-0.21%)\nLast\nDate\n2026-03-13\n21:00:18\nRates of Return\n: 1 Day:\n-0.42%\n, YTD:\n-3.42%\n(▲): 2024-12-09 [Div. 0.11%], 2024-09-09 [Div. 0.13%], ...\nChange\nHigh/Low\n307.6900\n300.4400\n52W Change\n+139.5200\n(+85.72%)\n52W High/Low\n349.0000\n140.5300\nOpen\n307.0100\nPrev.\n303.5500\nBid\n301.5200\nx100\nAsk\n301.7500\nx200\nVolume\n23.7m\nTurnover\n4.26g\nOpenInt\nNo. Trades\n71 994\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 2004)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-16\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: GOOGL.US to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\nAdd to Favorites\n[\nedit\n]\nDownload Data\nHelp:\nWhy do other sites charts do not look the same?\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=meta.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=meta.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=meta.us\n\nURL: https://stooq.com/q/?s=meta.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 5,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=meta.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=meta.us\n\nURL: https://stooq.com/q/?s=meta.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=aapl.us",
+          "https://stooq.com/q/?s=googl.us",
+          "https://stooq.com/q/?s=meta.us",
+          "https://stooq.com/q/?s=msft.us",
+          "https://stooq.com/q/?s=nvda.us"
+        ],
+        "stats": {
+          "trajectory_steps": 6,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "aapl.us",
+            "googl.us",
+            "meta.us",
+            "msft.us",
+            "nvda.us"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "aapl.us",
+            "msft.us",
+            "nvda.us",
+            "googl.us",
+            "meta.us"
+          ],
+          "stooq_page_fallback_attempted": 6,
+          "stooq_page_fallback_used": 6,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": "request_error",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Meta",
+              "actual": "Meta",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 20001,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=aapl.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=msft.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=nvda.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=googl.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=meta.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=aapl.us",
+                  "https://stooq.com/q/?s=msft.us",
+                  "https://stooq.com/q/?s=nvda.us",
+                  "https://stooq.com/q/?s=googl.us",
+                  "https://stooq.com/q/?s=meta.us"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail_set",
+                "asset_keys": [
+                  "aapl.us",
+                  "msft.us",
+                  "nvda.us",
+                  "googl.us",
+                  "meta.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "aapl.us",
+                    "msft.us",
+                    "nvda.us",
+                    "googl.us",
+                    "meta.us"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=aapl.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=msft.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=nvda.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=googl.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=meta.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 5,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_ranking"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 20005,
+      "seed": 4,
+      "template": "stooq_ranking",
+      "score": 1.0,
+      "success": true,
+      "steps": 6,
+      "wall_time": 66.65697240829468,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 6,
+        "evidence_url_count": 5,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Tesla"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=aapl.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=aapl.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=aapl.us\n\nURL: https://stooq.com/q/?s=aapl.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=jpm.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=jpm.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=jpm.us\n\nURL: https://stooq.com/q/?s=jpm.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=tsla.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=tsla.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=tsla.us\n\nURL: https://stooq.com/q/?s=tsla.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=dis.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=dis.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=dis.us\n\nURL: https://stooq.com/q/?s=dis.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=nke.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=nke.us",
+              "title": "NKE.US (-0.28%) - NIKE Inc - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 9:07 CET, NY 4:07, Londyn 8:07, Tokio 17:07, WIG20 +0.22%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t NIKE Inc (NKE.US)\t\n\t13 Mar, 21:00  53.9800  -0.1500 (-0.28%)\n\t\nAQ\tON | OFF\nMore On NKE.US\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\tOperations\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nNIKE.PL\n \n-0.85%\nCPB.US\n \n+0.28%\nMSFT.US\n \n-1.57%\nADS.DE\n \n-1.63%\nSLB.US\n \n+0.36%\n << \t NIKE INC (XNYS:NKE) | Ticker Rank: 399 (-41) | ★ 591\nLast\n$ 53.9800\tDate\n2026-03-13\n21:00:22\t\nRates of Return: 1 Day: -0.28%, YTD: -15.27%\n\nChange\n-0.1500\n(-0.28%)\tHigh/Low\n54.8700\n53.7400\n52W Change\n-18.6600\n(-25.69%)\t52W High/Low\n80.1650\n52.2800\nOpen\n54.3400\tPrev.\n54.1300\nBid\n53.9400\nx1.2k\tAsk\n53.9500\nx700\nVolume\n14.4m\tTurnover\n480m\nOpenInt\n\tNo. Trades\n47 917\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 1987)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: NKE.US to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\t\n\tAdd to Favorites [edit]\n\tDownload Data\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nNKE.US (-0.28%) - NIKE Inc - Stooq\npon,\n16 mar 2026\n, 9:07 CET, NY 4:07, Londyn 8:07, Tokio 17:07\n,\nWIG20\n+0.22%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nNIKE Inc (NKE.US)\n13 Mar\n21:00\n53.9800\n-0.1500\n(-0.28%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On NKE.US\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nOperations\nUlubione\nGPW\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nNIKE.PL\n-0.85%\nCPB.US\n+0.28%\nMSFT.US\n-1.57%\nADS.DE\n-1.63%\nSLB.US\n+0.36%\n<<\nNIKE INC\n(\nXNYS\n:NKE) |\nTicker Rank\n:\n399\n(-41)\n★\n591\n20260313210022\n20260314005944\nAfter Hours (half-spread):\n14 Mar\n0:59\n53.9450\n-0.0350\n(-0.06%)\nLast\nDate\n2026-03-13\n21:00:22\nRates of Return\n: 1 Day:\n-0.28%\n, YTD:\n-15.27%\nChange\nHigh/Low\n54.8700\n53.7400\n52W Change\n-18.6600\n(-25.69%)\n52W High/Low\n80.1650\n52.2800\nOpen\n54.3400\nPrev.\n54.1300\nBid\n53.9400\nx1.2k\nAsk\n53.9500\nx700\nVolume\n14.4m\nTurnover\n480m\nOpenInt\nNo. Trades\n47 917\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 1987)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-16\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: NKE.US to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\nAdd to Favorites\n[\nedit\n]\nDownload Data\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 5,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=nke.us",
+              "title": "NKE.US (-0.28%) - NIKE Inc - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 9:07 CET, NY 4:07, Londyn 8:07, Tokio 17:07, WIG20 +0.22%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t NIKE Inc (NKE.US)\t\n\t13 Mar, 21:00  53.9800  -0.1500 (-0.28%)\n\t\nAQ\tON | OFF\nMore On NKE.US\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\tOperations\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nNIKE.PL\n \n-0.85%\nCPB.US\n \n+0.28%\nMSFT.US\n \n-1.57%\nADS.DE\n \n-1.63%\nSLB.US\n \n+0.36%\n << \t NIKE INC (XNYS:NKE) | Ticker Rank: 399 (-41) | ★ 591\nLast\n$ 53.9800\tDate\n2026-03-13\n21:00:22\t\nRates of Return: 1 Day: -0.28%, YTD: -15.27%\n\nChange\n-0.1500\n(-0.28%)\tHigh/Low\n54.8700\n53.7400\n52W Change\n-18.6600\n(-25.69%)\t52W High/Low\n80.1650\n52.2800\nOpen\n54.3400\tPrev.\n54.1300\nBid\n53.9400\nx1.2k\tAsk\n53.9500\nx700\nVolume\n14.4m\tTurnover\n480m\nOpenInt\n\tNo. Trades\n47 917\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 1987)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: NKE.US to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\t\n\tAdd to Favorites [edit]\n\tDownload Data\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nNKE.US (-0.28%) - NIKE Inc - Stooq\npon,\n16 mar 2026\n, 9:07 CET, NY 4:07, Londyn 8:07, Tokio 17:07\n,\nWIG20\n+0.22%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nNIKE Inc (NKE.US)\n13 Mar\n21:00\n53.9800\n-0.1500\n(-0.28%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On NKE.US\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nOperations\nUlubione\nGPW\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nNIKE.PL\n-0.85%\nCPB.US\n+0.28%\nMSFT.US\n-1.57%\nADS.DE\n-1.63%\nSLB.US\n+0.36%\n<<\nNIKE INC\n(\nXNYS\n:NKE) |\nTicker Rank\n:\n399\n(-41)\n★\n591\n20260313210022\n20260314005944\nAfter Hours (half-spread):\n14 Mar\n0:59\n53.9450\n-0.0350\n(-0.06%)\nLast\nDate\n2026-03-13\n21:00:22\nRates of Return\n: 1 Day:\n-0.28%\n, YTD:\n-15.27%\nChange\nHigh/Low\n54.8700\n53.7400\n52W Change\n-18.6600\n(-25.69%)\n52W High/Low\n80.1650\n52.2800\nOpen\n54.3400\nPrev.\n54.1300\nBid\n53.9400\nx1.2k\nAsk\n53.9500\nx700\nVolume\n14.4m\nTurnover\n480m\nOpenInt\nNo. Trades\n47 917\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 1987)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-16\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: NKE.US to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\nAdd to Favorites\n[\nedit\n]\nDownload Data\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=aapl.us",
+          "https://stooq.com/q/?s=dis.us",
+          "https://stooq.com/q/?s=jpm.us",
+          "https://stooq.com/q/?s=nke.us",
+          "https://stooq.com/q/?s=tsla.us"
+        ],
+        "stats": {
+          "trajectory_steps": 6,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "aapl.us",
+            "dis.us",
+            "jpm.us",
+            "nke.us",
+            "tsla.us"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "aapl.us",
+            "jpm.us",
+            "tsla.us",
+            "dis.us",
+            "nke.us"
+          ],
+          "stooq_page_fallback_attempted": 6,
+          "stooq_page_fallback_used": 6,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": "negative_cache",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Tesla",
+              "actual": "Tesla",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 20005,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=aapl.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=jpm.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=tsla.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=dis.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=nke.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=aapl.us",
+                  "https://stooq.com/q/?s=jpm.us",
+                  "https://stooq.com/q/?s=tsla.us",
+                  "https://stooq.com/q/?s=dis.us",
+                  "https://stooq.com/q/?s=nke.us"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail_set",
+                "asset_keys": [
+                  "aapl.us",
+                  "jpm.us",
+                  "tsla.us",
+                  "dis.us",
+                  "nke.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "aapl.us",
+                    "jpm.us",
+                    "tsla.us",
+                    "dis.us",
+                    "nke.us"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=aapl.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=jpm.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=tsla.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=dis.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=nke.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 5,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_ranking"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 20009,
+      "seed": 8,
+      "template": "stooq_ranking",
+      "score": 1.0,
+      "success": true,
+      "steps": 6,
+      "wall_time": 70.49825477600098,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 6,
+        "evidence_url_count": 5,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Microsoft"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=aapl.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=aapl.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API negative cache hit for symbol=aapl.us\n\nURL: https://stooq.com/q/?s=aapl.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=msft.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=msft.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=msft.us\n\nURL: https://stooq.com/q/?s=msft.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=nvda.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=nvda.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=nvda.us\n\nURL: https://stooq.com/q/?s=nvda.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=googl.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=googl.us",
+              "title": "GOOGL.US (-0.42%) - Alphabet Inc - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 8:49 CET, NY 3:49, Londyn 7:49, Tokio 16:49, ^SPX -0.61%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t Alphabet Inc (GOOGL.US)\t\n\t13 Mar, 21:00  302.2800  -1.2700 (-0.42%)\n\t\nAQ\tON | OFF\nMore On GOOGL.US\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\tOperations\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nMSFT.US\n \n-1.57%\nAMZN.US\n \n-0.89%\nMETA.US\n \n-3.83%\nNVDA.US\n \n-1.58%\nAAPL.US\n \n-2.21%\n << \t ALPHABET INC (XNAS:GOOGL) | Ticker Rank: 174 (+6) | ★ 3187\nLast\n$ 302.2800\tDate\n2026-03-13\n21:00:18\t\nRates of Return: 1 Day: -0.42%, YTD: -3.42%\nOperations (▲): 2024-12-09 [Div. 0.11%], 2024-09-09 [Div. 0.13%], ...\n\nChange\n-1.2700\n(-0.42%)\tHigh/Low\n307.6900\n300.4400\n52W Change\n+139.5200\n(+85.72%)\t52W High/Low\n349.0000\n140.5300\nOpen\n307.0100\tPrev.\n303.5500\nBid\n301.5200\nx100\tAsk\n301.7500\nx200\nVolume\n23.7m\tTurnover\n4.26g\nOpenInt\n\tNo. Trades\n71 994\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 2004)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: GOOGL.US to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\t\n\tAdd to Favorites [edit]\n\tDownload Data\n\n\nHelp:\nWhy do other sites charts do not look the same?\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nGOOGL.US (-0.42%) - Alphabet Inc - Stooq\npon,\n16 mar 2026\n, 8:49 CET, NY 3:49, Londyn 7:49, Tokio 16:49\n,\n^SPX\n-0.61%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nAlphabet Inc (GOOGL.US)\n13 Mar\n21:00\n302.2800\n-1.2700\n(-0.42%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On GOOGL.US\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nOperations\nUlubione\nGPW\nWIG20\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nMSFT.US\n-1.57%\nAMZN.US\n-0.89%\nMETA.US\n-3.83%\nNVDA.US\n-1.58%\nAAPL.US\n-2.21%\n<<\nALPHABET INC\n(\nXNAS\n:GOOGL) |\nTicker Rank\n:\n174\n(+6)\n★\n3187\n20260313210018\n20260314005845\nAfter Hours (half-spread):\n14 Mar\n0:58\n301.6350\n-0.6450\n(-0.21%)\nLast\nDate\n2026-03-13\n21:00:18\nRates of Return\n: 1 Day:\n-0.42%\n, YTD:\n-3.42%\n(▲): 2024-12-09 [Div. 0.11%], 2024-09-09 [Div. 0.13%], ...\nChange\nHigh/Low\n307.6900\n300.4400\n52W Change\n+139.5200\n(+85.72%)\n52W High/Low\n349.0000\n140.5300\nOpen\n307.0100\nPrev.\n303.5500\nBid\n301.5200\nx100\nAsk\n301.7500\nx200\nVolume\n23.7m\nTurnover\n4.26g\nOpenInt\nNo. Trades\n71 994\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 2004)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-16\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: GOOGL.US to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\nAdd to Favorites\n[\nedit\n]\nDownload Data\nHelp:\nWhy do other sites charts do not look the same?\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=meta.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=meta.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=meta.us\n\nURL: https://stooq.com/q/?s=meta.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 5,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=meta.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=meta.us\n\nURL: https://stooq.com/q/?s=meta.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=aapl.us",
+          "https://stooq.com/q/?s=googl.us",
+          "https://stooq.com/q/?s=meta.us",
+          "https://stooq.com/q/?s=msft.us",
+          "https://stooq.com/q/?s=nvda.us"
+        ],
+        "stats": {
+          "trajectory_steps": 6,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "aapl.us",
+            "googl.us",
+            "meta.us",
+            "msft.us",
+            "nvda.us"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "aapl.us",
+            "msft.us",
+            "nvda.us",
+            "googl.us",
+            "meta.us"
+          ],
+          "stooq_page_fallback_attempted": 6,
+          "stooq_page_fallback_used": 6,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": "negative_cache",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Microsoft",
+              "actual": "Microsoft",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 20009,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=aapl.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=msft.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=nvda.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=googl.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=meta.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_ranking.",
+                  "subtask_template": "stooq_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=aapl.us",
+                  "https://stooq.com/q/?s=msft.us",
+                  "https://stooq.com/q/?s=nvda.us",
+                  "https://stooq.com/q/?s=googl.us",
+                  "https://stooq.com/q/?s=meta.us"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "detail_set",
+                "asset_keys": [
+                  "aapl.us",
+                  "msft.us",
+                  "nvda.us",
+                  "googl.us",
+                  "meta.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "aapl.us",
+                    "msft.us",
+                    "nvda.us",
+                    "googl.us",
+                    "meta.us"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=aapl.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=msft.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=nvda.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=googl.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=meta.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_ranking.",
+              "subtask_template": "stooq_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 5,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_ranking"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

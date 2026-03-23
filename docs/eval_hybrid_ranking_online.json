@@ -1,0 +1,1084 @@
+{
+  "template": "hybrid_ranking",
+  "count": 3,
+  "strict_success_rate": 1.0,
+  "average_score": 1.0,
+  "avg_steps": 5.333333333333333,
+  "avg_wall_time": 39.6839546362559,
+  "failure_taxonomy": {
+    "success": 3
+  },
+  "rows": [
+    {
+      "task_id": 260001,
+      "seed": 0,
+      "template": "hybrid_ranking",
+      "score": 1.0,
+      "success": true,
+      "steps": 5,
+      "wall_time": 40.44952130317688,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 5,
+        "evidence_url_count": 4,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Avalanche(+4.77%) > Ethereum(+3.33%) > Amazon(+2.71%) > JPMorgan(+1.86%) | Order: ['Avalanche', 'Ethereum', 'Amazon', 'JPMorgan']"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=amzn.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=amzn.us",
+              "title": "AMZN.US (-0.89%) - Amazon.com Inc - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 8:49 CET, NY 3:49, Londyn 7:49, Tokio 16:49, ^SPX -0.61%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t Amazon.com Inc (AMZN.US)\t\n\t13 Mar, 21:00  207.670  -1.860 (-0.89%)\n\t\nAQ\tON | OFF\nMore On AMZN.US\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\tOperations\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nMSFT.US\n \n-1.57%\nMETA.US\n \n-3.83%\nGOOGL.US\n \n-0.42%\nAMD.US\n \n-2.20%\nAAPL.US\n \n-2.21%\n << \t AMAZON.COM INC (XNAS:AMZN) | Ticker Rank: 129 (-2) | ★ 4530\nLast\n$ 207.670\tDate\n2026-03-13\n21:00:17\t\nRates of Return: 1 Day: -0.89%, YTD: -10.03%\n\nChange\n-1.860\n(-0.89%)\tHigh/Low\n210.560\n206.220\n52W Change\n+13.780\n(+7.11%)\t52W High/Low\n258.600\n161.380\nOpen\n209.605\tPrev.\n209.530\nBid\n207.300\nx800\tAsk\n207.350\nx300\nVolume\n35.7m\tTurnover\n4.14g\nOpenInt\n\tNo. Trades\n112 495\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 1997)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: AMZN.US to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\t\n\tAdd to Favorites [edit]\n\tDownload Data\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nAMZN.US (-0.89%) - Amazon.com Inc - Stooq\npon,\n16 mar 2026\n, 8:49 CET, NY 3:49, Londyn 7:49, Tokio 16:49\n,\n^SPX\n-0.61%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nAmazon.com Inc (AMZN.US)\n13 Mar\n21:00\n207.670\n-1.860\n(-0.89%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On AMZN.US\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nOperations\nUlubione\nGPW\nWIG20\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nMSFT.US\n-1.57%\nMETA.US\n-3.83%\nGOOGL.US\n-0.42%\nAMD.US\n-2.20%\nAAPL.US\n-2.21%\n<<\nAMAZON.COM INC\n(\nXNAS\n:AMZN) |\nTicker Rank\n:\n129\n(-2)\n★\n4530\n20260313210017\n20260314005953\nAfter Hours (half-spread):\n14 Mar\n0:59\n207.325\n-0.345\n(-0.17%)\nLast\nDate\n2026-03-13\n21:00:17\nRates of Return\n: 1 Day:\n-0.89%\n, YTD:\n-10.03%\nChange\nHigh/Low\n210.560\n206.220\n52W Change\n+13.780\n(+7.11%)\n52W High/Low\n258.600\n161.380\nOpen\n209.605\nPrev.\n209.530\nBid\n207.300\nx800\nAsk\n207.350\nx300\nVolume\n35.7m\nTurnover\n4.14g\nOpenInt\nNo. Trades\n112 495\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 1997)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-16\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: AMZN.US to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\nAdd to Favorites\n[\nedit\n]\nDownload Data\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://www.coingecko.com/en/coins/avalanche-2"
+              }
+            },
+            "observation": {
+              "url": "https://www.coingecko.com/en/coins/avalanche-2",
+              "title": "Avalanche Price: AVAX Live Price Chart, Market Cap & News Today | CoinGecko",
+              "accessibility_tree": "... (content below, use view_more direction=down to see)\n📊 Now LIVE: CEX & DEX Trading Activity Report 2026\nCoins: 18,062\nExchanges: 1,481\nMarket Cap: $2.485T 0.0%\n24h Vol: $93.127B\nDominance: \nBTC 56.3%\nETH 10.4%\n Gas: 0.111 GWEI\nLogin\nSign up\nCryptocurrencies\nExchanges\nNFT\nLearn\nProducts\nAPI\nCandy\nPortfolio\n Search\n/\nCryptocurrencies \nAvalanche Price\nOverview\nMarkets\nTreasuries\nNews\nSimilar Coins\nHistorical Data \nAvalanche\nAVAX Price\n#26\n$9.47\n0.1% (24h)\n0.0001354 BTC 0.1%\n$9.43\n24h Range\n$9.59\n Add to Portfolio • 489,039 added\nPrice\nMarket Cap\nLive Chart\n05:00\n20. Mar\n11:00\n14:00\n17:00\n20:00\n23:00\n02:00\n2021\n2022\n2023\n2024\n2025\n2026\n$9.40\n$9.43\n$9.45\n$9.48\n$9.50\n$9.53\n$9.55\n$9.58\n$9.60\n$9.63\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nCompare with:\nBTC\nETH\nNeed more data? Explore our API\n1h\t24h\t7d\t14d\t30d\t1y\n0.1%\t0.1%\t4.4%\t5.6%\t5.0%\t48.8%\nAVAX Converter\nAVAX\nUSD \nMarket Cap \n$4,085,113,481 \nOutstanding Token Value \n$4,105,727,508\nFully Diluted Valuation \n$4,384,743,561\n24 Hour Trading Vol \n$226,838,748\nCirculating Supply \n431,771,961 \nOutstanding Supply \n433,438,661 \nTotal Supply \n463,441,061\nMax Supply \n720,000,000\nTotal Treasury Holding \n13,800,000 \nBuy / Sell\nWallet\nEarn Crypto\nInfo\nWebsite\navax.network\nWhitepaper\nlinkedin.com\nExplorers\nSnowtrace\nWallets\nCore Wallet\nCommunity\nReddit\nTwitter\nTelegram\nDiscord\nFacebook\nSearch on\nTwitter\nSource Code\nGithub\nAPI ID\navalanche-2\nChains\nAvalanche Ecosystem\nCategories\nSmart Contract Platform\n13 more\nAVAX Historical Price\n24h Range\n$9.43 – $9.59\n7d Range\n$9.37 – $10.49\nAll-Time High\n$144.96 93.5%\nNov 21, 2021 (over 4 years)\nAll-Time Low\n$2.80 238.1%\nDec 31, 2020 (about 5 years)\nNow open to the community! Promote your token right here.\nAdvertise with us \nHow do you feel about AVAX today?\nThe community is bullish about Avalanche (AVAX) today.\n89%\n \n11%\nRecently Happened to Avalanche\nAlpha\nToday\nabout 12 hours\nAnimoca Invests in Ava Labs for Avalanche Expansion: Animoca Brands has invested in Ava Labs, the creator of Avalanche. This investment aims to expand Avalanche's presence in the Asian and Middle Eastern markets.\n1 source\nRead more\nAbout\nTokenomics\nSecurity\nFinancials\nExchange Flows\nWhat is Avalanche?\n\nAvalanche is a general-purpose blockchain platform founded by Cornell University professor Emin Gün Sirer. Developers can deploy decentralized applications such as decentralized finance, gaming, and NFTs via smart contracts. Validators secure the network through a proof-of-stake consensus protocol, which allows for fast and low-cost transaction processing.\n\nHow Does Avalanche Work?\n\nThere are three different blockchains that form the Avalanche network.\n\nThe Exchange Chain (X-Chain) is the primary blockchain for asset creation and exchange, including AVAX.\nThe Contract Chain (C-Chain) supports the creation and execution of smart contracts with its Avalanche Virtual Machine, which is based on the Ethereum Virtual Machine (EVM)\nThe Platform Chain (P-Chain) manages the network of validators.\nWhat is AVAX Token?\n\nAVAX token is Avalanche’s native currency. It is used to pay transaction fees, and users can participate in securing the network by staking AVAX tokens. \n\nWhere can you buy Avalanche?\n\nAVAX tokens can be traded on centralized crypto exchanges and decentralized exchanges. The most popular exchange to buy and trade Avalanche is KuCoin, where the most active trading pair AVAX/USDT has a trading volume of $42,482,582 in the last 24 hours. Other popular options include OKX and Dexalot.\n\nWhat is the daily trading volume of Avalanche (AVAX)?\n\nThe trading volume of Avalanche (AVAX) is $224,442,506 in the last 24 hours, representing a -23.00% decrease from one day ago and signalling a recent fall in market activity. Check out CoinGecko’s list of highest volume cryptocurrencies.\n\nWhat is the highest and lowest price for Avalanche (AVAX)?\n\nAvalanche (AVAX) reached an all-time high of $144.96 and an all-time low of $2.80. It’s now trading 93.49% below that peak and 237.11% above its lowest price.\n\nWhat is the market cap of Avalanche (AVAX)?\n\nMarket capitalization of Avalanche (AVAX) is $4,089,653,289 and is ranked #26 on CoinGecko today. Market cap is measured by multiplying token price with the circulating supply of AVAX tokens (430 Million tokens are tradable on the market today).\n\nWhat is the fully diluted valuation of Avalanche (AVAX)?\n\nThe fully diluted valuation (FDV) of Avalanche (AVAX) is $4,389,616,350. This is a statistical representation of the maximum market cap, assuming the maximum number of 720 Million AVAX tokens are in circulation today. Depending on how the emission schedule of AVAX tokens are designed, it might take multiple years before FDV is realized.\n\nHow does the price performance of Avalanche compare against its peers?\n\nWith a price decline of -4.60% in the last 7 days, Avalanche (AVAX) is underperforming the global cryptocurrency market which is down -0.60%, while underperforming when compared to similar Smart Contract Platform cryptocurrencies which are down -0.10%.\n\nRead more\nDo you find the content above helpful?\nAvalanche Markets\nAffiliate disclosures\nAll\nCEX\nDEX\nSpot\n \nPerpetuals\n \nFutures\n# \tExchange \t\tPair \t Price\t Spread\t +2% Depth\t -2% Depth\t 24h Volume\t Volume %\tLast Updated \n\n1\t\nOKX\n\t\nCEX\n\t\nAVAX/USDT\n$9.50\t0.01%\t$347,018\t$409,294\t$3,504,955\t1.55%\t\nRecently\n\n2\t\nDexalot\n\t\nDEX\n\t\nAVAX/USDC\n$9.46\t0.01%\t$82,559\t$95,915\t$4,335,464\t1.91%\t\nRecently\n\n3\t\nKuCoin\n\t\nCEX\n\t\nAVAX/USDT\n$9.49\t0.02%\t$115,982\t$97,818\t$42,505,747\t18.76%\t\nRecently\n\n4\t\nGate\n\t\nCEX\n\t\nAVAX/USDT\n$9.49\t0.01%\t$728,108\t$655,688\t$667,172\t0.29%\t\nRecently\n\n5\t\nMEXC\n\t\nCEX\n\t\nAVAX/USDT\n$9.49\t0.02%\t$478,476\t$752,779\t$4,681,640\t2.07%\t\nRecently\n\n6\t\nDigiFinex\n\t\nCEX\n\t\nAVAX/USDT\n$9.49\t0.01%\t$790,534\t$1,015,278\t$1,577,059\t0.7%\t\nRecently\n\n7\t\nBiconomy.com\n\t\nCEX\n\t\nAVAX/USDT\n$9.49\t0.01%\t$47,594\t$40,464\t$18,244,028\t8.05%\t\nRecently\n\n8\t\nDexalot\n\t\nDEX\n\t\nAVAX/USDT\n$9.46\t0.01%\t$25,790\t$110,598\t$1,255,426\t0.55%\t\nRecently\n\n9\t\nHTX\n\t\nCEX\n\t\nAVAX/USDT\n$9.49\t0.02%\t$99,924\t$272,685\t$1,665,598\t0.73%\t\nRecently\n\n10\t\nBinance\n\t\nCEX\n\t\nAVAX/USDT\n$9.50\t0.11%\t$682,839\t$818,186\t$9,745,326\t4.3%\t\nRecently\nShowing 1 to 10 of 256 results\n1\n2\n3\n4\n5\n...\n26\nRows\n10\nAvalanche Treasuries\nStay on top of the latest AVAX treasury filings. Missing a transaction? Add or update here.\n\tDate \tEntities \t AVAX Balance\t Net Change\t Transaction Value (USD)\t Average Cost\n\n\n\t2025-11-23\t\n🇺🇸\nAVAX One\n\t13,800,000\t+9,377,475\t$110M\t$12\nExplore Full Treasuries \nAvalanche Latest News\nAnimoca Brands Invests in Ava Labs to Expand Avalanche in Asia and Middle East\nBSC News\nabout 6 hours ago\nAnimoca Brands Takes AVAX Position, Bets on Avalanche as Institutional Blockchain for Asia, the Middle East\nBlockhead\nabout 11 hours ago\nAnimoca invests in Ava Labs to boost Avalanche adoption in Asia, Middle East\nCointelegraph\nabout 22 hours ago\nAnimoca invests in Ava Labs to expand Avalanche in Asia, Middle East\nCointelegraph\nabout 22 hours ago\nRead more\nAvalanche Guides\nCoverage\nEvery U.S. Crypto ETF You Need to Know About in 2025\nSankrit K\n 3.59 (22 votes)\nSponsored Content\nTop 5 Altcoins FBS Thinks Are Set to Explode in 2025\nCoinGecko\n 4.26 (34 votes)\nAnalysis\nBlockchains Earned Over $6.9B Transaction Fees in 2024\nCoinGecko\n 4.16 (32 votes)\nAnalysis\nLayer 1 Blockchains Have Surged Up To 7,000% In 2024\nPrem Reginald\n 4.33 (43 votes)\nRead more\nGlobal Avalanche Prices\nAVAX / USD US Dollar\n$9.47\nAVAX / CAD Canadian Dollar\nCA$12.98\nAVAX / AUD Australian Dollar\nA$13.47\nAVAX / GBP British Pound Sterling\n£7.10\nAVAX / INR Indian Rupee\n₹888.22\nAVAX / PHP Philippine Peso\n₱568.17\nShow More\nRelated Coins You May Like\nChainlink\n$9.01\n0.2%\nEthena USDe\n$0.9997\n0.0%\nUniswap\n$3.57\n0.3%\nBlackRock USD Institutional Digital Liquidity Fund\n$1.00\n0.0%\nAave\n$110.40\n1.6%\nWant your token featured here?\nPromote it now\nTrending Coins\nBittensor\n$272.73\n9.1%\nZano\n$9.37\n12.9%\nHyperliquid\n$39.17\n2.0%\nPudgy Penguins\n$0.007203\n2.6%\nKatana\n$0.01076\n12.3%\nBitcoin\n$69,924.34\n0.2%\nWorldcoin\n$0.3385\n2.3%\nSui\n$0.961\n1.1%\nLayerZero\n$2.02\n3.0%\nCanton\n$0.1435\n1.2%\nAvalanche (AVAX) price has increased today.\nThe price of Avalanche (AVAX) is $9.47 today with a 24-hour trading volume of $226,838,745. This represents a 0.14% price increase in the last 24 hours and a -4.40% price decline in the past 7 days. With a circulating supply of 430 Million AVAX, Avalanche is valued at a market cap of $4,089,379,112.\nCoinGecko provides a fundamental analysis of the crypto market. In addition to tracking price, volume and market capitalisation, CoinGecko tracks community growth, open-source code development, major events and on-chain metrics.\n \nResources\nCrypto News\nCrypto Treasuries\nCrypto Heatmap\nCrypto API\nSupport\nRequest Form\nAdvertising\nCandy Rewards Listing\nHelp Center\nBug Bounty\nFAQ\nAbout CoinGecko\nAbout Us\nCareers \nJoin Us\nBranding Guide\nMethodology\nDisclaimer\nTerms of Service\nPrivacy Policy\nAd Policy\nCookie Preferences\nTrust Center\nCommunity\nX/Twitter\nTelegram Chat\nTelegram News\nInstagram\nReddit\nDiscord\nFacebook\nYoutube\nTikTok\nInterested to stay up-to-date with cryptocurrencies?\nGet the latest crypto news, updates, and reports by subscribing to our free newsletter.\nSubscribe\n© 2026 CoinGecko. All Rights Reserved.\nIMPORTANT DISCLAIMER: All content provided herein our website, hyperlinked sites, associated applications, forums, blogs, social media accounts and other platforms (“Site”) is for your general information only, procured from third party sources. We make no warranties of any kind in relation to our content, including but not limited to accuracy and updatedness. No part of the content that we provide constitutes financial advice, legal advice or any other form of advice meant for your specific reliance for any purpose. Any use or reliance on our content is solely at your own risk and discretion. You should conduct your own research, review, analyse and verify our content before relying on them. Trading is a highly risky activity that can lead to major losses, please therefore consult your financial advisor before making any decision. No content on our Site is meant to be a solicitation or offer.\nThis website uses cookies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners.More information\nDo Not Sell My Personal Information\nAccept Cookies\n\n--- Page Text Content ---\nAvalanche Price: AVAX Live Price Chart, Market Cap & News Today | CoinGecko\n📊 Now LIVE:\nCEX & DEX Trading Activity Report 2026\nCoins:\n18,062\nExchanges:\n1,481\nMarket Cap:\n$2.485T\n0.0%\n24h Vol:\n$93.127B\nDominance:\nBTC 56.3%\nETH 10.4%\nGas:\n0.111 GWEI\nFast:\n0.122 GWEI\nStandard:\nSafe:\nData by Etherscan\nLanguage\nEnglish\nCurrency\nUSD\nDark Mode\nMy Account\nLogin and Security\nUpgrade to Premium\nManage Subscription\nManage Communications\nFor Developers\nDeveloper's Dashboard\nFor Authors\nCreate New Post\nBuzz Dashboard\nSign Out\nGet the CoinGecko app\nScan the QR code above to track crypto prices on-the-go\nRemove Ads\nLogin\nSign up\nUse App\nGet App\nCryptocurrencies\nBy Market Cap\nCategories\nChains\nCrypto Treasuries\nRehypothecated\nPopular\nHighlights\nNew Cryptocurrencies\nGainers & Losers\nTools\nAll Coins\nCompare Coins and NFT\nConverter\nGlobal Chart\nExchanges\nCrypto Exchanges\nDecentralized Exchanges\nDerivatives\nPerp DEXs\nPrediction Markets\nAlpha\nNFT\nNFT Floor Price\nNFT Related Coins\nNFT Watchlist\nNFT Global Chart\nLearn\nLearn Crypto\nResearch Insights\nNews\nReports\nLearn & Earn\nVideos\nNewsletter\nGlossary\nProducts\nCrypto Portfolio\nCoinGecko App\nCoinGecko Premium\nFor Businesses\nAdvertising\nCrypto Widget\nOn-Chain\nGeckoTerminal\nAPI\nCrypto API\nOn-chain DEX API\nNFT API\nResources\nPricing\nDocumentation\nLearn API\nEnterprise\nAPI for Business\nCase Studies\nCandy\nMy Candies\nPortfolio\nMy Portfolio\n⭐ My Portfolio\nView more\nStart Building Your Portfolio\nBTC\nETH\nUSDT\nXRP\nBNB\nAdd Coins\nMy Coins\nMy NFTs\nCreate an account\nLog in\nEN\nSearch\n/\nClear\nTrending\nNFTs\nArticles\nTrending Search 🔥\nBittensor\nTAO\n8.49%\nSelect\nZano\nZANO\n12.99%\nPudgy Penguins\nPENGU\n2.41%\nHyperliquid\nHYPE\n2.11%\nBitcoin\n0.16%\nKatana\nKAT\n11.34%\nWorldcoin\nWLD\n2.26%\nTrending NFT 💎\nGood Vibes Club\n12.45%\nSolana Monkey Business\n1.51%\nVeeFriends\n3.73%\nOrdinal Maxi Biz (OMB)\n3.11%\nDoodles\n2.32%\nMutant Ape Yacht Club\n2.55%\nBitcoin Shrooms\n1.60%\nTrending Categories ✨\nDecentralized Identifier (DID)\n1.32%\nOptimism Superchain Ecosystem\n0.24%\nPrivacy Blockchain\n0.08%\nLayer 0 (L0)\n0.02%\nMeme\n0.04%\nAirdropped Tokens by NFT Projects\n0.06%\nTAO Stats\nRank\n35\nPrice\n$272.13\n24h%\nMarket Cap\n$2,611,965,507\n24h Trading Volume\n$685,863,582\nLast 7 Days\nWhat is Bittensor?\nBittensor is an open-source protocol that utilizes blockchain technology to create a decentralized machine learning network. This network enables machine learning models to train collaboratively and be rewarded in TAO according to the informational value they offer the collective. Additionally, Bittensor's TAO grants external access to users, allowing them to extract information from the network while tuning its activities to meet their needs. The ultimate vision of Bittensor is to create a market for artificial intelligence, allowing producers and consumers of this commodity to interact in a trustless, open, and transparent context. Bittensor provides a novel strategy for developing and distributing artificial intelligence technology, promoting open access/ownership, decentralized governance, and global access to computing power and innovation within an incentivized framework. The Bittensor network operates using two types of nodes, servers and validators, with assessments based on the value of their responses. Nodes that add value to the network are rewarded with more stake (TAO), while low-value nodes are weakened and eventually de-registered.\nMove\nESC\nClose\nPortfolios\nAdd to New Portfolio\nTrack\non the go\nGet real-time updates via push notifications on the app.\nOpen App\nAvalanche Price\nAVAX\n$9.47\n0.1% (24h)\nBuy\nSponsored\nOverview\nInfo\nMarkets\nTreasuries\nSimilar Coins\nHistorical Data\nAdd\nAvalanche\nAVAX Price\n#26\nHow is the price of Avalanche (AVAX) calculated?\nThe price of Avalanche (AVAX) is calculated in real-time by aggregating the latest data across 142 exchanges and 256 markets, using a global volume-weighted average formula. Learn more about\nhow crypto prices are calculated\non CoinGecko.\n0.0001354 BTC\n0.1%\n$9.43\n24h Range\n$9.59\nAdd to Portfolio •\n489,039 added\nGet AVAX Alerts within the CoinGecko app\nAvalanche Price Chart (AVAX)\nLive Chart\nCreated with Highcharts 9.3.3\n05:00\n20. Mar\n11:00\n14:00\n17:00\n20:00\n23:00\n02:00\n2021\n2022\n2023\n2024\n2025\n2026\n$9.40\n$9.45\n$9.48\n$9.50\n$9.53\n$9.55\n$9.58\n$9.60\n$9.63\nChart by\nTradingView\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nUse log scale\nView in full screen\nDownload as PNG\nDownload as SVG\nDownload as JPEG\nDownload as PDF\nCompare with:\nNeed more data?\nExplore our API\n1h\n24h\n7d\n14d\n30d\n1y\n4.4%\n5.6%\n5.0%\n48.8%\nAVAX Converter\nAvalanche Statistics\nMarket Cap = Current Price x Circulating Supply\nRefers to the total market value of a cryptocurrency’s circulating supply. It is similar to the stock market’s measurement of multiplying price per share by shares readily available in the market (not held & locked by insiders, governments)\nRead More\n$4,085,113,481\nMarket Cap / FDV\nThe proportion of current market capitalization compares to market capitalization when meeting max supply.\nThe closer the Mkt Cap/FDV to 1, the closer the current market capitalization to its fully diluted valuation and vice versa.\nLearn more about Mkt Cap/FDV here.\n0.93\nOutstanding Token Value\nOutstanding Token Value = Current Price x Outstanding Supply\nOutstanding Token Value is the theoretical value of a cryptocurrency project using only the tokens that are currently outstanding in the market, rather than the maximum possible supply.\nIt offers a more practical valuation metric by excluding token supplies that are permanently locked, burned, or not planned for circulation (such as treasury reserves, validator stakes, or foundation allocations that won't be released). This provides investors and analysts with a clearer picture of the project's current market valuation based on tokens that are actually accessible to the market.\n$4,105,727,508\nFully Diluted Valuation\nFully Diluted Valuation (FDV) = Current Price x Total Supply\nFully Diluted Valuation (FDV) is the theoretical market capitalization of a coin if the entirety of its supply is in circulation, based on its current market price. The FDV value is theoretical as increasing the circulating supply of a coin may impact its market price. Also depending on the tokenomics, emission schedule or lock-up period of a coin's supply, it may take a significant time before its entire supply is released into circulation.\nLearn more about FDV here.\n$4,384,743,561\n24 Hour Trading Vol\nA measure of a cryptocurrency trading volume across all tracked platforms in the last 24 hours. This is tracked on a rolling 24-hour basis with no open/closing times.\n$226,838,748\nCirculating Supply\nThe amount of coins that are circulating in the market and are tradeable by the public. It is comparable to looking at shares readily available in the market (not held & locked by insiders, governments).\n431,771,961\nhttps://api.routescan.io/v2/network/mainnet/evm/43114/supply\nEst. Circulating Supply\nOutstanding Supply\nThe amount of tokens that outstanding in the market, could be circulated and tradable in public, or planned to be circulated or traded anytime soon. Excluding token supplies that are not planned for circulation or usage. Used to better understand the current theoretical maximum valuation of a token.\n433,438,661\nTotal\n463,441,061\nFoundation\n- 30,002,400\nEst. Outstanding Supply\nTotal Supply\nThe amount of coins that have already been created, minus any coins that have been burned (removed from circulation). It is comparable to outstanding shares in the stock market.\nTotal Supply = Onchain supply - burned tokens\nMax Supply\nThe maximum number of coins coded to exist in the lifetime of the cryptocurrency. It is comparable to the maximum number of issuable shares in the stock market.\nMax Supply = Theoretical maximum as coded\n720,000,000\nTotal Treasury Holding\nTotal amount of AVAX held in treasuries by public companies and governments.\n13,800,000\nBuy / Sell\nWallet\nEarn Crypto\nWebsite\navax.network\nWhitepaper\nlinkedin.com\nExplorers\nSnowtrace\nArkham\nAvax\nAvascan\nOklink\nEnergi\nStepscan\nMoonscan\nMilkomeda\nWallets\nCore Wallet\nLedger\nTrezor\nCoin98\nTrust Wallet\nCommunity\nReddit\nTwitter\nTelegram\nDiscord\nFacebook\nSearch on\nSource Code\nGithub\nAPI ID\navalanche-2\nAvalanche Ecosystem\nSmart Contract Platform\n13 more\nLayer 1 (L1)\nProof of Stake (PoS)\nDragonFly Capital Portfolio\nDeFiance Capital Portfolio\nAndreessen Horowitz (a16z) Portfolio\nGMCI Layer 1 Index\nGMCI 30 Index\nGalaxy Digital Portfolio\nGMCI Index\nPolychain Capital Portfolio\nWorld Liberty Financial Portfolio\nMade in USA\nCoinbase 50 Index\nSuggest a Category\nAVAX Historical Price\n–\n7d Range\n$9.37\n$10.49\nAll-Time High\n$144.96\n93.5%\nNov 21, 2021 (over 4 years)\nAll-Time Low\n$2.80\n238.1%\nDec 31, 2020 (about 5 years)\nShow Historical Price\nHide Historical Price\nNow open to the community! Promote your token right here.\nAdvertise with us\nHow do you feel about AVAX today?\nThe community is bullish about Avalanche (AVAX) today.\n89%\n11%\nRecently Happened to Avalanche\nToday\nabout 12 hours\nAnimoca Invests in Ava Labs for Avalanche Expansion:\nAnimoca Brands has invested in Ava Labs, the creator of Avalanche. This investment aims to expand Avalanche's presence in the Asian and Middle Eastern markets.\nT\n1 source\nRead more\nAbout\nTokenomics\nSecurity\nFinancials\nExchange Flows\nWhat is Avalanche?\nAvalanche is a general-purpose blockchain platform founded by Cornell University professor Emin Gün Sirer. Developers can deploy decentralized applications such as decentralized finance, gaming, and NFTs via smart contracts. Validators secure the network through a proof-of-stake consensus protocol, which allows for fast and low-cost transaction processing.\nHow Does Avalanche Work?\nThere are three d\n\n[Page content truncated - use view_more action to see more content]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://www.coingecko.com/en/coins/ethereum"
+              }
+            },
+            "observation": {
+              "url": "https://www.coingecko.com/en/coins/ethereum",
+              "title": "Ethereum Price: ETH Live Price Chart, Market Cap & News Today | CoinGecko",
+              "accessibility_tree": "... (content below, use view_more direction=down to see)\n📊 Now LIVE: CEX & DEX Trading Activity Report 2026\nCoins: 18,050\nExchanges: 1,481\nMarket Cap: $2.446T 1.9%\n24h Vol: $69.839B\nDominance: \nBTC 56.3%\nETH 10.3%\n Gas: 0.047 GWEI\nCryptocurrencies\nExchanges\nNFT\nLearn\nProducts\nAPI\nCandy\nPortfolio\n Search\n/\nCryptocurrencies \nEthereum Price\nOverview\nMarkets\nTreasuries\nNews\nSimilar Coins\nHistorical Data \nEthereum\nETH Price\n#2\n$2,082.43\n3.1%\n0.03027 BTC 0.8%\n$2,061.53\n24h Range\n$2,155.93\n Add to Portfolio • 1,936,325 added\nPrice\nMarket Cap\nLive Chart\nNo data to show\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nCompare with:\nBTC\nETH\nNeed more data? Explore our API\n1h\t24h\t7d\t14d\t30d\t1y\n0.0%\t3.1%\t0.5%\t7.2%\t5.8%\t4.8%\nETH Converter\nETH\nUSD \nMarket Cap \n$251,333,929,098 \nFully Diluted Valuation \n$251,333,929,098\n24 Hour Trading Vol \n$14,402,957,948\nCirculating Supply \n120,691,743 \nTotal Supply \n120,691,743\nMax Supply \n∞\nTotal Treasury Holding \n6,597,076 \nBuy / Sell\nWallet\nEarn Crypto\nInfo\nWebsite\nethereum.org\nWhitepaper\nExplorers\nEtherscan\nWallets\nLedger\nCommunity\nReddit\nTwitter\nSearch on\nTwitter\nSource Code\nGithub\nAPI ID\nethereum\nChains\nEthereum Ecosystem\nCategories\nSmart Contract Platform\n13 more\nETH Historical Price\n24h Range\n$2,061.53 – $2,155.93\n7d Range\n$2,069.67 – $2,361.51\nAll-Time High\n$4,946.05 57.9%\nAug 24, 2025 (7 months)\nAll-Time Low\n$0.433 480.85K%\nOct 20, 2015 (over 10 years)\nNow open to the community! Promote your token right here.\nAdvertise with us \nWhat price will Ethereum hit in March?\nData from Polymarket\n$2,800.00\n1.5%\n$2,600.00\n4.4%\n$2,400.00\n19.5%\n$1,800.00\n18.5%\n$1,600.00\n6.1%\n$1,400.00\n2.0%\nSee full price prediction \nHow do you feel about ETH today?\nThe community is bullish about Ethereum (ETH) today.\n68%\n \n32%\nRecently Happened to Ethereum\nAlpha\nToday\nabout 1 hour\nEthereum Declared Non-Security by SEC Chair: SEC Chair Paul Atkins declared Ethereum, alongside Bitcoin, formally exempt from securities laws. This marks a significant regulatory clarity for the digital asset.\n1 source\nabout 3 hours\nEthereum Leveraged for AI Agent Settlement: AI agent DAOs and autonomous agents are being built using Ethereum as a settlement layer. This adoption could increase transaction volume and demand for ETH.\n1 source\nabout 3 hours\nEthereum Active Addresses Hit Record High: Ethereum's daily active addresses reached a new record of 836k. Its 30-day trading volume also surpassed Bitcoin's, indicating increased activity.\n1 source\nRead more\nAbout\nTokenomics\nFinancials\nExchange Flows\nAbout Ethereum\n\nEthereum is a blockchain platform that enables developers to build and deploy smart contracts and decentralized applications, operating through thousands of independent nodes worldwide rather than through a central authority.\n\nSmart Contract Pioneer: Ethereum introduced programmable smart contracts that automatically execute agreements when predetermined conditions are met, revolutionizing how digital transactions and applications function.\n\nProof of Stake Security: Following The Merge in September 2022, Ethereum transitioned from energy-intensive mining to an efficient Proof of Stake consensus mechanism, reducing energy consumption by over 99%.\n\nProgrammable Money: Ether (ETH) serves as both the native currency for transactions and the fuel that powers decentralized finance applications, NFT marketplaces, and thousands of decentralized applications across its ecosystem.\n\nWhat Is the Difference Between Ethereum and Ether (ETH)?\n\nEthereum is the network. It is the decentralized, global blockchain platform that runs smart contracts and supports applications. Think of it as a global computer or an operating system.\n\nEther (ETH) is the cryptocurrency. It is the native token or \"fuel\" of the Ethereum network. ETH is used to pay transaction fees (known as \"gas\") and to secure the network through staking. Ether is the asset that is bought, sold, and traded on exchanges.\n\nHow Does Ethereum Work?\n\nEthereum operates as a global, decentralized computer that executes programs called smart contracts. The network consists of thousands of independent nodes operated by individuals and organizations worldwide, all maintaining a shared record of transactions and data. When someone initiates a transaction or interacts with an application on Ethereum, validators process and confirm these actions, adding them to the blockchain permanently.\n\nUnlike traditional centralized systems where a single entity controls operations, Ethereum distributes authority across its entire network. This design ensures that no single party can manipulate transactions or shut down applications. The network's native cryptocurrency, ether, serves multiple purposes: it pays for transaction fees, compensates validators for securing the network, and functions as collateral in various financial applications.\n\nSmart Contracts & EVM\n\nSmart contracts are self-executing programs stored on the Ethereum blockchain that automatically carry out agreements when specific conditions are met. Written primarily in Solidity, a programming language designed for Ethereum, these contracts run on the Ethereum Virtual Machine, which acts as a global computing platform distributed across thousands of nodes.\n\nThe EVM ensures that smart contracts execute identically on every computer in the network, creating a trustworthy environment where outcomes are predictable and tamper-proof. Developers can build anything from simple payment systems to complex financial instruments, gaming platforms, and decentralized organizations. Once deployed, smart contracts operate autonomously without the need for intermediaries, and their code remains publicly verifiable on the blockchain.\n\nThis programmability distinguishes Ethereum from Bitcoin and other cryptocurrencies focused solely on transferring value. Applications built on Ethereum can hold and transfer assets, enforce rules, manage identities, and coordinate activities between multiple parties without traditional intermediaries like banks, brokers, or administrators.\n\nProof of Stake\n\nEthereum secures its network through Proof of Stake, a consensus mechanism that replaced the previous Proof of Work system in September 2022. Under Proof of Stake, validators stake their ether (ETH) as collateral to participate in proposing and validating new blocks of transactions. The network randomly selects validators to create blocks and confirm transactions based on their staked amount and other factors.\n\nValidators earn rewards for honestly performing their duties but face penalties, known as slashing, if they act maliciously or fail to maintain their nodes properly. This economic incentive structure ensures network security without requiring massive computational power. A validator who attempts to approve fraudulent transactions or goes offline repeatedly risks losing a portion of their staked ether.\n\nThe transition to Proof of Stake brought multiple benefits. Energy consumption dropped by approximately 99.95%, making Ethereum environmentally sustainable. The mechanism also strengthened decentralization by lowering barriers to participation compared to the mining equipment required under Proof of Work. Additionally, Proof of Stake established the foundation for future scalability improvements through technologies like danksharding.\n\nHow to Stake ETH\n\nETH holders can help secure the network and earn rewards by staking their ether. Annual yields typically vary, often ranging between 3-5%. Participants can choose different methods based on their technical skill and the amount of ETH they have. Options range from running a dedicated 'solo' validator (which requires 32 ETH) , using a \"staking as a service\" provider , joining a pooled staking platform with a smaller amount, or using the staking services offered by centralized exchanges.\n\nWhat Makes Ethereum Unique?\n\nProgrammable Platform: Unlike Bitcoin, which functions primarily as a digital currency, Ethereum operates as a global application platform where developers can create any type of decentralized service through smart contracts\n\nLargest DeFi Ecosystem: The network hosts over $14 billion locked in DeFi applications, with hundreds of thousands of active users interacting with financial protocols, NFT marketplaces, gaming platforms, and social applications daily\n\nTrue Decentralization: Thousands of independent validators operate globally with no central authority controlling development or operations, ensuring applications continue functioning regardless of jurisdictional restrictions\n\nDeveloper Network Effect: The largest community of blockchain developers builds on Ethereum, creating a self-reinforcing cycle where more developers attract more users and applications\n\nHistory of Ethereum\n\nVitalik Buterin proposed Ethereum in late 2013 as a blockchain platform that could support applications beyond simple currency transfers. Buterin envisioned a network where developers could build decentralized versions of traditional services using smart contracts. Following a crowdfunding campaign in mid-2014 that raised over $18 million, Ethereum launched its mainnet in July 2015.\n\nThe network gained attention in 2017 when Initial Coin Offerings built on Ethereum raised billions of dollars for blockchain projects. This period also saw the emergence of CryptoKitties, one of the first mainstream applications demonstrating NFT potential, though its popularity temporarily congested the network.\n\nEthereum's development followed a multi-phase roadmap designed to address scalability and sustainability challenges. The Beacon Chain launched in December 2020, introducing the Proof of Stake consensus layer that would eventually replace mining. This chain ran parallel to the main Ethereum network for nearly two years, allowing validators to test staking mechanisms before the full transition.\n\nLondon Hard Fork (EIP-1559)\n\nEthereum activated the London hard fork in August 2021, implementing EIP-1559 and fundamentally changing how transaction fees work. Before this upgrade, users bid against each other in an auction-style system where miners selected the highest-paying transactions. This created unpredictable fees that could spike during periods of high network activity.\n\nEIP-1559 introduced a base fee mechanism where the protocol automatically calculates the minimum cost for transaction inclusion based on network congestion. The base fee adjusts dynamically, increasing by 12.5% when blocks are more than 50% full and decreasing by the same amount when blocks are less full. Users can still add priority tips to expedite their transactions, but the base fee provides predictability in costs.\n\nCritically, the base fee burns permanently, removing that ETH from circulation rather than giving it to validators. This mechanism creates deflationary pressure when network activity is high. Combined with staking rewards, EIP-1559 introduced the possibility of Ethereum's total supply decreasing over time, fundamentally altering its monetary policy. During periods of intense activity, more ETH gets burned through fees than gets issued to validators, making the asset deflationary.\n\nThe London hard fork also implemented a mechanism that progressively increased mining difficulty, designed to encourage the eventual transition to Proof of Stake. Other improvements included gas refund optimizations and preparations for future upgrades.\n\nWho Were the Founders of Ethereum?\n\nWhile Vitalik Buterin first proposed the concept in its 2013 white paper, he didn't build it alone. Ethereum was brought to life by a diverse group of eight co-founders who contributed to its code, technical specifications, legal framework, and early funding.\n\nThe other co-founders include:\n\nGavin Wood: Wrote the first technical specification (the \"yellow paper\") for the Ethereum Virtual Machine (EVM) and created Solidity, Ethereum's primary coding language.\n\nCharles Hoskinson: Helped establish the project's legal and governance framework before leaving to found Cardano.\n\nJoseph Lubin: A key figure on the business side who later founded Consensys, a major software company focused on the Ethereum ecosystem.\n\nAnthony Di Iorio: An early funder and marketer who helped finance the project in its critical early days.\n\nMihai Alisie: Instrumental in establishing the Swiss-based Ethereum Foundation, which provided the legal and financial home for the project.\n\nJeffrey Wilcke: Wrote the first implementation of Ethereum in the Go programming language, known as \"Geth.\"\n\nAmir Chetrit: Worked on the project's initial positioning and strategy.\n\nWhat's Next for Ethereum?\n\nEthereum's development roadmap is focused on improving scalability, security, and decentralization. Key goals include:\n\nDramatically increasing transaction capacity to handle over 100,000 transactions per second.\n\nSignificantly reducing transaction confirmation times from minutes to seconds.\n\nMaking it easier for individuals to run nodes, which lowers barriers to participation.\n\nFurther decentralizing the block production process.\n\nEnhancing transaction privacy and protecting the network from future threats like quantum computing.\n\nWhat Can Ether (ETH) be Used For?\n\nTransaction Fees: Every interaction with Ethereum requires ETH to pay gas fees, compensating validators for processing transactions and executing smart contracts.\n\nDeFi Collateral: ETH can be used as collateral for loans, liquidity for trading pairs, and capital for yield generation across decentralized finance protocols.\n\nNFT Marketplace Currency: ETH is the primary medium for purchasing digital art, collectibles, virtual real estate, and in-game items on Ethereum through platforms like OpenSea and Blur.\n\nNetwork Staking: Holders deposit ETH to secure the network and earn 3-5% annual rewards while contributing to blockchain decentralization.\n\nBeyond these core functions, ether is increasingly used as a treasury reserve asset by organizations, serves as payment for subscriptions and services in Web3 applications, and acts as a medium of exchange between different blockchain networks through cross-chain bridges. Some decentralized autonomous organizations use ETH as their primary treasury asset, and crypto companies may hold significant ETH reserves on their balance sheets.\n\nMainstream Adoption of Ethereum\n\nEthereum adoption has accelerated beyond cryptocurrency enthusiasts to include traditional financial institutions, corporations, and mainstream users. Major technology companies integrate Ethereum-based services, while banks and asset managers explore blockchain technology for securities settlement and asset tokenization. The network's transition to proof-of-stake addressed environmental concerns, removing a significant barrier to institutional participation.\n\nEthereum ETFs\n\nIn May 2024, the U.S. SEC approved spot Ethereum ETFs, with trading beginning in July 2024. This milestone allows traditional investors to gain exposure to ETH through conventional brokerage accounts without directly holding the asset. These regulated products trade on major exchanges like Nasdaq and NYSE. Due to regulatory concerns, these ETFs are not permitted to stake their ETH holdings, meaning investors in these products do not earn the staking yields available to direct holders.\n\nCorporate Treasuries\n\nFollowing Strategy's pioneering Bitcoin treasury strategy, publicly traded companies increasingly adopt ETH as a strategic reserve asset. This trend accelerated in 2025 as firms recognized Ethereum's unique characteristic as a yield-bearing asset through staking, unlike Bitcoin's passive storage.\n\nThe corporate treasury trend validates Ethereum's maturation as an institutional-grade asset. Unlike Bitcoin's focus on store-of-value characteristics, ETH treasuries leverage staking yields and DeFi opportunities to generate cash flow while maintaining exposure to blockchain technology's growth potential. This productivity makes ETH particularly appealing to companies seeking alternatives to low-yielding cash reserves in an inflationary environment.\n\nWhere can you buy Ethereum?\n\nETH tokens can be traded on centralized crypto exchanges. The most popular exchange to buy and trade Ethereum is Binance, where the most active trading pair ETH/USDT has a trading volume of $597,213,809 in the last 24 hours. Other popular options include Gate and OKX.\n\nWhat is the daily trading volume of Ethereum (ETH)?\n\nThe trading volume of Ethereum (ETH) is $14,418,107,191 in the last 24 hours, representing a 52.60% increase from one day ago and signalling a recent rise in market activity. Check out CoinGecko’s list of highest volume cryptocurrencies.\n\nWhat is the highest and lowest price for Ethereum (ETH)?\n\nEthereum (ETH) reached an all-time high of $4,946.05 and an all-time low of $0.433. It’s now trading 57.91% below that peak and 480.73K% above its lowest price.\n\nWhat is the market cap of Ethereum (ETH)?\n\nMarket capitalization of Ethereum (ETH) is $251,276,118,078 and is ranked #2 on CoinGecko today. Market cap is measured by multiplying token price with the circulating supply of ETH tokens (120 Million tokens are tradable on the market today).\n\nWhat is the fully diluted valuation of Ethereum (ETH)?\n\nThe fully diluted valuation (FDV) of Ethereum (ETH) is $251,276,118,078. This is a statistical representation of the maximum market cap, assuming total number of 120 Million ETH tokens are in circulation today.\n\nHow does the price performance of Ethereum compare against its peers?\n\nWith a price decline of -0.50% in the last 7 days, Ethereum (ETH) is outperforming the global cryptocurrency market which is down -4.40%.\n\nRead more\nDo you find the content above helpful?\nEthereum Markets\nAffiliate disclosures\nAll\nCEX\nDEX\nSpot\n \nPerpetuals\n \nFutures\n# \tExchange \t\tPair \t Price\t Spread\t +2% Depth\t -2% Depth\t 24h Volume\t Volume %\tLast Updated \n\n1\t\nBinance\n\t\nCEX\n\t\nETH/USDT\n$2,082.07\t0.01%\t$10,201,364\t$12,932,281\t$597,161,487\t4.14%\t\nRecently\n\n2\t\nGate\n\t\nCEX\n\t\nETH/USDT\n$2,082.18\t0.01%\t$6,079,611\t$6,722,453\t$300,439,284\t2.08%\t\nRecently\n\n3\t\nOKX\n\t\nCEX\n\t\nETH/USDT\n$2,081.05\t0.01%\t$2,057,535\t$2,997,593\t$242,006,440\t1.68%\t\nRecently\n\n4\t\nBybit\n\t\nCEX\n\t\nETH/USDT\n$2,081.82\t0.01%\t$1,453,786\t$2,441,230\t$166,623,795\t1.16%\t\nRecently\n\n5\t\nCoinbase Exchange\n\t\nCEX\n\t\nETH/USD\n$2,082.25\t0.01%\t$4,552,983\t$8,037,153\t$129,670,868\t0.9%\t\nRecently\n\n6\t\nKraken\n\t\nCEX\n\t\nETH/USD\n$2,081.37\t0.01%\t$11,433,802\t$13,420,372\t$41,769,495\t0.29%\t\nRecently\n\n7\t\nBitget\n\t\nCEX\n\t\nETH/USDT\n$2,082.98\t0.01%\t$1,571,135\t$1,344,741\t$92,856,743\t0.64%\t\nRecently\n\n8\t\nKuCoin\n\t\nCEX\n\t\nETH/USDT\n$2,081.91\t0.01%\t$1,268,762\t$1,833,308\t$361,935,173\t2.51%\t\nRecently\n\n9\t\nBingX\n\t\nCEX\n\t\nETH/USDT\n$2,081.89\t0.01%\t$6,224,078\t$7,968,117\t$130,278,263\t0.9%\t\nRecently\n\n10\t\nMEXC\n\t\nCEX\n\t\nETH/USDT\n$2,081.75\t0.01%\t$2,473,762\t$2,752,209\t$416,827,857\t2.89%\t\nRecently\nShowing 1 to 10 of 2027 results\n1\n2\n3\n4\n5\n...\n203\nRows\n10\nEthereum Treasuries\nStay on top of the latest ETH treasury filings. Missing a transaction? Add or update here.\n\tDate \tEntities \t ETH Balance\t Net Change\t Transaction Value (USD)\t Average Cost\n\n\n\t2026-03-16\t\n🇺🇸\nBitMine Immersion\nBMNR.US\n\t4,595,562\t+60,999\t-\t-\n\n\t2026-03-09\t\n🇺🇸\nSharpLink\nSBET.US\n\t868,699\t+3,859\t-\t-\n\n\t2026-03-09\t\n🇺🇸\nBitMine Immersion\nBMNR.US\n\t4,534,563\t+60,976\t-\t-\n\n\t2026-03-06\t\n🇰🇷\nParataxis Ethereum, Inc.\n290560.KQ\n\t8,691\t+2,577\t$5.43M\t$2,108\n\n\t2026-03-05\t\n🇺🇸\nEightco Holdings\nORBS\n\t11,068\t+11,068\t-\t-\nExplore Full Treasuries \nEthereum Latest News\nPolkadot shows signs of recovery despite declining activity\nCointribune\nabout 2 hours ago\nWeekend Round-Up: Bitcoin Holds $70,000, Ethereum's 'Buy Zone', Nasdaq's Blockchain Stocks, SEC's Crypto Framework And More\nBenzinga\nabout 4 hours ago\nXRP news: Retail demand drives growth as institutional interest stalls \nCrypto.news\nabout 5 hours ago\nBoya Interactive Plans to Invest up to $70 Million to Purchase Cryptocurrency\nLookonchain\nabout 5 hours ago\nRead more\nEthereum Guides\nReports\n2025 Annual Crypto Industry Report\nCoinGecko\n 4.67 (24 votes)\nGeckoPulse\nGeckoPulse: A Happy New Year to Crypto\nLoke Choon Khei\n 4.2 (15 votes)\nCoverage\nWhat Are Cry\n\n[Page content truncated - use view_more action to see more content]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=jpm.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=jpm.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=jpm.us\n\nURL: https://stooq.com/q/?s=jpm.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 500
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=jpm.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=jpm.us\n\nURL: https://stooq.com/q/?s=jpm.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=amzn.us",
+          "https://stooq.com/q/?s=jpm.us",
+          "https://www.coingecko.com/en/coins/avalanche-2",
+          "https://www.coingecko.com/en/coins/ethereum"
+        ],
+        "stats": {
+          "trajectory_steps": 5,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "amzn.us",
+            "jpm.us"
+          ],
+          "stooq_page_fallback_attempted": 3,
+          "stooq_page_fallback_used": 3,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": "request_error",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "hybrid",
+              "template_name": "hybrid_ranking",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Avalanche(+4.77%) > Ethereum(+3.33%) > Amazon(+2.71%) > JPMorgan(+1.86%) | Order: ['Avalanche', 'Ethereum', 'Amazon', 'JPMorgan']",
+              "actual": "Avalanche(+4.77%) > Ethereum(+3.33%) > Amazon(+2.71%) > JPMorgan(+1.86%) | Order: ['Avalanche', 'Ethereum', 'Amazon', 'JPMorgan']",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 260001,
+          "subplans": [
+            {
+              "solver_name": "HybridTemplateSolver",
+              "plugin_name": "hybrid",
+              "template_name": "hybrid_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=amzn.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/en/coins/avalanche-2"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/en/coins/ethereum"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=jpm.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 500
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "hybrid_ranking"
+                }
+              ],
+              "stop_condition": "Stop after visiting the canonical source pages needed by the hybrid template.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=amzn.us",
+                  "https://www.coingecko.com/en/coins/avalanche-2",
+                  "https://www.coingecko.com/en/coins/ethereum",
+                  "https://stooq.com/q/?s=jpm.us"
+                ],
+                "domains": [
+                  "stooq.com",
+                  "www.coingecko.com",
+                  "www.coingecko.com",
+                  "stooq.com"
+                ],
+                "page_kind": "composite",
+                "asset_keys": [
+                  "amzn.us",
+                  "avalanche-2",
+                  "ethereum",
+                  "jpm.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://www.coingecko.com/"
+                ],
+                "template_hints": {
+                  "plugin": "hybrid",
+                  "shared_asset_keys": [
+                    "amzn.us",
+                    "avalanche-2",
+                    "ethereum",
+                    "jpm.us"
+                  ]
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=amzn.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://www.coingecko.com/en/coins/avalanche-2"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://www.coingecko.com/en/coins/ethereum"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=jpm.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 500
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "hybrid_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 4,
+            "reused_urls": [],
+            "ordered_templates": [
+              "hybrid_ranking"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 260005,
+      "seed": 4,
+      "template": "hybrid_ranking",
+      "score": 1.0,
+      "success": true,
+      "steps": 6,
+      "wall_time": 46.04321312904358,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 6,
+        "evidence_url_count": 5,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Solana(+4.29%) > Chainlink(+3.75%) > Amazon(+2.87%) > Meta(+1.64%) > Walmart(+1.54%) | Order: ['Solana', 'Chainlink', 'Amazon', 'Meta', 'Walmart']"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://www.coingecko.com/en/coins/solana"
+              }
+            },
+            "observation": {
+              "url": "https://www.coingecko.com/en/coins/solana",
+              "title": "Solana Price: SOL Live Price Chart, Market Cap & News Today | CoinGecko",
+              "accessibility_tree": "... (content below, use view_more direction=down to see)\n📊 Now LIVE: CEX & DEX Trading Activity Report 2026\nCoins: 18,046\nExchanges: 1,481\nMarket Cap: $2.446T 2.1%\n24h Vol: $69.82B\nDominance: \nBTC 56.3%\nETH 10.3%\n Gas: 0.124 GWEI\nCryptocurrencies\nExchanges\nNFT\nLearn\nProducts\nAPI\nCandy\nPortfolio\n Search\n/\nCryptocurrencies \nSolana Price\nOverview\nMarkets\nTreasuries\nNews\nSimilar Coins\nHistorical Data \nSolana\nSOL Price\n#7\n$87.38\n3.1%\n0.001270 BTC 0.4%\n$86.90\n24h Range\n$90.23\n Add to Portfolio • 1,288,801 added\nPrice\nMarket Cap\nLive Chart\nNo data to show\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nCompare with:\nBTC\nETH\nNeed more data? Explore our API\n1h\t24h\t7d\t14d\t30d\t1y\n0.5%\t3.1%\t1.0%\t5.5%\t4.6%\t33.0%\nSOL Converter\nSOL\nUSD \nMarket Cap \n$49,988,459,861 \nFully Diluted Valuation \n$49,988,460,953\n24 Hour Trading Vol \n$2,529,354,769\nCirculating Supply \n572,016,649 \nTotal Supply \n572,016,661\nMax Supply \n∞\nTotal Treasury Holding \n18,301,704 \nBuy / Sell\nWallet\nEarn Crypto\nInfo\nWebsite\nsolana.com\nWhitepaper\nExplorers\nSolscan\nWallets\nLedger\nCommunity\nReddit\nSearch on\nTwitter\nSource Code\nGithub\nAPI ID\nsolana\nChains\nSolana Ecosystem\nCategories\nSmart Contract Platform\n14 more\nSOL Historical Price\n24h Range\n$86.90 – $90.23\n7d Range\n$86.98 – $96.44\nAll-Time High\n$293.31 70.2%\nJan 19, 2025 (about 1 year)\nAll-Time Low\n$0.5008 17347.1%\nMay 11, 2020 (almost 6 years)\nNow open to the community! Promote your token right here.\nAdvertise with us \nWhat price will Solana hit in March?\nData from Polymarket\n$120.00\n2.1%\n$110.00\n7.5%\n$100.00\n21.5%\n$80.00\n49.4%\n$70.00\n13.5%\n$60.00\n5.1%\nSee full price prediction \nHow do you feel about SOL today?\nThe community is bullish about Solana (SOL) today.\n68%\n \n32%\nRecently Happened to Solana\nAlpha\nToday\n20 minutes\nOver 2 Million Solana Wallets Idle: More than two million Solana wallets are currently idle. This inactivity is attributed to human decision-making, not technological issues within the network.\n1 source\nabout 1 hour\nSolana's XRP Post Draws Ripple CTO Response: Solana's X account generated buzz with an XRP-related post or gaming comment. Ripple CTO Emeritus David Schwartz responded with a meme.\n2 sources\nabout 2 hours\nSolana Price Declines Amid Market Correction: Solana (SOL) price was near $87 on Sunday, declining 3% within 24 hours. Traders are cautious, monitoring new SEC/CFTC regulatory developments.\n1 source\nRead more\nAbout\nTokenomics\nSecurity\nFinancials\nExchange Flows\nAbout Solana (SOL)\n\nSolana is a high-performance Layer 1 blockchain built for mass adoption, offering a fast and low-cost environment for decentralized applications.\n\nIt utilizes a unique timestamping mechanism to process thousands of transactions per second with sub-second finality — the time it takes for a transaction to be fully confirmed and irreversible.\n\nUsers pay minimal fees, often costing a fraction of a penny, making the network accessible for frequent use and micro-transactions.\n\nThe platform supports a vast ecosystem of tools ranging from decentralized finance to digital collectibles and real-world assets.\n\nWhat Is Solana\n\nSolana is a decentralized computing platform designed to scale globally without the need for complex layers or sharding — a method that splits the network into pieces to process more data. Value moves through the system via its native token, SOL, which acts as the \"gas\" or compute power required to execute transactions. The token is put to work through staking, where users lock up their assets to help validators secure the network in exchange for rewards. As the ecosystem grows, demand for SOL increases to cover transaction fees and governance — the process where token holders vote on changes to the system.\n\nWhat Makes Solana Unique\n\nProof of History: This is a decentralized clock that creates a verifiable record of when events happen, allowing the network to process data much faster without constant node communication.\n\nSingle-Layer Scaling: Solana maintains a single, unified ledger to avoid the liquidity fragmentation often found in multi-layer or modular systems.\n\nParallel Execution: The network uses the Sealevel engine, which allows many smart contracts — automated digital agreements — to run at the exact same time.\n\nGulf Stream: A protocol that forwards transactions to validators before the previous block is finished, reducing confirmation times and memory pressure.\n\nWhat Can You Use Solana for?\n\nLaunchpads: Solana's high speed, scalability, and low transaction costs make it one of the most popular chains for launchpads including Pump.fun and LetsBONK.fun.\n\nStaking: Holders delegate tokens to validators to earn a yield while securing the underlying blockchain infrastructure.\n\nDecentralized Finance (DeFi): Users trade, lend, or borrow assets through automated DeFi applications like Jupiter or Raydium.\n\nDigital Collectibles: The network hosts a large market for non-fungible tokens (NFTs), which are unique digital assets representing art, media, or identity.\n\nDePIN: Solana powers projects in the Decentralized Physical Infrastructure Networks space, such as Helium, which use tokens to incentivize the rollout of real-world hardware.\n\nHow Does Solana Work?\n\nSolana operates on a Proof of Stake model combined with a innovation called Proof of History (PoH). In traditional blockchains, nodes must talk back and forth to agree on what time a transaction occurred, creating bottlenecks. Solana eliminates this by having a built-in \"clock\" that creates a digital proof of the passage of time. Because every node can trust this internal timeline, the network can organize transactions and process them in parallel—running multiple tasks at once across CPU cores—rather than processing them in a single file line.\n\nTeam Info and Investors\n\nSolana was founded in 2017 by Anatoly Yakovenko, a former engineer at Qualcomm and Dropbox, who authored the original whitepaper. He was joined by Greg Fitzgerald, Raj Gokal, and Stephen Akridge to form Solana Labs. The project is supported by the Solana Foundation, a non-profit based in Switzerland. Major institutional investors include Andreessen Horowitz (a16z), Polychain Capital, Multicoin Capital, and Jump Crypto.\n\nRecent Institutional Adoption\n\nSpot Solana ETFs: Following the launch of Solana Spot ETFs in late 2025, major financial institutions have begun disclosing exposure. As of early 2026, issuers such as Bitwise (BSOL) and Fidelity (FSOL) have seen significant inflows, with total Solana ETF assets surpassing $1 billion. Morgan Stanley has also entered the space by filing for its own Solana Trust.\n\nCorporate Treasury Strategy: Forward Industries (NASDAQ: FORD) has transitioned into a Solana-focused treasury company, holding over 6.9 million SOL (valued at just under $1 billion). To support this strategy, the firm launched a $1 billion share repurchase program and now operates its own validator node on the network.\n\nPublic Equity Tokenization: In September 2025, Galaxy Digital partnered with Superstate to tokenize its SEC-registered Class A Common Stock directly on the Solana blockchain. This marks the first time a major public company has moved its legal equity records onto a public ledger for near-instant settlement.\n\nWhere can you buy Solana?\n\nSOL tokens can be traded on centralized crypto exchanges. The most popular exchange to buy and trade Solana is Binance, where the most active trading pair SOL/USDT has a trading volume of $175,039,128 in the last 24 hours. Other popular options include Gate and Coinbase Exchange.\n\nWhat is the daily trading volume of Solana (SOL)?\n\nThe trading volume of Solana (SOL) is $2,523,762,261 in the last 24 hours, representing a 9.00% increase from one day ago and signalling a recent rise in market activity. Check out CoinGecko’s list of highest volume cryptocurrencies.\n\nWhat is the highest and lowest price for Solana (SOL)?\n\nSolana (SOL) reached an all-time high of $293.31 and an all-time low of $0.5008. It’s now trading 70.24% below that peak and 17,329.79% above its lowest price.\n\nWhat is the market cap of Solana (SOL)?\n\nMarket capitalization of Solana (SOL) is $50,004,429,452 and is ranked #7 on CoinGecko today. Market cap is measured by multiplying token price with the circulating supply of SOL tokens (570 Million tokens are tradable on the market today).\n\nWhat is the fully diluted valuation of Solana (SOL)?\n\nThe fully diluted valuation (FDV) of Solana (SOL) is $50,004,430,131. This is a statistical representation of the maximum market cap, assuming total number of 570 Million ETH tokens are in circulation today.\n\nHow does the price performance of Solana compare against its peers?\n\nWith a price decline of -1.10% in the last 7 days, Solana (SOL) is outperforming the global cryptocurrency market which is down -4.60%, while outperforming when compared to similar FTX Holdings cryptocurrencies which are down -2.50%.\n\nRead more\nDo you find the content above helpful?\nSolana Markets\nAffiliate disclosures\nAll\nCEX\nDEX\nSpot\n \nPerpetuals\n \nFutures\n# \tExchange \t\tPair \t Price\t Spread\t +2% Depth\t -2% Depth\t 24h Volume\t Volume %\tLast Updated \n\n1\t\nBinance\n\t\nCEX\n\t\nSOL/USDT\n$87.44\t0.01%\t$5,172,234\t$6,216,986\t$175,887,998\t6.95%\t\nRecently\n\n2\t\nGate\n\t\nCEX\n\t\nSOL/USDT\n$87.41\t0.01%\t$5,318,095\t$2,365,007\t$43,052,663\t1.7%\t\nRecently\n\n3\t\nCoinbase Exchange\n\t\nCEX\n\t\nSOL/USD\n$87.52\t0.01%\t$3,786,369\t$7,035,383\t$47,542,915\t1.88%\t\nRecently\n\n4\t\nOKX\n\t\nCEX\n\t\nSOL/USDT\n$87.32\t0.01%\t$1,458,270\t$2,329,776\t$44,774,756\t1.77%\t\nRecently\n\n5\t\nBybit\n\t\nCEX\n\t\nSOL/USDT\n$87.42\t0.01%\t$1,651,947\t$2,012,450\t$40,601,661\t1.61%\t\nRecently\n\n6\t\nBitget\n\t\nCEX\n\t\nSOL/USDC\n$87.46\t0.01%\t$1,155,278\t$1,127,660\t$31,103,883\t1.23%\t\nRecently\n\n7\t\nMEXC\n\t\nCEX\n\t\nSOL/USDT\n$87.40\t0.01%\t$3,367,132\t$3,393,916\t$69,779,902\t2.76%\t\nRecently\n\n8\t\nBinance\n\t\nCEX\n\t\nSOL/USDC\n$87.43\t0.01%\t$2,579,957\t$2,807,065\t$32,232,881\t1.27%\t\nRecently\n\n9\t\nHTX\n\t\nCEX\n\t\nSOL/USDT\n$87.44\t0.01%\t$1,182,740\t$1,993,392\t$27,352,348\t1.08%\t\nRecently\n\n10\t\nBitget\n\t\nCEX\n\t\nSOL/USDT\n$87.38\t0.01%\t$2,894,561\t$2,248,358\t$19,435,653\t0.77%\t\nRecently\nShowing 1 to 10 of 423 results\n1\n2\n3\n4\n5\n...\n43\nRows\n10\nSolana Treasuries\nStay on top of the latest SOL treasury filings. Missing a transaction? Add or update here.\n\tDate \tEntities \t SOL Balance\t Net Change\t Transaction Value (USD)\t Average Cost\n\n\n\t2026-01-31\t\n🇺🇸\nExodus Movement\nEXOD.US\n\t13,807\t+1,334\t-\t-\n\n\t2025-12-31\t\n🇺🇸\nExodus Movement\nEXOD.US\n\t12,473\t-18,577\t-\t-\n\n\t2025-12-17\t\n🇦🇺\nDigitalX\nDCC.AX\n\t20,423\t+95\t-\t-\n\n\t2025-11-30\t\n🇺🇸\nExodus Movement\nEXOD.US\n\t31,050\t-18,517\t-\t-\n\n\t2025-11-16\t\n🇺🇸\nForward Industries\nFWDI.US\n\t6,910,568\t+38,969\t-\t-\nExplore Full Treasuries \nSolana Latest News\nXRP news: Retail demand drives growth as institutional interest stalls \nCrypto.news\n9 minutes ago\n2 Million Solana Wallets Are Idle. The Fix Is Human, Not Tech\nForbes Digital Assets\n20 minutes ago\nDavid Schwartz joins XRP-Solana meme war on X\nCrypto.news\n22 minutes ago\nRipple CTO Emeritus Drops 'Goddamn Right' Meme to Solana’s XRP Hype\nU.Today\nabout 1 hour ago\nRead more\nSolana Guides\nAPI\nHow to Build a Pump.fun Sniper Bot in Python\nVikas Negi\n 4.5 (6 votes)\nAPI\nHow to Build a Solana Sniper Bot in Python\nCryptomaton\n 5.0 (1 votes)\nReports\n2025 Annual Crypto Industry Report\nCoinGecko\n 4.67 (24 votes)\nAPI\nHow to Build Solana dApps With Simple AI Prompts (No Code)\nSayuj Kumar\n 4.6 (5 votes)\nRead more\nGlobal Solana Prices\nSOL / USD US Dollar\n$87.29\nSOL / CAD Canadian Dollar\nCA$119.86\nSOL / AUD Australian Dollar\nA$123.94\nSOL / GBP British Pound Sterling\n£65.44\nSOL / INR Indian Rupee\n₹8,206.04\nSOL / PHP Philippine Peso\n₱5,250.40\nShow More\nRelated Coins You May Like\nNEAR Protocol\n$1.28\n1.9%\nOndo\n$0.2493\n3.5%\nPump.fun\n$0.001791\n4.2%\nAlgorand\n$0.0865\n2.6%\nFilecoin\n$0.8774\n3.6%\nWant your token featured here?\nPromote it now\nTrending Coins\nSiren\n$2.19\n141.6%\nResolv USR\n$0.5292\n47.1%\nBitcoin\n$68,798.34\n2.7%\nResolv\n$0.05423\n9.7%\nResolv Liquidity Provider Token\n$0.6516\n49.3%\nPudgy Penguins\n$0.006808\n3.2%\nBittensor\n$275.07\n1.3%\nHyperliquid\n$38.33\n3.7%\nPi Network\n$0.1906\n4.9%\nEthereum\n$2,087.30\n3.2%\nSolana (SOL) price has declined today.\nThe price of Solana (SOL) is $87.38 today with a 24-hour trading volume of $2,529,354,760. This represents a -3.08% price decline in the last 24 hours and a -1.04% price decline in the past 7 days. With a circulating supply of 570 Million SOL, Solana is valued at a market cap of $49,940,943,374.\nCoinGecko provides a fundamental analysis of the crypto market. In addition to tracking price, volume and market capitalisation, CoinGecko tracks community growth, open-source code development, major events and on-chain metrics.\n \nResources\nCrypto News\nCrypto Treasuries\nCrypto Heatmap\nCrypto API\nSupport\nRequest Form\nAdvertising\nCandy Rewards Listing\nHelp Center\nBug Bounty\nFAQ\nAbout CoinGecko\nAbout Us\nCareers \nJoin Us\nBranding Guide\nMethodology\nDisclaimer\nTerms of Service\nPrivacy Policy\nAd Policy\nCookie Preferences\nTrust Center\nCommunity\nX/Twitter\nTelegram Chat\nTelegram News\nInstagram\nReddit\nDiscord\nFacebook\nYoutube\nTikTok\nInterested to stay up-to-date with cryptocurrencies?\nGet the latest crypto news, updates, and reports by subscribing to our free newsletter.\nSubscribe\n© 2026 CoinGecko. All Rights Reserved.\nIMPORTANT DISCLAIMER: All content provided herein our website, hyperlinked sites, associated applications, forums, blogs, social media accounts and other platforms (“Site”) is for your general information only, procured from third party sources. We make no warranties of any kind in relation to our content, including but not limited to accuracy and updatedness. No part of the content that we provide constitutes financial advice, legal advice or any other form of advice meant for your specific reliance for any purpose. Any use or reliance on our content is solely at your own risk and discretion. You should conduct your own research, review, analyse and verify our content before relying on them. Trading is a highly risky activity that can lead to major losses, please therefore consult your financial advisor before making any decision. No content on our Site is meant to be a solicitation or offer.\n\n--- Page Text Content ---\nSolana Price: SOL Live Price Chart, Market Cap & News Today | CoinGecko\n📊 Now LIVE:\nCEX & DEX Trading Activity Report 2026\nCoins:\n18,046\nExchanges:\n1,481\nMarket Cap:\n$2.446T\n2.1%\n24h Vol:\n$69.82B\nDominance:\nBTC 56.3%\nETH 10.3%\nGas:\n0.124 GWEI\nFast:\n0.125 GWEI\nStandard:\nSafe:\nData by Etherscan\nLanguage\nEnglish\nCurrency\nUSD\nDark Mode\nMy Account\nLogin and Security\nUpgrade to Premium\nManage Subscription\nManage Communications\nFor Developers\nDeveloper's Dashboard\nFor Authors\nCreate New Post\nBuzz Dashboard\nSign Out\nGet the CoinGecko app\nScan the QR code above to track crypto prices on-the-go\nRemove Ads\nLogin\nSign up\nUse App\nGet App\nCryptocurrencies\nBy Market Cap\nCategories\nChains\nCrypto Treasuries\nRehypothecated\nPopular\nHighlights\nNew Cryptocurrencies\nGainers & Losers\nTools\nAll Coins\nCompare Coins and NFT\nConverter\nGlobal Chart\nExchanges\nCrypto Exchanges\nDecentralized Exchanges\nDerivatives\nPerp DEXs\nPrediction Markets\nAlpha\nNFT\nNFT Floor Price\nNFT Related Coins\nNFT Watchlist\nNFT Global Chart\nLearn\nLearn Crypto\nResearch Insights\nNews\nReports\nLearn & Earn\nVideos\nNewsletter\nGlossary\nProducts\nCrypto Portfolio\nCoinGecko App\nCoinGecko Premium\nFor Businesses\nAdvertising\nCrypto Widget\nOn-Chain\nGeckoTerminal\nAPI\nCrypto API\nOn-chain DEX API\nNFT API\nResources\nPricing\nDocumentation\nLearn API\nEnterprise\nAPI for Business\nCase Studies\nCandy\nMy Candies\nPortfolio\nMy Portfolio\n⭐ My Portfolio\nView more\nMy Coins\nMy NFTs\nCreate an account\nLog in\nEN\nSearch\n/\nClear\nTrending\nNFTs\nArticles\nTrending Search 🔥\nResolv USR\nUSR\n46.95%\nSelect\nSiren\nSIREN\n150.31%\nBitcoin\nBTC\n2.91%\nBittensor\nTAO\n0.29%\nResolv\nRESOLV\n9.35%\nResolv Liquidity Provider Token\nRLP\n46.23%\nHyperliquid\nHYPE\n3.84%\nTrending NFT 💎\nOrdinal Maxi Biz (OMB)\n3.11%\nBitcoin Shrooms\n1.60%\nCryptoPunks\n0.46%\nMutant Ape Yacht Club\n2.11%\nOtherdeed for Otherside\n3.30%\nPudgy Penguins\nBored Ape Yacht Club\n3.47%\nTrending Categories ✨\nFour.meme Ecosystem (BNB Memes)\n17.05%\nBinance Alpha Spotlight\n2.02%\nDePIN\n0.77%\nQuantum-Resistant\n0.67%\nDecentralized Exchange (DEX)\n0.65%\nUSR Stats\nRank\n254\nPrice\n$0.5316\n24h%\nMarket Cap\n$93,589,411\n24h Trading Volume\n$52,936,373\nLast 7 Days\nAbout Resolv USR\nResolv is a protocol that maintains USR, an overcollateralized stablecoin natively backed by Ether (ETH). USR achieves its peg by hedging its collateral pool and maintaining a tokenized insurance fund called RLP. Users can stake USR to obtain the yield-bearing version called stUSR. USR is minted by depositing liquid assets, such as USDC or USDT, on a 1:1 value basis. When USR is redeemed, a user receives a 1:1 equivalent to the notional amount.\nMove\nESC\nClose\nPortfolios\nAdd to New Portfolio\nTrack\non the go\nGet real-time updates via push notifications on the app.\nOpen App\nSolana Price\nSOL\n$87.38\n3.1%\nBuy\nSponsored\nOverview\nInfo\nMarkets\nTreasuries\nSimilar Coins\nHistorical Data\nAdd\nSolana\nSOL Price\n#7\nHow is the price of Solana (SOL) calculated?\nThe price of Solana (SOL) is calculated in real-time by aggregating the latest data across 170 exchanges and 423 markets, using a global volume-weighted average formula. Learn more about\nhow crypto prices are calculated\non CoinGecko.\n0.001270 BTC\n0.4%\n$86.90\n24h Range\n$90.23\nAdd to Portfolio •\n1,288,801 added\nGet SOL Alerts within the CoinGecko app\nSolana Price Chart (SOL)\nLive Chart\nCreated with Highcharts 9.3.3\nNo data to show\nChart by\nTradingView\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nUse log scale\nView in full screen\nDownload as PNG\nDownload as SVG\nDownload as JPEG\nDownload as PDF\nCompare with:\nETH\nNeed more data?\nExplore our API\n1h\n24h\n7d\n14d\n30d\n1y\n0.5%\n1.0%\n5.5%\n4.6%\n33.0%\nSOL Converter\nSolana Statistics\nMarket Cap = Current Price x Circulating Supply\nRefers to the total market value of a cryptocurrency’s circulating supply. It is similar to the stock market’s measurement of multiplying price per share by shares readily available in the market (not held & locked by insiders, governments)\nRead More\n$49,988,459,861\nMarket Cap / FDV\nThe proportion of current market capitalization compares to market capitalization when meeting max supply.\nThe closer the Mkt Cap/FDV to 1, the closer the current market capitalization to its fully diluted valuation and vice versa.\nLearn more about Mkt Cap/FDV here.\n1.0\nFully Diluted Valuation\nFully Diluted Valuation (FDV) = Current Price x Total Supply\nFully Diluted Valuation (FDV) is the theoretical market capitalization of a coin if the entirety of its supply is in circulation, based on its current market price. The FDV value is theoretical as increasing the circulating supply of a coin may impact its market price. Also depending on the tokenomics, emission schedule or lock-up period of a coin's supply, it may take a significant time before its entire supply is released into circulation.\nLearn more about FDV here.\n$49,988,460,953\n24 Hour Trading Vol\nA measure of a cryptocurrency trading volume across all tracked platforms in the last 24 hours. This is tracked on a rolling 24-hour basis with no open/closing times.\n$2,529,354,769\nCirculating Supply\nThe amount of coins that are circulating in the market and are tradeable by the public. It is comparable to looking at shares readily available in the market (not held & locked by insiders, governments).\n572,016,649\nhttps://api.mainnet-beta.solana.com/v0/circulating-supply\nEst. Circulating Supply\nTotal Supply\nThe amount of coins that have already been created, minus any coins that have been burned (removed from circulation). It is comparable to outstanding shares in the stock market.\nTotal Supply = Onchain supply - burned tokens\n572,016,661\nMax Supply\nThe maximum number of coins coded to exist in the lifetime of the cryptocurrency. It is comparable to the maximum number of issuable shares in the stock market.\nMax Supply = Theoretical maximum as coded\n∞\nTotal Treasury Holding\nTotal amount of SOL held in treasuries by public companies and governments.\n18,301,704\nBuy / Sell\nWallet\nEarn Crypto\nWebsite\nsolana.com\nWhitepaper\nExplorers\nSolscan\nArkham\nHelius\nSolanabeach\nOklink\nWallets\nLedger\nPhanto\n\n[Page content truncated - use view_more action to see more content]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=amzn.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=amzn.us",
+              "title": "AMZN.US (-0.89%) - Amazon.com Inc - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 8:49 CET, NY 3:49, Londyn 7:49, Tokio 16:49, ^SPX -0.61%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t Amazon.com Inc (AMZN.US)\t\n\t13 Mar, 21:00  207.670  -1.860 (-0.89%)\n\t\nAQ\tON | OFF\nMore On AMZN.US\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\tOperations\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nMSFT.US\n \n-1.57%\nMETA.US\n \n-3.83%\nGOOGL.US\n \n-0.42%\nAMD.US\n \n-2.20%\nAAPL.US\n \n-2.21%\n << \t AMAZON.COM INC (XNAS:AMZN) | Ticker Rank: 129 (-2) | ★ 4530\nLast\n$ 207.670\tDate\n2026-03-13\n21:00:17\t\nRates of Return: 1 Day: -0.89%, YTD: -10.03%\n\nChange\n-1.860\n(-0.89%)\tHigh/Low\n210.560\n206.220\n52W Change\n+13.780\n(+7.11%)\t52W High/Low\n258.600\n161.380\nOpen\n209.605\tPrev.\n209.530\nBid\n207.300\nx800\tAsk\n207.350\nx300\nVolume\n35.7m\tTurnover\n4.14g\nOpenInt\n\tNo. Trades\n112 495\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 1997)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: AMZN.US to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\t\n\tAdd to Favorites [edit]\n\tDownload Data\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nAMZN.US (-0.89%) - Amazon.com Inc - Stooq\npon,\n16 mar 2026\n, 8:49 CET, NY 3:49, Londyn 7:49, Tokio 16:49\n,\n^SPX\n-0.61%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nAmazon.com Inc (AMZN.US)\n13 Mar\n21:00\n207.670\n-1.860\n(-0.89%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On AMZN.US\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nOperations\nUlubione\nGPW\nWIG20\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nMSFT.US\n-1.57%\nMETA.US\n-3.83%\nGOOGL.US\n-0.42%\nAMD.US\n-2.20%\nAAPL.US\n-2.21%\n<<\nAMAZON.COM INC\n(\nXNAS\n:AMZN) |\nTicker Rank\n:\n129\n(-2)\n★\n4530\n20260313210017\n20260314005953\nAfter Hours (half-spread):\n14 Mar\n0:59\n207.325\n-0.345\n(-0.17%)\nLast\nDate\n2026-03-13\n21:00:17\nRates of Return\n: 1 Day:\n-0.89%\n, YTD:\n-10.03%\nChange\nHigh/Low\n210.560\n206.220\n52W Change\n+13.780\n(+7.11%)\n52W High/Low\n258.600\n161.380\nOpen\n209.605\nPrev.\n209.530\nBid\n207.300\nx800\nAsk\n207.350\nx300\nVolume\n35.7m\nTurnover\n4.14g\nOpenInt\nNo. Trades\n112 495\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 1997)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-16\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: AMZN.US to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\nAdd to Favorites\n[\nedit\n]\nDownload Data\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://www.coingecko.com/en/coins/chainlink"
+              }
+            },
+            "observation": {
+              "url": "https://www.coingecko.com/en/coins/chainlink",
+              "title": "Chainlink Price: LINK Live Price Chart, Market Cap & News Today | CoinGecko",
+              "accessibility_tree": "... (content below, use view_more direction=down to see)\n📊 Now LIVE: CEX & DEX Trading Activity Report 2026\nCoins: 18,050\nExchanges: 1,481\nMarket Cap: $2.441T 2.0%\n24h Vol: $70.35B\nDominance: \nBTC 56.3%\nETH 10.3%\n Gas: 0.051 GWEI\nCryptocurrencies\nExchanges\nNFT\nLearn\nProducts\nAPI\nCandy\nPortfolio\n Search\n/\nCryptocurrencies \nChainlink Price\nOverview\nMarkets\nTreasuries\nNews\nSimilar Coins\nHistorical Data \nChainlink\nLINK Price\n#18\n$8.79\n3.2%\n0.0001280 BTC 0.8%\n0.004228 ETH 0.1%\n$8.76\n24h Range\n$9.10\n Add to Portfolio • 632,079 added\nPrice\nMarket Cap\nNo data to show\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nCompare with:\nBTC\nETH\nNeed more data? Explore our API\n1h\t24h\t7d\t14d\t30d\t1y\n0.1%\t3.2%\t4.0%\t2.4%\t2.1%\t37.9%\nLINK Converter\nLINK\nUSD \nMarket Cap \n$6,225,906,899 \nFully Diluted Valuation \n$8,792,412,313\n24 Hour Trading Vol \n$320,130,537\nCirculating Supply \n708,099,970 \nTotal Supply \n1,000,000,000\nMax Supply \n1,000,000,000\nTotal Treasury Holding \n562,535 \nBuy / Sell\nWallet\nEarn Crypto\nInfo\nContract\n0x514...f986ca\nWebsite\nchain.link\nWhitepaper\nblog.chain.link\nExplorers\nEtherscan\nWallets\nLedger\nCommunity\nReddit\nTwitter\nTelegram\nInstagram\nlinkedin.com\nSearch on\nTwitter\nSource Code\nGithub\nAPI ID\nchainlink\nChains\nEthereum Ecosystem\n78 more\nCategories\nArtificial Intelligence (AI)\n18 more\nLINK Historical Price\n24h Range\n$8.76 – $9.10\n7d Range\n$8.76 – $10.00\nAll-Time High\n$52.70 83.3%\nMay 10, 2021 (almost 5 years)\nAll-Time Low\n$0.1482 5832.0%\nNov 29, 2017 (over 8 years)\nNow open to the community! Promote your token right here.\nAdvertise with us \nHow do you feel about LINK today?\nThe community is bullish about Chainlink (LINK) today.\n53%\n \n47%\nRecently Happened to Chainlink\nAlpha\nYesterday\nChainlink Payment Abstraction Fuels LINK Reserve: Chainlink's Payment Abstraction feature routes on/off-chain revenue for automatic conversion into LINK. The converted LINK feeds the Chainlink Reserve, creating a protocol-driven buy engine.\n1 source\nRead more\nAbout\nTokenomics\nSecurity\nHolders\nFinancials\nExchange Flows\nAbout Chainlink (LINK)\n\nChainlink is the industry-standard decentralized oracle network that connects smart contracts with real-world data and off-chain systems.\n\nChainlink is the market leader in bringing real-world data on-chain, and is widely considered to be one of the first decentralized oracle networks.\n\nIt securely connects any public or private blockchain with real-world data, legacy systems, and other blockchains.\n\nThe platform is being adopted by major financial institutions such as Swift and Mastercard to solve key challenges in data, liquidity, and compliance for tokenized assets.\n\nWhat Is Chainlink\n\nChainlink is a decentralized computing platform that solves the \"oracle problem.\" Blockchains cannot access data or systems in the real world on their own. Chainlink provides this connection, acting as a secure bridge between on-chain smart contracts and real-world data (technically referred to as off-chain data sources). It enables smart contracts to react to real-world events and execute based on verified, tamper-proof information.\n\nKey Differentiators\n\nProven Decentralized Architecture: The network is secured by the same high-quality, Sybil-resistant node operators that have a proven track record of securing billions of dollars across hundreds of applications.\n\nOmnichain: Chainlink is designed to work with any blockchain, allowing it to serve as a universal standard for interoperability.\n\nSelf-Service and Permissionless: Many Chainlink services are built for developers to use in a self-service manner, allowing for rapid innovation.\n\nInstitutional-Grade Solutions: Chainlink is the only platform providing a complete set of solutions for institutions, covering data, cross-chain movement, compliance, and legacy system synchronization.\n\nWhat Can You Use LINK For?\n\nThe LINK token is the native digital asset of the Chainlink network and is used to pay for its services.\n\nPay for Services: Users and developers use LINK to pay Chainlink node operators for their work, such as fetching data, performing off-chain computation, or securing cross-chain transfers.\n\nFund Subscriptions: To use services like Chainlink Functions or Automation, a user funds a subscription account with LINK, which is then billed as requests are fulfilled.\n\nIncentivize Security: Node operators stake LINK as collateral to participate in the network. This stake can be slashed (confiscated) if they provide inaccurate data, incentivizing reliable and accurate service.\"\n\nHow Does Chainlink Work?\n\nChainlink operates as a decentralized network of nodes that fetch, validate, and deliver data to smart contracts. Instead of a single source, a smart contract requests data (like a stock price), and a committee of independent Chainlink nodes retrieves that data, aggregates it to find a consensus value, and delivers that single, trustworthy answer back to the contract.\n\nThe platform has expanded to offer a suite of services that work together:\n\nData Feeds and Streams: Provide high-frequency, reliable price data for assets, including cryptocurrencies, commodities, and Real-World Assets (RWAs).\n\nCCIP (Cross-Chain Interoperability Protocol): A standard that allows applications to securely transfer tokens and send messages (data) between different public and private blockchains.\n\nChainlink Functions: A service that allows smart contracts to connect to any public API and run custom computations off-chain.\n\nAutomation: A service that automatically triggers smart contract functions based on time (like a cron job) or specific events (enabling use cases like parametric insurance or automated yield harvesting).\n\nProof of Reserve: Chainlink Proof of Reserve provides automated, tamper-proof reserve monitoring, powering stablecoins, tokenized assets, and DeFi protocols with real-time verification that assets are fully collateralized.\n\nInstitutional Adoption\n\nChainlink has established itself as critical infrastructure not just for DeFi smart contracts but also for institutional adoption of blockchain technology. Its comprehensive product suite has enabled partnerships with major traditional finance firms including Swift, Euroclear, Mastercard, UBS, ANZ, Fidelity International, and J.P. Morgan. \n\nThese products include:\n\nChainlink Runtime Environment (CRE): An orchestration platform launched in late 2025 that allows institutions to build and manage tokenized asset workflows.\n\nConfidential Compute: A privacy solution that processes sensitive institutional data off-chain, enabling the use of public blockchains without exposing private data.\n\nAutomated Compliance Engine (ACE): A service that embeds custom compliance and regulatory rules (like KYC) directly into smart contracts for tokenized assets.\n\nDataLink: An institutional-grade service for major data providers, such as FTSE Russell, to bring benchmark and index data on-chain.\n\nTeam Info and Investors\n\nChainlink was co-founded in 2017 by Sergey Nazarov (CEO of Chainlink Labs) and Steve Ellis (CTO of Chainlink Labs), who co-authored the white paper with Ari Juels. Sergey Nazarov is a serial entrepreneur in decentralized technologies, and Steve Ellis has an extensive background in software engineering.\n\nChainlink raised $32 million in its ICO on September 20, 2017, backed by investors including Limitless Crypto Investments, Nirvana Capital, Fundamental Labs, and Andreas Schwartz.\n\nWhere can you buy Chainlink?\n\nLINK tokens can be traded on centralized crypto exchanges. The most popular exchange to buy and trade Chainlink is Coinbase Exchange, where the most active trading pair LINK/USD has a trading volume of $12,444,239 in the last 24 hours. Other popular options include Gate and Bitget.\n\nWhat is the daily trading volume of Chainlink (LINK)?\n\nThe trading volume of Chainlink (LINK) is $320,275,096 in the last 24 hours, representing a 43.60% increase from one day ago and signalling a recent rise in market activity. Check out CoinGecko’s list of highest volume cryptocurrencies.\n\nWhat is the highest and lowest price for Chainlink (LINK)?\n\nChainlink (LINK) reached an all-time high of $52.70 and an all-time low of $0.1482. It’s now trading 83.32% below that peak and 5,833.21% above its lowest price.\n\nWhat is the market cap of Chainlink (LINK)?\n\nMarket capitalization of Chainlink (LINK) is $6,222,750,502 and is ranked #18 on CoinGecko today. Market cap is measured by multiplying token price with the circulating supply of LINK tokens (710 Million tokens are tradable on the market today).\n\nWhat is the fully diluted valuation of Chainlink (LINK)?\n\nThe fully diluted valuation (FDV) of Chainlink (LINK) is $8,787,954,754. This is a statistical representation of the maximum market cap, assuming the maximum number of 1 Billion LINK tokens are in circulation today. Depending on how the emission schedule of LINK tokens are designed, it might take multiple years before FDV is realized.\n\nHow does the price performance of Chainlink compare against its peers?\n\nWith a price decline of -4.00% in the last 7 days, Chainlink (LINK) is outperforming the global cryptocurrency market which is down -4.50%, while underperforming when compared to similar GMCI Index cryptocurrencies which are down -2.80%.\n\nHow to add Chainlink (LINK) to MetaMask?\n\nAdding Chainlink (LINK) to MetaMask allows you to view your token holdings, trade on decentralized exchanges, and more. To add them, you’ll need to import LINK as a token. You can copy LINK’s contract address (0x514910771af9ca656af840dff83e8264ecf986ca) and import it manually, or if you've installed MetaMask's chrome extension, add LINK to MetaMask with one click on CoinGecko.\n\nAdd LINK to MetaMask.\n\nRead more\nDo you find the content above helpful?\nChainlink Markets\nAffiliate disclosures\nAll\nCEX\nDEX\nSpot\n \nPerpetuals\n \nFutures\n# \tExchange \t\tPair \t Price\t Spread\t +2% Depth\t -2% Depth\t 24h Volume\t Volume %\tLast Updated \n\n1\t\nCoinbase Exchange\n\t\nCEX\n\t\nLINK/USD\n$8.79\t0.01%\t$522,698\t$776,693\t$12,459,700\t3.89%\t\nRecently\n\n2\t\nGate\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$1,327,078\t$978,927\t$3,626,560\t1.13%\t\nRecently\n\n3\t\nBitget\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$1,078,609\t$920,294\t$4,777,612\t1.49%\t\nRecently\n\n4\t\nOKX\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$442,002\t$389,625\t$5,719,003\t1.79%\t\nRecently\n\n5\t\nKuCoin\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$119,634\t$235,304\t$19,922,043\t6.22%\t\nRecently\n\n6\t\nMEXC\n\t\nCEX\n\t\nLINK/USDT\n$8.78\t0.02%\t$1,479,780\t$1,613,718\t$15,432,652\t4.82%\t\nRecently\n\n7\t\nHTX\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$92,905\t$146,762\t$7,567,775\t2.36%\t\nRecently\n\n8\t\nBinance\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.11%\t$1,501,245\t$1,514,343\t$25,158,119\t7.86%\t\nRecently\n\n9\t\nKraken\n\t\nCEX\n\t\nLINK/USD\n$8.79\t0.03%\t$724,258\t$765,012\t$1,010,770\t0.32%\t\nRecently\n\n10\t\nDigiFinex\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.02%\t$1,817,927\t$2,151,849\t$3,522,319\t1.1%\t\nRecently\nShowing 1 to 10 of 448 results\n1\n2\n3\n4\n5\n...\n45\nRows\n10\nChainlink Treasuries\nStay on top of the latest LINK treasury filings. Missing a transaction? Add or update here.\n\tDate \tEntities \t LINK Balance\t Net Change\t Transaction Value (USD)\t Average Cost\n\n\n\t2025-10-16\t\n🇺🇸\nCaliber\nCWD.US\n\t562,535\t+94,903\t$2M\t$21\n\n\t2025-09-25\t\n🇺🇸\nCaliber\nCWD.US\n\t467,632\t+183,421\t$4M\t$22\n\n\t2025-09-18\t\n🇺🇸\nCaliber\nCWD.US\n\t284,211\t+278,011\t$6.5M\t$23\n\n\t2025-09-09\t\n🇺🇸\nCaliber\nCWD.US\n\t6,200\t+6,200\t-\t-\nExplore Full Treasuries \nChainlink Latest News\nEurope’s Largest Asset Manager Just Chose Chainlink, But LINK Still Can’t Break $10\nBeInCrypto\n2 days ago\nChainlink Bears Take Control, But $9.55 Flip Could Change Everything\nNewsBTC\n3 days ago\nEurope’s largest asset manager Amundi debuts $100 million tokenized fund on Ethereum, Stellar\nThe Block\n3 days ago\nPolygon’s Next Step in Tokenization: Making Assets Work Across Markets\nBeInCrypto\n3 days ago\nRead more\nChainlink Guides\nGuides\nWhat Is Chainlink CCIP? Cross-Chain Protocol Explained\nJoel Agbo\n 4.55 (11 votes)\nAnalysis\n10 Projects Account for 92% of Token Buyback Spend in 2025\nYuqian Lim\n 4.77 (13 votes)\nSponsored Content\nSecond Altseason Phase Is Live — Are You Still Watching?\nCoinGecko\n 4.27 (11 votes)\nSponsored Content\nTop 5 Altcoins FBS Thinks Are Set to Explode in 2025\nCoinGecko\n 4.26 (34 votes)\nRead more\nGlobal Chainlink Prices\nLINK / USD US Dollar\n$8.79\nLINK / CAD Canadian Dollar\nCA$12.07\nLINK / AUD Australian Dollar\nA$12.48\nLINK / GBP British Pound Sterling\n£6.59\nLINK / INR Indian Rupee\n₹826.54\nLINK / PHP Philippine Peso\n₱528.84\nShow More\nRelated Coins You May Like\nUSDC\n$1\n0.0%\nPayPal USD\n$0.9998\n0.0%\nSpiko EU T-Bills Money Market Fund\n$1.22\n0.0%\nStarknet\n$0.03615\n8.6%\nSpiko US T-Bills Money Market Fund\n$1.08\n0.0%\nWant your token featured here?\nPromote it now\nTrending Coins\nSiren\n$2.29\n145.7%\nResolv USR\n$0.3347\n66.5%\nBitcoin\n$68,684.11\n2.5%\nBittensor\n$270.97\n0.8%\nSolana\n$87.39\n2.6%\nPudgy Penguins\n$0.006794\n4.0%\nFluid\n$1.94\n17.4%\nResolv\n$0.05496\n8.9%\nTether Gold\n$4,475.72\n0.4%\nMonad\n$0.02132\n2.7%\nChainlink (LINK) price has declined today.\nThe price of Chainlink (LINK) is $8.79 today with a 24-hour trading volume of $320,142,016. This represents a -3.18% price decline in the last 24 hours and a -3.98% price decline in the past 7 days. With a circulating supply of 710 Million LINK, Chainlink is valued at a market cap of $6,223,459,761.\nCoinGecko provides a fundamental analysis of the crypto market. In addition to tracking price, volume and market capitalisation, CoinGecko tracks community growth, open-source code development, major events and on-chain metrics.\n \nResources\nCrypto News\nCrypto Treasuries\nCrypto Heatmap\nCrypto API\nSupport\nRequest Form\nAdvertising\nCandy Rewards Listing\nHelp Center\nBug Bounty\nFAQ\nAbout CoinGecko\nAbout Us\nCareers \nJoin Us\nBranding Guide\nMethodology\nDisclaimer\nTerms of Service\nPrivacy Policy\nAd Policy\nCookie Preferences\nTrust Center\nCommunity\nX/Twitter\nTelegram Chat\nTelegram News\nInstagram\nReddit\nDiscord\nFacebook\nYoutube\nTikTok\nInterested to stay up-to-date with cryptocurrencies?\nGet the latest crypto news, updates, and reports by subscribing to our free newsletter.\nSubscribe\n© 2026 CoinGecko. All Rights Reserved.\nIMPORTANT DISCLAIMER: All content provided herein our website, hyperlinked sites, associated applications, forums, blogs, social media accounts and other platforms (“Site”) is for your general information only, procured from third party sources. We make no warranties of any kind in relation to our content, including but not limited to accuracy and updatedness. No part of the content that we provide constitutes financial advice, legal advice or any other form of advice meant for your specific reliance for any purpose. Any use or reliance on our content is solely at your own risk and discretion. You should conduct your own research, review, analyse and verify our content before relying on them. Trading is a highly risky activity that can lead to major losses, please therefore consult your financial advisor before making any decision. No content on our Site is meant to be a solicitation or offer.\nThis website uses cookies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners.More information\nDo Not Sell My Personal Information\nAccept Cookies\n\n--- Page Text Content ---\nChainlink Price: LINK Live Price Chart, Market Cap & News Today | CoinGecko\n📊 Now LIVE:\nCEX & DEX Trading Activity Report 2026\nCoins:\n18,050\nExchanges:\n1,481\nMarket Cap:\n$2.441T\n2.0%\n24h Vol:\n$70.35B\nDominance:\nBTC 56.3%\nETH 10.3%\nGas:\n0.051 GWEI\nFast:\nStandard:\nSafe:\nData by Etherscan\nLanguage\nEnglish\nCurrency\nUSD\nDark Mode\nMy Account\nLogin and Security\nUpgrade to Premium\nManage Subscription\nManage Communications\nFor Developers\nDeveloper's Dashboard\nFor Authors\nCreate New Post\nBuzz Dashboard\nSign Out\nGet the CoinGecko app\nScan the QR code above to track crypto prices on-the-go\nRemove Ads\nLogin\nSign up\nUse App\nGet App\nCryptocurrencies\nBy Market Cap\nCategories\nChains\nCrypto Treasuries\nRehypothecated\nPopular\nHighlights\nNew Cryptocurrencies\nGainers & Losers\nTools\nAll Coins\nCompare Coins and NFT\nConverter\nGlobal Chart\nExchanges\nCrypto Exchanges\nDecentralized Exchanges\nDerivatives\nPerp DEXs\nPrediction Markets\nAlpha\nNFT\nNFT Floor Price\nNFT Related Coins\nNFT Watchlist\nNFT Global Chart\nLearn\nLearn Crypto\nResearch Insights\nNews\nReports\nLearn & Earn\nVideos\nNewsletter\nGlossary\nProducts\nCrypto Portfolio\nCoinGecko App\nCoinGecko Premium\nFor Businesses\nAdvertising\nCrypto Widget\nOn-Chain\nGeckoTerminal\nAPI\nCrypto API\nOn-chain DEX API\nNFT API\nResources\nPricing\nDocumentation\nLearn API\nEnterprise\nAPI for Business\nCase Studies\nCandy\nMy Candies\nPortfolio\nMy Portfolio\n⭐ My Portfolio\nView more\nMy Coins\nMy NFTs\nCreate an account\nLog in\nEN\nSearch\n/\nClear\nTrending\nNFTs\nArticles\nTrending Search 🔥\nSiren\nSIREN\n144.34%\nSelect\nResolv USR\nUSR\n65.80%\nBittensor\nTAO\n0.82%\nBitcoin\nBTC\n2.42%\nSolana\nSOL\n2.54%\nPudgy Penguins\nPENGU\n3.90%\nMonad\nMON\n2.64%\nTrending NFT 💎\nOrdinal Maxi Biz (OMB)\n3.11%\nBitcoin Shrooms\n1.60%\nCryptoPunks\n0.09%\nMutant Ape Yacht Club\n0.79%\n1.86%\nOtherdeed for Otherside\n2.43%\nBored Ape Yacht Club\n2.44%\nTrending Categories ✨\nAI Framework\n0.33%\nAI Agents\n0.29%\nBinance HODLer Airdrops\n0.05%\nProof of Stake (PoS)\nDecentralized Finance (DeFi)\n0.01%\nSolana Meme\nSIREN Stats\nRank\n49\nPrice\n$2.27\n24h%\nMarket Cap\n$1,663,523,468\n24h Trading Volume\n$72,802,210\nLast 7 Days\nMove\nESC\nClose\nPortfolios\nAdd to New Portfolio\nTrack\non the go\nGet real-time updates via push notifications on the app.\nOpen App\nChainlink Price\nLINK\n$8.79\n3.2%\nBuy\nSponsored\nOverview\nInfo\nMarkets\nTreasuries\nSimilar Coins\nHistorical Data\nAdd\nChainlink\nLINK Price\n#18\nHow is the price of Chainlink (LINK) calculated?\nThe price of Chainlink (LINK) is calculated in real-time by aggregating the latest data across 215 exchanges and 448 markets, using a global volume-weighted average formula. Learn more about\nhow crypto prices are calculated\non CoinGecko.\n0.0001280 BTC\n0.8%\n0.004228 ETH\n0.1%\n$8.76\n24h Range\n$9.10\nAdd to Portfolio •\n632,079 added\nGet LINK Alerts within the CoinGecko app\nChainlink Price Chart (LINK)\nLive Chart\nCreated with Highcharts 9.3.3\nNo data to show\nChart by\nTradingView\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nUse log scale\nView in full screen\nDownload as PNG\nDownload as SVG\nDownload as JPEG\nDownload as PDF\nCompare with:\nETH\nNeed more data?\nExplore our API\n1h\n24h\n7d\n14d\n30d\n1y\n4.0%\n2.4%\n2.1%\n37.9%\nLINK Converter\nChainlink Statistics\nMarket Cap = Current Price x Circulating Supply\nRefers to the total market value of a cryptocurrency’s circulating supply. It is similar to the stock market’s measurement of multiplying price per share by shares readily available in the market (not held & locked by insiders, governments)\nRead More\n$6,225,906,899\nMarket Cap / FDV\nThe proportion of current market capitalization compares to market capitalization when meeting max supply.\nThe closer the Mkt Cap/FDV to 1, the closer the current market capitalization to its fully diluted valuation and vice versa.\nLearn more about Mkt Cap/FDV here.\n0.71\nFully Diluted Valuation\nFully Diluted Valuation (FDV) = Current Price x Total Supply\nFully Diluted Valuation (FDV) is the theoretical market capitalization of a coin if the entirety of its supply is in circulation, based on its current market price. The FDV value is theoretical as increasing the circulating supply of a coin may impact its market price. Also depending on the tokenomics, emission schedule or lock-up period of a coin's supply, it may take a significant time before its entire supply is released into circulation.\nLearn more about FDV here.\n$8,792,412,313\n24 Hour Trading Vol\nA measure of a cryptocurrency trading volume across all tracked platforms in the last 24 hours. This is tracked on a rolling 24-hour basis with no open/closing times.\n$320,130,537\nCirculating Supply\nThe amount of coins that are circulating in the market and are tradeable by the public. It is comparable to looking at shares readily available in the market (not held & locked by insiders, governments).\n708,099,970\nhttps://supply.chain.link/supply\nEst. Circulating Supply\nTotal Supply\nThe amount of coins that have already been created, minus an\n\n[Page content truncated - use view_more action to see more content]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=wmt.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=wmt.us",
+              "title": "WMT.US (+0.95%) - Walmart Inc - Stooq",
+              "accessibility_tree": "pon, 16 mar 2026, 9:10 CET, NY 4:10, Londyn 8:10, Tokio 17:10, WIG20 +0.17%\n Symbol np: ^SPX  \t\t \n\t\n\t\nLogin i hasło\t     \tzapisz\t \t \n▼ Quotes  \n\t Walmart Inc (WMT.US)\t\n\t13 Mar, 21:00  126.5200  +1.1900 (+0.95%)\n\t\nAQ\tON | OFF\nMore On WMT.US\n\n\n\t\n\n\tSummary\t\n\n\n►\tChart\t\n\n\n\tChart HTML5\t\n\n\n\tHistorical data\t\n\n\n\tNews\t\n\n\n\tOperations\t\n\n\n\n\n\tUlubione\n\nGPW, WIG20, Akcje\n\nIndeksy, Azja, Europa, Ameryka, Futures\nTowary, Obligacje\n\nWaluty, €, $, ¥, zł\n\nStatystyka sesji\t\n\n\n\n\tMarket On-line\t\n\n\t\n\t\n\t\n4,7% na koncie oszczędnościowym do 4 mln zł\n\tRelated: \nCOST.US\n \n+0.51%\nOPEN.US\n \n+2.27%\nXOM.US\n \n+1.69%\nTSLA.US\n \n-0.96%\n << \t WALMART INC (XNAS:WMT) | Ticker Rank: 836 (+38) | ★ 430\nLast\n$ 126.5200\tDate\n2026-03-13\n21:00:17\t\nRates of Return: 1 Day: +0.95%, YTD: +13.56%\nOperations (▲): 2024-02-26 [Split 3:1], 2023-12-07 [Div. 0.37%], ...\n\nChange\n+1.1900\n(+0.95%)\tHigh/Low\n126.6850\n124.9700\n52W Change\n+42.0200\n(+49.73%)\t52W High/Low\n134.6900\n79.8100\nOpen\n125.3900\tPrev.\n125.3300\nBid\n126.2700\nx100\tAsk\n126.2800\nx300\nVolume\n15.2m\tTurnover\n1.36g\nOpenInt\n\tNo. Trades\n49 073\n\n\n\nRange: 1d | 3d | 5d | 10d | 1m | 3m | 5m | 1y | 2y | 3y | 5y | 10y | 20y | 30y | 50y | 100y | Max (from 1972)\n\n\nType: Candle | Bar | Line | P&F \nC\nH/L\n% x \n1\n2\n3\n4\n5\n6\n7\n8\n9\n\tScale: Linear | Log\tSize: M | L\n\nDate: Last Session | 2026-03-16 | 2026-03-13 | 2026-03-12 | 2026-03-11 | 2026-03-10\n\nRelative Strength Chart: WMT.US to \t \t  (beta version)\n\n\n\nCompare with:  \t\t  WIG20  \n\t(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\t\n\tAdd to Favorites [edit]\n\tDownload Data\n\n\nHelp:\nWhy do other sites charts do not look the same?\nEnglish\npolski\n\nHelp - For webmasters - RSS - Advertisement - Terms of service - Privacy [settings] - Stooq - Android App - Earth: CO2 CH4 Temp.\n\nInfront provides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes. Barchart provides commodities quotes. CoinAPI provides cryptocurrencies quotes. 1Forge provides currencies quotes. mojeFundusze.pl provides TFI and UFK quotes.\n\n© 2000-2026 Stooq\n\n--- Page Text Content ---\nWMT.US (+0.95%) - Walmart Inc - Stooq\npon,\n16 mar 2026\n, 9:10 CET, NY 4:10, Londyn 8:10, Tokio 17:10\n,\nWIG20\n+0.17%\nSymbol np: ^SPX\nLogin i\nhasło\nzapisz\n▼\nQuotes\nWalmart Inc (WMT.US)\n13 Mar\n21:00\n126.5200\n+1.1900\n(+0.95%)\nMy\nIndices\nCurrencies\nCommodities\nStocks\nBonds\nMacro\nFavorites\nRecent\nMain Indices\nIndices Asia\nIndices Europe\nIndices America\nStooq Stocks Indices\nIndices Futures\nS&P U.S. Indices\nUS Global and U.S. Sectors ETFs USD\nUK Global and U.S. Sectors ETFs USD\nUS Countries ETFs USD\nUK Countries ETFs USD\nUK Countries ETFs GBP\nAll Curriencies\nUSD EUR JPY\nCurrency Majors\nActive Currency\nCryptocurrencies\nStooq Currency Indices\nCurrency Futures\nARS/...\n.../ARS\nAUD/...\n.../AUD\nBRL/...\n.../BRL\nBTC/...\n.../BTC\nCAD/...\n.../CAD\nCHF/...\n.../CHF\nCLP/...\n.../CLP\nCNY/...\n.../CNY\nCZK/...\n.../CZK\nDKK/...\n.../DKK\nEGP/...\n.../EGP\nEUR/...\n.../EUR\nGBP/...\n.../GBP\nHKD/...\n.../HKD\nHUF/...\n.../HUF\nIDR/...\n.../IDR\nILS/...\n.../ILS\nINR/...\n.../INR\nISK/...\n.../ISK\nJPY/...\n.../JPY\nKRW/...\n.../KRW\nMXN/...\n.../MXN\nMYR/...\n.../MYR\nNAD/...\n.../NAD\nNOK/...\n.../NOK\nNZD/...\n.../NZD\nPHP/...\n.../PHP\nPLN/...\n.../PLN\nRON/...\n.../RON\nRUB/...\n.../RUB\nSEK/...\n.../SEK\nSGD/...\n.../SGD\nTHB/...\n.../THB\nTRY/...\n.../TRY\nTWD/...\n.../TWD\nUAH/...\n.../UAH\nUSD/...\n.../USD\nXAG/...\n.../XAG\nXAU/...\n.../XAU\nXDR/...\n.../XDR\nXPD/...\n.../XPD\nXPT/...\n.../XPT\nZAR/...\n.../ZAR\nMain Commodities\nAll Commodities\nMain Commodities Cash\nAll Commodities Cash\nEnergy\nMetals\nGrains\nSofts\nUS Commodity ETFs USD\nUK Commodity ETFs USD\nUK Commodity ETFs GBP\nU.S. Stocks\nNYSE Stocks\nNASDAQ Stocks\nNYSE MKT Stocks\nDJI Stocks\nS&P500 Stocks\nNasdaq100 Stocks\nUS ETFs\nUK Stocks\nUK100 Stocks\nUK ETFs\nJapan Stocks\nTOPIX30 Stocks\nNikkei225 Stocks\nJP ETFs\nGerman Stocks\nDAX Stocks\nMDAX Stocks\nHong Kong Stocks\nHSI Stocks\nHK ETFs\nPolish Stocks\nWIG30 Stocks\nHungarian Stocks\n10Y Government Bonds Yields\nMajor Government Bonds Yields\nMajor Government Bonds Prices\nFinancial Futures\nSHIBOR\nWIBOR\nBUBOR\nCPI Y/Y\nPPI Y/Y\nGDP Y/Y\nRetail Sales Y/Y\nPMI Manufacturing\nIndustrial Production Y/Y\nUnemployment Rate\nWSE Futures\nWSE Futures Indices\nWSE Futures Currency\nWSE Futures Stocks\nWSE Options\nWSE Bonds\nWSE Certificates\nWSE Structured Products\nzamknij\nAutoQuote\n- system automatycznej aktualizacji\nkwotowań, wykresów oraz innych treści strony.\n·\nON - System włączony (domyślnie)\nOFF - System wyłączony\nSystem aktywny jest przez 30 minut.\nAby włączyć go ponownie\nodśwież stronę\nJeśli zauważysz problem\nzgłoś go nam\nAQ\nON\n|\nOFF\nMore On WMT.US\nSummary\n►\nChart\nChart HTML5\nHistorical data\nNews\nOperations\nUlubione\nGPW\nAkcje\nIndeksy\nAzja\nEuropa\nAmeryka\nFutures\nTowary\nObligacje\nWaluty\n€\n$\n¥\nzł\nStatystyka sesji\nMarket On-line\n4,7% na koncie oszczędnościowym do 4 mln zł\nRelated:\nCOST.US\n+0.51%\nOPEN.US\n+2.27%\nXOM.US\n+1.69%\nTSLA.US\n-0.96%\n<<\nWALMART INC\n(\nXNAS\n:WMT) |\nTicker Rank\n:\n836\n(+38)\n★\n430\n20260313210017\n20260314005945\nAfter Hours (half-spread):\n14 Mar\n0:59\n126.2750\n-0.2450\n(-0.19%)\nLast\nDate\n2026-03-13\n21:00:17\nRates of Return\n: 1 Day:\n+0.95%\n, YTD:\n+13.56%\n(▲): 2024-02-26 [Split 3:1], 2023-12-07 [Div. 0.37%], ...\nChange\nHigh/Low\n126.6850\n124.9700\n52W Change\n+42.0200\n(+49.73%)\n52W High/Low\n134.6900\n79.8100\nOpen\n125.3900\nPrev.\n125.3300\nBid\n126.2700\nx100\nAsk\n126.2800\nx300\nVolume\n15.2m\nTurnover\n1.36g\nOpenInt\nNo. Trades\n49 073\nRange:\n1d\n3d\n5d\n10d\n1m\n3m\n5m\n1y\n2y\n3y\n5y\n10y\n20y\n30y\n50y\n100y\nMax\n(from 1972)\nType:\nCandle\nBar\nLine\nP&F\nC\nH/L\n% x\n1\n2\n3\n4\n5\n6\n7\n8\n9\nScale:\nLinear\nLog\nSize:\nM\nL\nDate:\nLast Session\n2026-03-16\n2026-03-12\n2026-03-11\n2026-03-10\nRelative Strength Chart: WMT.US to\n(beta version)\nCompare with:\n(up to 8 symbols separated by a space)\nTurnover multiplier: k - thousand, m - million, g - billion\nAdd to Favorites\n[\nedit\n]\nDownload Data\nHelp:\nWhy do other sites charts do not look the same?\nEnglish\npolski\nHelp\n-\nFor webmasters\nRSS\nAdvertisement\nTerms of service\nPrivacy\nsettings\n] -\nStooq\nAndroid App\n- Earth:\nCO\nCH\nTemp.\nInfront\nprovides LSE, LSE Intl, Nasdaq, NYSE, NYSE MKT, WSE, bonds and currencies quotes.\nBarchart\nprovides commodities quotes.\nCoinAPI\nprovides cryptocurrencies quotes.\n1Forge\nprovides currencies quotes.\nmojeFundusze.pl\nprovides TFI and UFK quotes.\n© 2000-2026 Stooq\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=meta.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=meta.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=meta.us\n\nURL: https://stooq.com/q/?s=meta.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 5,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 500
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=meta.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=meta.us\n\nURL: https://stooq.com/q/?s=meta.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=amzn.us",
+          "https://stooq.com/q/?s=meta.us",
+          "https://stooq.com/q/?s=wmt.us",
+          "https://www.coingecko.com/en/coins/chainlink",
+          "https://www.coingecko.com/en/coins/solana"
+        ],
+        "stats": {
+          "trajectory_steps": 6,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "amzn.us",
+            "wmt.us",
+            "meta.us"
+          ],
+          "stooq_page_fallback_attempted": 4,
+          "stooq_page_fallback_used": 4,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": "negative_cache",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "hybrid",
+              "template_name": "hybrid_ranking",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Solana(+4.29%) > Chainlink(+3.75%) > Amazon(+2.87%) > Meta(+1.64%) > Walmart(+1.54%) | Order: ['Solana', 'Chainlink', 'Amazon', 'Meta', 'Walmart']",
+              "actual": "Solana(+4.29%) > Chainlink(+3.75%) > Amazon(+2.87%) > Meta(+1.64%) > Walmart(+1.54%) | Order: ['Solana', 'Chainlink', 'Amazon', 'Meta', 'Walmart']",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 260005,
+          "subplans": [
+            {
+              "solver_name": "HybridTemplateSolver",
+              "plugin_name": "hybrid",
+              "template_name": "hybrid_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/en/coins/solana"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=amzn.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/en/coins/chainlink"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=wmt.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=meta.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 500
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "hybrid_ranking"
+                }
+              ],
+              "stop_condition": "Stop after visiting the canonical source pages needed by the hybrid template.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://www.coingecko.com/en/coins/solana",
+                  "https://stooq.com/q/?s=amzn.us",
+                  "https://www.coingecko.com/en/coins/chainlink",
+                  "https://stooq.com/q/?s=wmt.us",
+                  "https://stooq.com/q/?s=meta.us"
+                ],
+                "domains": [
+                  "www.coingecko.com",
+                  "stooq.com",
+                  "www.coingecko.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "composite",
+                "asset_keys": [
+                  "solana",
+                  "amzn.us",
+                  "chainlink",
+                  "wmt.us",
+                  "meta.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://www.coingecko.com/"
+                ],
+                "template_hints": {
+                  "plugin": "hybrid",
+                  "shared_asset_keys": [
+                    "solana",
+                    "amzn.us",
+                    "chainlink",
+                    "wmt.us",
+                    "meta.us"
+                  ]
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://www.coingecko.com/en/coins/solana"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=amzn.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://www.coingecko.com/en/coins/chainlink"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=wmt.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=meta.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 500
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "hybrid_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "www.coingecko.com"
+            ],
+            "deduped_gotos": 5,
+            "reused_urls": [],
+            "ordered_templates": [
+              "hybrid_ranking"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 260009,
+      "seed": 8,
+      "template": "hybrid_ranking",
+      "score": 1.0,
+      "success": true,
+      "steps": 5,
+      "wall_time": 32.55912947654724,
+      "failure_reason": null,
+      "summary": {
+        "success": true,
+        "score": 1.0,
+        "trajectory_steps": 5,
+        "evidence_url_count": 4,
+        "failure_reason": null
+      },
+      "result": {
+        "success": true,
+        "final_answer": {
+          "answer1": "Chainlink(+3.75%) > JPMorgan(+1.88%) > Visa(+1.78%) > BNB(+0.93%) | Order: ['Chainlink', 'JPMorgan', 'Visa', 'BNB']"
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://www.coingecko.com/en/coins/binancecoin"
+              }
+            },
+            "observation": {
+              "url": "https://www.coingecko.com/en/coins/binancecoin",
+              "title": "BNB Price: BNB Live Price Chart, Market Cap & News Today | CoinGecko",
+              "accessibility_tree": "... (content below, use view_more direction=down to see)\n📊 Now LIVE: CEX & DEX Trading Activity Report 2026\nCoins: 18,025\nExchanges: 1,481\nMarket Cap: $2.494T 2.0%\n24h Vol: $128.142B\nDominance: \nBTC 56.5%\nETH 10.3%\n Gas: 0.238 GWEI\nLogin\nSign up\nCryptocurrencies\nExchanges\nNFT\nLearn\nProducts\nAPI\nCandy\nPortfolio\n Search\n/\nCryptocurrencies \nBNB Price\nOverview\nMarkets\nTreasuries\nNews\nSimilar Coins\nHistorical Data \nBNB\nBNB Price\n#5\n$638.05\n1.3% (24h)\n0.009059 BTC 1.1%\n$621.57\n24h Range\n$648.31\n Add to Portfolio • 846,860 added\nPrice\nMarket Cap\nLive Chart\n02:00\n05:00\n23. Mar\n11:00\n14:00\n17:00\n20:00\n23:00\n2018\n2020\n2022\n2024\n2026\n$620.00\n$625.00\n$630.00\n$635.00\n$640.00\n$645.00\n$650.00\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nCompare with:\nBTC\nETH\nNeed more data? Explore our API\n1h\t24h\t7d\t14d\t30d\t1y\n1.0%\t1.3%\t5.0%\t0.4%\t1.6%\t2.5%\nBNB Converter\nBNB\nUSD \nMarket Cap \n$87,005,864,196 \nFully Diluted Valuation \n$87,005,863,603\n24 Hour Trading Vol \n$1,616,612,179\nCirculating Supply \n136,357,517 \nTotal Supply \n136,357,516\nMax Supply \n200,000,000\nTotal Treasury Holding \n686,076 \nBuy / Sell\nWallet\nEarn Crypto\nInfo\nContract\n0xb8c...1bdd52\nWebsite\nbinance.com\nWhitepaper\nExplorers\nBscscan\nWallets\nLedger\nCommunity\nReddit\nTwitter\nSearch on\nTwitter\nSource Code\nGithub\nAPI ID\nbinancecoin\nChains\nEthereum Ecosystem\n1 more\nCategories\nSmart Contract Platform\n10 more\nBNB Historical Price\n24h Range\n$621.57 – $648.31\n7d Range\n$622.43 – $684.01\nAll-Time High\n$1,369.99 53.4%\nOct 13, 2025 (5 months)\nAll-Time Low\n$0.03982 1.6M%\nOct 19, 2017 (over 8 years)\nNow open to the community! Promote your token right here.\nAdvertise with us \nHow do you feel about BNB today?\nThe community is bearish about BNB (BNB) today.\n42%\n \n58%\nRecently Happened to BNB\nAlpha\nToday\nabout 1 hour\nXRP Briefly Flips BNB Market Cap: XRP briefly surpassed BNB as the fourth-largest crypto by market cap following a $93 billion spike. BNB Chain maintains a deeper on-chain footprint.\n1 source\nabout 4 hours\nBNB Chain Attracts Institutional Credit: BNB Chain attracts institutional on-chain private-credit flows via Ondo/Centrifuge bridges. This activity is expected to increase TVL and on-chain transactions for BNB Chain.\n1 source\nabout 5 hours\nBNB Gains Integrations with Lista DAO, XO Market: Lista DAO listed slisBNB/BNB as a lending market. XO Market added fiat deposit support for BNB, expanding liquidity and access for the token.\n1 source\nRead more\nAbout\nTokenomics\nSecurity\nFinancials\nExchange Flows\nWhat is BNB (BNB)?\n\nBNB (BNB), previously also known as Binance Coin (BNB), is a cryptocurrency coin created and issued by the cryptocurrency exchange Binance. Initially created on the Ethereum blockchain as an ERC-20 token in July 2017, BNB was migrated over to BNB Smart Chain in February 2019 and became the native coin of the Binance Chain.\n\nBNB can be used to pay for fees when trading on Binance, and usually at a discounted rate. Due to the primary utility, BNB has seen massive growth in interest throughout the years . Several rounds of token burn events have appreciated BNB price and pushed it up as one of the top-10 cryptocurrencies by market capitalization. \n\nWhat is Binance?\n\nBinance is the cryptocurrency exchange founded by Changpeng Zhao and He Yi in July 2017. Binance started with an Initial Coin Offering (ICO) and has since grown into one of the largest global cryptocurrency exchanges, both in terms of volume traded and market share by web traffic. The Binance exchange is separated into the Spot market, Futures market, as well as the decentralized exchange, Binance DEX.\n\nWhat can you use BNB for?\n\nBNB was initially created as part of the Binance exchange through its ICO. In its whitepaper, Binance states that BNB was designed to be used to pay discounted fees on the Binance platform and also function as the native token powering the Binance Chain.\n\nIn addition to the initial use cases, BNB has added other cases both on and outside of the Binance platforms. Here’s an overview of BNB use cases:\n\nReduced Trading Fees - When trading fees on Binance are paid using BNB, users are entitled to a 25% discount in fees.\n\nBinance Account Tier - Users with account balances in BNB and 30 days accumulated trading volume above certain thresholds are given VIP tiers with additional fee discounts and perks.\n\nDust Conversion - Users can convert non-tradeable amounts of various cryptocurrencies called dust in their Binance account into BNB. \n\nIEO Lottery - Binance’s Initial Exchange Offerings (IEO) are conducted using lottery allocations determined using the amount of BNB held by users. \n\nBinance Chain Native Token - Much like how Ether (ETH) is used to pay for fees on the Ethereum Blockchain, BNB is used to pay for fees on the Binance Chain. BNB is needed to trade on the Binance DEX.\n\nSpent as Cryptocurrency - In addition to being used on Binance’s platforms, BNB can also be spent for payments in various ways, such as paying for travels, credit card fees, gifts and more. The full list is available here.\n\nThere may be more ways to use BNB that have not been covered here, but generally BNB can be used like any other cryptocurrencies to pay for goods and services as long as the merchant accepts it.\n\nBNB (BNB) Burn\n\nBNB (BNB) is designed with token burn in mind to induce scarcity and drive up the value of the token. In its v1.1 whitepaper (archived copy), Binance stated that 20% of Binance’s profits will be used to purchase BNB and subsequently destroyed in every quarter. In 2019, Binance updated its whitepaper to v1.2. In the updated whitepaper, it is stated that BNB burns will now be based on its exchanges’ trading volume.\n\nSince Binance began burning BNB in Oct 2017, 10 rounds of token burns have taken place, with about 16.7 million BNB worth approximately $208 million burned up till January 2020.\n\nHolding and Storing BNB (BNB)\n\nBNB (BNB) is supported by various hardware and software wallet providers. The choice between hardware and software wallets is mostly a balancing act between convenience and security to the user. We’ll provide a quick rundown on them in this section.\n\nGenerally, hardware wallets (e.g. Ledger) are non-custodial wallets which keep private keys of a wallet offline and only the owner knows it. This is arguably the safest option for storage as the user has full ownership of the coins, but is likely the least convenient as it requires the user to operate additional hardware to spend/use the cryptocurrency. \n\nNon-custodial software wallets (e.g. Trust Wallet, Atomic Wallet) is the next option in terms of safety compared to hardware wallets, although they are likely more convenient. The private keys are also owned by the user, but since the wallet is kept on an online device (eg. the phone), there is a higher risk of losing the funds as hackers can access devices which are connected to the internet.\n\nLastly, arguably the most convenient yet risky storage method would be storing funds on custodial wallets (eg. on a centralized exchange such as Binance) as users do not own the private keys to the funds. A hack on the storage location can potentially cause users to lose their funds, much like what happened during the infamous 2014 Mt. Gox hack which recorded a massive loss of 850,000 BTC, most of which are customer funds.\n\nCheck out the full list of wallets which supports BNB on Binance’s own updated list here.\n\nAre there any BNB (BNB) Derivatives?\n\nYes, if you are looking to enter a long or short BNB position, both perpetual swaps and futures are available for BNB. Perpetual swap trading pairs are available across several platforms, including on Binance’s very own derivative exchange, Binance Futures with the BNBUSDT perpetual swap pair.\n\nCheck out the full list of derivative products or derivative exchanges listed on CoinGecko.\n\nBuilding on BNB Smart Chain? Check out our BNB Chain Data API.\n\nWhere can you buy BNB?\n\nBNB tokens can be traded on centralized crypto exchanges. The most popular exchange to buy and trade BNB is Binance, where the most active trading pair BNB/USDT has a trading volume of $150,252,358 in the last 24 hours. Other popular options include Gate and KuCoin.\n\nWhat is the daily trading volume of BNB (BNB)?\n\nThe trading volume of BNB (BNB) is $1,607,258,638 in the last 24 hours, representing a 91.10% increase from one day ago and signalling a recent rise in market activity. Check out CoinGecko’s list of highest volume cryptocurrencies.\n\nWhat is the highest and lowest price for BNB (BNB)?\n\nBNB (BNB) reached an all-time high of $1,369.99 and an all-time low of $0.03982. It’s now trading 53.42% below that peak and 1.6M% above its lowest price.\n\nWhat is the market cap of BNB (BNB)?\n\nMarket capitalization of BNB (BNB) is $87,138,908,661 and is ranked #5 on CoinGecko today. Market cap is measured by multiplying token price with the circulating supply of BNB tokens (140 Million tokens are tradable on the market today).\n\nWhat is the fully diluted valuation of BNB (BNB)?\n\nThe fully diluted valuation (FDV) of BNB (BNB) is $87,138,908,661. This is a statistical representation of the maximum market cap, assuming the maximum number of 200 Million BNB tokens are in circulation today. Depending on how the emission schedule of BNB tokens are designed, it might take multiple years before FDV is realized.\n\nHow does the price performance of BNB compare against its peers?\n\nWith a price decline of -5.00% in the last 7 days, BNB (BNB) is outperforming the global cryptocurrency market which is down -5.70%, while underperforming when compared to similar FTX Holdings cryptocurrencies which are down -2.70%.\n\nRead more\nDo you find the content above helpful?\nBNB Markets\nAffiliate disclosures\nAll\nCEX\nDEX\nSpot\n \nPerpetuals\n \nFutures\n# \tExchange \t\tPair \t Price\t Spread\t +2% Depth\t -2% Depth\t 24h Volume\t Volume %\tLast Updated \n\n1\t\nBinance\n\t\nCEX\n\t\nBNB/USDT\n$638.17\t0.01%\t$4,726,608\t$3,515,422\t$150,215,773\t9.31%\t\nRecently\n\n2\t\nBinance\n\t\nCEX\n\t\nBNB/USD1\n$638.21\t0.01%\t$192,307\t$203,906\t$98,670,072\t6.11%\t\nRecently\n\n3\t\nGate\n\t\nCEX\n\t\nBNB/USDT\n$638.56\t0.02%\t$1,044,660\t$866,593\t$12,728,684\t0.79%\t\nRecently\n\n4\t\nKuCoin\n\t\nCEX\n\t\nBNB/USDT\n$639.88\t0.01%\t$415,353\t$263,515\t$38,370,083\t2.38%\t\nRecently\n\n5\t\nMEXC\n\t\nCEX\n\t\nBNB/USDT\n$638.43\t0.01%\t$1,328,580\t$1,048,373\t$45,502,877\t2.82%\t\nRecently\n\n6\t\nOKX\n\t\nCEX\n\t\nBNB/USDT\n$638.20\t0.02%\t$583,738\t$677,892\t$11,890,994\t0.74%\t\nRecently\n\n7\t\nBybit\n\t\nCEX\n\t\nBNB/USDT\n$638.25\t0.02%\t$309,008\t$326,445\t$10,672,451\t0.66%\t\nRecently\n\n8\t\nBingX\n\t\nCEX\n\t\nBNB/USDT\n$638.36\t0.01%\t$4,152,432\t$3,257,803\t$7,298,606\t0.45%\t\nRecently\n\n9\t\nLBank\n\t\nCEX\n\t\nBNB/USDT\n$638.43\t0.01%\t$4,827,372\t$3,575,440\t$38,478,237\t2.38%\t\nRecently\n\n10\t\nGroveX\n\t\nCEX\n\t\nBNB/USDC\n$637.70\t0.01%\t$810,451\t$630,033\t$115,983,776\t7.19%\t\nRecently\nShowing 1 to 10 of 433 results\n1\n2\n3\n4\n5\n...\n44\nRows\n10\nBNB Treasuries\nStay on top of the latest BNB treasury filings. Missing a transaction? Add or update here.\n\tDate \tEntities \t BNB Balance\t Net Change\t Transaction Value (USD)\t Average Cost\n\n\n\t2025-11-18\t\n🇺🇸\nCEA Industries\nBNC.US\n\t515,054\t+96,166\t-\t-\n\n\t2025-10-07\t\n🇺🇸\nCEA Industries\nBNC.US\n\t480,000\t+61,112\t-\t-\n\n\t2025-09-10\t\n🇺🇸\nCEA Industries\nBNC.US\n\t418,888\t+30,000\t-\t-\n\n\t2025-09-02\t\n🇺🇸\nCEA Industries\nBNC.US\n\t388,888\t+38,888\t$33M\t$849\n\n\t2025-08-26\t\n🇺🇸\nCEA Industries\nBNC.US\n\t350,000\t+25,000\t-\t-\nExplore Full Treasuries \nBNB Latest News\nXRP’s $93B volume spike flips BNB—for a moment—but utility takes the win\nCrypto.news\nabout 1 hour ago\nSIREN Price Gains Another 100%, but a Hidden Concentration Risk Is Building\nBeInCrypto\nabout 3 hours ago\nBlockSec: BSC Chain BCE Token Burn Mechanism Vulnerability Exploited, Hacker Arbitrages Around $242,000\nLookonchain\nabout 7 hours ago\nBinance will suspend deposits and withdrawals for certain network-specific tokens\nLookonchain\nabout 8 hours ago\nRead more\nBNB Guides\nReports\nCEX & DEX Trading Activity Report 2026\nCoinGecko\n 3.82 (28 votes)\nMarket Coverage\nMarket Share of Centralized Crypto Exchanges, by Trading Volume\nShaun Paul Lee\n 4.21 (90 votes)\nReports\n2025 Annual Crypto Industry Report\nCoinGecko\n 4.67 (24 votes)\nReviews\nTop 8 Popular Crypto Exchanges in Singapore\nHwee Yan\n 4.56 (9 votes)\nRead more\nGlobal BNB Prices\nBNB / USD US Dollar\n$638.28\nBNB / CAD Canadian Dollar\nCA$875.87\nBNB / AUD Australian Dollar\nA$912.78\nBNB / GBP British Pound Sterling\n£476.71\nBNB / INR Indian Rupee\n₹59,531.50\nBNB / PHP Philippine Peso\n₱38,040.43\nShow More\nRelated Coins You May Like\nWhiteBIT Coin\n$54.61\n1.0%\nLEO Token\n$9.37\n1.6%\nCronos\n$0.07571\n1.7%\nOKB\n$84.78\n0.1%\nHTX DAO\n$0.051691\n1.6%\nWant your token featured here?\nPromote it now\nTrending Coins\nBackpack\n$0.2357\n47.6%\nSiren\n$2.39\n4.8%\nBitcoin\n$70,486.55\n2.5%\nBittensor\n$282.60\n4.0%\nHyperliquid\n$37.71\n1.2%\nPudgy Penguins\n$0.007018\n3.2%\nKatana\n$0.01203\n1.7%\nXRP\n$1.44\n3.4%\nLighter\n$0.9332\n8.1%\nVirtuals Protocol\n$0.6909\n3.9%\nBNB (BNB) price has increased today.\nThe price of BNB (BNB) is $638.32 today with a 24-hour trading volume of $1,617,284,588. This represents a 1.28% price increase in the last 24 hours and a -4.99% price decline in the past 7 days. With a circulating supply of 140 Million BNB, BNB is valued at a market cap of $87,042,053,207.\nCoinGecko provides a fundamental analysis of the crypto market. In addition to tracking price, volume and market capitalisation, CoinGecko tracks community growth, open-source code development, major events and on-chain metrics.\n \nResources\nCrypto News\nCrypto Treasuries\nCrypto Heatmap\nCrypto API\nSupport\nRequest Form\nAdvertising\nCandy Rewards Listing\nHelp Center\nBug Bounty\nFAQ\nAbout CoinGecko\nAbout Us\nCareers \nJoin Us\nBranding Guide\nMethodology\nDisclaimer\nTerms of Service\nPrivacy Policy\nAd Policy\nCookie Preferences\nTrust Center\nCommunity\nX/Twitter\nTelegram Chat\nTelegram News\nInstagram\nReddit\nDiscord\nFacebook\nYoutube\nTikTok\nInterested to stay up-to-date with cryptocurrencies?\nGet the latest crypto news, updates, and reports by subscribing to our free newsletter.\nSubscribe\n© 2026 CoinGecko. All Rights Reserved.\nIMPORTANT DISCLAIMER: All content provided herein our website, hyperlinked sites, associated applications, forums, blogs, social media accounts and other platforms (“Site”) is for your general information only, procured from third party sources. We make no warranties of any kind in relation to our content, including but not limited to accuracy and updatedness. No part of the content that we provide constitutes financial advice, legal advice or any other form of advice meant for your specific reliance for any purpose. Any use or reliance on our content is solely at your own risk and discretion. You should conduct your own research, review, analyse and verify our content before relying on them. Trading is a highly risky activity that can lead to major losses, please therefore consult your financial advisor before making any decision. No content on our Site is meant to be a solicitation or offer.\nThis website uses cookies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners.More information\nDo Not Sell My Personal Information\nAccept Cookies\n\n--- Page Text Content ---\nBNB Price: BNB Live Price Chart, Market Cap & News Today | CoinGecko\n📊 Now LIVE:\nCEX & DEX Trading Activity Report 2026\nCoins:\n18,025\nExchanges:\n1,481\nMarket Cap:\n$2.494T\n2.0%\n24h Vol:\n$128.142B\nDominance:\nBTC 56.5%\nETH 10.3%\nGas:\n0.238 GWEI\nFast:\n0.242 GWEI\nStandard:\nSafe:\n0.237 GWEI\nData by Etherscan\nLanguage\nEnglish\nCurrency\nUSD\nDark Mode\nMy Account\nLogin and Security\nUpgrade to Premium\nManage Subscription\nManage Communications\nFor Developers\nDeveloper's Dashboard\nFor Authors\nCreate New Post\nBuzz Dashboard\nSign Out\nGet the CoinGecko app\nScan the QR code above to track crypto prices on-the-go\nRemove Ads\nLogin\nSign up\nUse App\nGet App\nCryptocurrencies\nBy Market Cap\nCategories\nChains\nCrypto Treasuries\nRehypothecated\nPopular\nHighlights\nNew Cryptocurrencies\nGainers & Losers\nTools\nAll Coins\nCompare Coins and NFT\nConverter\nGlobal Chart\nExchanges\nCrypto Exchanges\nDecentralized Exchanges\nDerivatives\nPerp DEXs\nPrediction Markets\nAlpha\nNFT\nNFT Floor Price\nNFT Related Coins\nNFT Watchlist\nNFT Global Chart\nLearn\nLearn Crypto\nResearch Insights\nNews\nReports\nLearn & Earn\nVideos\nNewsletter\nGlossary\nProducts\nCrypto Portfolio\nCoinGecko App\nCoinGecko Premium\nFor Businesses\nAdvertising\nCrypto Widget\nOn-Chain\nGeckoTerminal\nAPI\nCrypto API\nOn-chain DEX API\nNFT API\nResources\nPricing\nDocumentation\nLearn API\nEnterprise\nAPI for Business\nCase Studies\nCandy\nMy Candies\nPortfolio\nMy Portfolio\n⭐ My Portfolio\nView more\nStart Building Your Portfolio\nBTC\nETH\nUSDT\nXRP\nBNB\nAdd Coins\nMy Coins\nMy NFTs\nCreate an account\nLog in\nEN\nSearch\n/\nClear\nTrending\nNFTs\nArticles\nTrending Search 🔥\nBackpack\nBP\n48.16%\nSelect\nSiren\nSIREN\n3.39%\nBitcoin\n2.30%\nBittensor\nTAO\n4.03%\nPudgy Penguins\nPENGU\n3.23%\nHyperliquid\nHYPE\n1.31%\nEthereum\n2.59%\nTrending NFT 💎\nLil Pudgys\n5.78%\nVeeFriends\n4.23%\nMilady Maker\nAzuki\n3.62%\nOrdinal Maxi Biz (OMB)\n3.11%\n2.98%\nBored Ape Yacht Club\n2.47%\nTrending Categories ✨\nFour.meme Ecosystem (BNB Memes)\n1.57%\nBase Native\n0.12%\nReal World Assets (RWA)\n0.59%\nWallets\n0.61%\nBinance HODLer Airdrops\n0.64%\nBinance Alpha Spotlight\n0.65%\nBP Stats\nRank\n398\nPrice\n$0.2334\n24h%\nMarket Cap\n$58,453,344\n24h Trading Volume\n$25,809,523\nLast 7 Days\nMove\nESC\nClose\nPortfolios\nAdd to New Portfolio\nTrack\non the go\nGet real-time updates via push notifications on the app.\nOpen App\nBNB Price\n$638.05\n1.3% (24h)\nBuy\nSponsored\nOverview\nInfo\nMarkets\nTreasuries\nSimilar Coins\nHistorical Data\nAdd\n#5\nHow is the price of BNB (BNB) calculated?\nThe price of BNB (BNB) is calculated in real-time by aggregating the latest data across 142 exchanges and 433 markets, using a global volume-weighted average formula. Learn more about\nhow crypto prices are calculated\non CoinGecko.\n0.009059 BTC\n1.1%\n$621.57\n24h Range\n$648.31\nAdd to Portfolio •\n846,860 added\nGet BNB Alerts within the CoinGecko app\nBNB Price Chart (BNB)\nLive Chart\nCreated with Highcharts 9.3.3\n02:00\n05:00\n23. Mar\n11:00\n14:00\n17:00\n20:00\n23:00\n2018\n2020\n2022\n2024\n2026\n$620.00\n$625.00\n$630.00\n$635.00\n$640.00\n$645.00\n$650.00\nChart by\nTradingView\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nUse log scale\nView in full screen\nDownload as PNG\nDownload as SVG\nDownload as JPEG\nDownload as PDF\nCompare with:\nNeed more data?\nExplore our API\n1h\n24h\n7d\n14d\n30d\n1y\n1.0%\n1.3%\n5.0%\n0.4%\n1.6%\n2.5%\nBNB Converter\nBNB Statistics\nMarket Cap = Current Price x Circulating Supply\nRefers to the total market value of a cryptocurrency’s circulating supply. It is similar to the stock market’s measurement of multiplying price per share by shares readily available in the market (not held & locked by insiders, governments)\nRead More\n$87,005,864,196\nMarket Cap / FDV\nThe proportion of current market capitalization compares to market capitalization when meeting max supply.\nThe closer the Mkt Cap/FDV to 1, the closer the current market capitalization to its fully diluted valuation and vice versa.\nLearn more about Mkt Cap/FDV here.\n1.0\nFully Diluted Valuation\nFully Diluted Valuation (FDV) = Current Price x Total Supply\nFully Diluted Valuation (FDV) is the theoretical market capitalization of a coin if the entirety of its supply is in circulation, based on its current market price. The FDV value is theoretical as increasing the circulating supply of a coin may impact its market price. Also depending on the tokenomics, emission schedule or lock-up period of a coin's supply, it may take a significant time before its entire supply is released into circulation.\nLearn more about FDV here.\n$87,005,863,603\n24 Hour Trading Vol\nA measure of a cryptocurrency trading volume across all tracked platforms in the last 24 hours. This is tracked on a rolling 24-hour basis with no open/closing times.\n$1,616,612,179\nCirculating Supply\nThe amount of coins that are circulating in the market and are tradeable by the public. It is comparable to looking at shares readily available in the market (not held & locked by insiders, governments).\n136,357,517\nThe circulating supply is derived from the following formula:\nTota\n\n[Page content truncated - use view_more action to see more content]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://www.coingecko.com/en/coins/chainlink"
+              }
+            },
+            "observation": {
+              "url": "https://www.coingecko.com/en/coins/chainlink",
+              "title": "Chainlink Price: LINK Live Price Chart, Market Cap & News Today | CoinGecko",
+              "accessibility_tree": "... (content below, use view_more direction=down to see)\n📊 Now LIVE: CEX & DEX Trading Activity Report 2026\nCoins: 18,050\nExchanges: 1,481\nMarket Cap: $2.441T 2.0%\n24h Vol: $70.35B\nDominance: \nBTC 56.3%\nETH 10.3%\n Gas: 0.051 GWEI\nCryptocurrencies\nExchanges\nNFT\nLearn\nProducts\nAPI\nCandy\nPortfolio\n Search\n/\nCryptocurrencies \nChainlink Price\nOverview\nMarkets\nTreasuries\nNews\nSimilar Coins\nHistorical Data \nChainlink\nLINK Price\n#18\n$8.79\n3.2%\n0.0001280 BTC 0.8%\n0.004228 ETH 0.1%\n$8.76\n24h Range\n$9.10\n Add to Portfolio • 632,079 added\nPrice\nMarket Cap\nNo data to show\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nCompare with:\nBTC\nETH\nNeed more data? Explore our API\n1h\t24h\t7d\t14d\t30d\t1y\n0.1%\t3.2%\t4.0%\t2.4%\t2.1%\t37.9%\nLINK Converter\nLINK\nUSD \nMarket Cap \n$6,225,906,899 \nFully Diluted Valuation \n$8,792,412,313\n24 Hour Trading Vol \n$320,130,537\nCirculating Supply \n708,099,970 \nTotal Supply \n1,000,000,000\nMax Supply \n1,000,000,000\nTotal Treasury Holding \n562,535 \nBuy / Sell\nWallet\nEarn Crypto\nInfo\nContract\n0x514...f986ca\nWebsite\nchain.link\nWhitepaper\nblog.chain.link\nExplorers\nEtherscan\nWallets\nLedger\nCommunity\nReddit\nTwitter\nTelegram\nInstagram\nlinkedin.com\nSearch on\nTwitter\nSource Code\nGithub\nAPI ID\nchainlink\nChains\nEthereum Ecosystem\n78 more\nCategories\nArtificial Intelligence (AI)\n18 more\nLINK Historical Price\n24h Range\n$8.76 – $9.10\n7d Range\n$8.76 – $10.00\nAll-Time High\n$52.70 83.3%\nMay 10, 2021 (almost 5 years)\nAll-Time Low\n$0.1482 5832.0%\nNov 29, 2017 (over 8 years)\nNow open to the community! Promote your token right here.\nAdvertise with us \nHow do you feel about LINK today?\nThe community is bullish about Chainlink (LINK) today.\n53%\n \n47%\nRecently Happened to Chainlink\nAlpha\nYesterday\nChainlink Payment Abstraction Fuels LINK Reserve: Chainlink's Payment Abstraction feature routes on/off-chain revenue for automatic conversion into LINK. The converted LINK feeds the Chainlink Reserve, creating a protocol-driven buy engine.\n1 source\nRead more\nAbout\nTokenomics\nSecurity\nHolders\nFinancials\nExchange Flows\nAbout Chainlink (LINK)\n\nChainlink is the industry-standard decentralized oracle network that connects smart contracts with real-world data and off-chain systems.\n\nChainlink is the market leader in bringing real-world data on-chain, and is widely considered to be one of the first decentralized oracle networks.\n\nIt securely connects any public or private blockchain with real-world data, legacy systems, and other blockchains.\n\nThe platform is being adopted by major financial institutions such as Swift and Mastercard to solve key challenges in data, liquidity, and compliance for tokenized assets.\n\nWhat Is Chainlink\n\nChainlink is a decentralized computing platform that solves the \"oracle problem.\" Blockchains cannot access data or systems in the real world on their own. Chainlink provides this connection, acting as a secure bridge between on-chain smart contracts and real-world data (technically referred to as off-chain data sources). It enables smart contracts to react to real-world events and execute based on verified, tamper-proof information.\n\nKey Differentiators\n\nProven Decentralized Architecture: The network is secured by the same high-quality, Sybil-resistant node operators that have a proven track record of securing billions of dollars across hundreds of applications.\n\nOmnichain: Chainlink is designed to work with any blockchain, allowing it to serve as a universal standard for interoperability.\n\nSelf-Service and Permissionless: Many Chainlink services are built for developers to use in a self-service manner, allowing for rapid innovation.\n\nInstitutional-Grade Solutions: Chainlink is the only platform providing a complete set of solutions for institutions, covering data, cross-chain movement, compliance, and legacy system synchronization.\n\nWhat Can You Use LINK For?\n\nThe LINK token is the native digital asset of the Chainlink network and is used to pay for its services.\n\nPay for Services: Users and developers use LINK to pay Chainlink node operators for their work, such as fetching data, performing off-chain computation, or securing cross-chain transfers.\n\nFund Subscriptions: To use services like Chainlink Functions or Automation, a user funds a subscription account with LINK, which is then billed as requests are fulfilled.\n\nIncentivize Security: Node operators stake LINK as collateral to participate in the network. This stake can be slashed (confiscated) if they provide inaccurate data, incentivizing reliable and accurate service.\"\n\nHow Does Chainlink Work?\n\nChainlink operates as a decentralized network of nodes that fetch, validate, and deliver data to smart contracts. Instead of a single source, a smart contract requests data (like a stock price), and a committee of independent Chainlink nodes retrieves that data, aggregates it to find a consensus value, and delivers that single, trustworthy answer back to the contract.\n\nThe platform has expanded to offer a suite of services that work together:\n\nData Feeds and Streams: Provide high-frequency, reliable price data for assets, including cryptocurrencies, commodities, and Real-World Assets (RWAs).\n\nCCIP (Cross-Chain Interoperability Protocol): A standard that allows applications to securely transfer tokens and send messages (data) between different public and private blockchains.\n\nChainlink Functions: A service that allows smart contracts to connect to any public API and run custom computations off-chain.\n\nAutomation: A service that automatically triggers smart contract functions based on time (like a cron job) or specific events (enabling use cases like parametric insurance or automated yield harvesting).\n\nProof of Reserve: Chainlink Proof of Reserve provides automated, tamper-proof reserve monitoring, powering stablecoins, tokenized assets, and DeFi protocols with real-time verification that assets are fully collateralized.\n\nInstitutional Adoption\n\nChainlink has established itself as critical infrastructure not just for DeFi smart contracts but also for institutional adoption of blockchain technology. Its comprehensive product suite has enabled partnerships with major traditional finance firms including Swift, Euroclear, Mastercard, UBS, ANZ, Fidelity International, and J.P. Morgan. \n\nThese products include:\n\nChainlink Runtime Environment (CRE): An orchestration platform launched in late 2025 that allows institutions to build and manage tokenized asset workflows.\n\nConfidential Compute: A privacy solution that processes sensitive institutional data off-chain, enabling the use of public blockchains without exposing private data.\n\nAutomated Compliance Engine (ACE): A service that embeds custom compliance and regulatory rules (like KYC) directly into smart contracts for tokenized assets.\n\nDataLink: An institutional-grade service for major data providers, such as FTSE Russell, to bring benchmark and index data on-chain.\n\nTeam Info and Investors\n\nChainlink was co-founded in 2017 by Sergey Nazarov (CEO of Chainlink Labs) and Steve Ellis (CTO of Chainlink Labs), who co-authored the white paper with Ari Juels. Sergey Nazarov is a serial entrepreneur in decentralized technologies, and Steve Ellis has an extensive background in software engineering.\n\nChainlink raised $32 million in its ICO on September 20, 2017, backed by investors including Limitless Crypto Investments, Nirvana Capital, Fundamental Labs, and Andreas Schwartz.\n\nWhere can you buy Chainlink?\n\nLINK tokens can be traded on centralized crypto exchanges. The most popular exchange to buy and trade Chainlink is Coinbase Exchange, where the most active trading pair LINK/USD has a trading volume of $12,444,239 in the last 24 hours. Other popular options include Gate and Bitget.\n\nWhat is the daily trading volume of Chainlink (LINK)?\n\nThe trading volume of Chainlink (LINK) is $320,275,096 in the last 24 hours, representing a 43.60% increase from one day ago and signalling a recent rise in market activity. Check out CoinGecko’s list of highest volume cryptocurrencies.\n\nWhat is the highest and lowest price for Chainlink (LINK)?\n\nChainlink (LINK) reached an all-time high of $52.70 and an all-time low of $0.1482. It’s now trading 83.32% below that peak and 5,833.21% above its lowest price.\n\nWhat is the market cap of Chainlink (LINK)?\n\nMarket capitalization of Chainlink (LINK) is $6,222,750,502 and is ranked #18 on CoinGecko today. Market cap is measured by multiplying token price with the circulating supply of LINK tokens (710 Million tokens are tradable on the market today).\n\nWhat is the fully diluted valuation of Chainlink (LINK)?\n\nThe fully diluted valuation (FDV) of Chainlink (LINK) is $8,787,954,754. This is a statistical representation of the maximum market cap, assuming the maximum number of 1 Billion LINK tokens are in circulation today. Depending on how the emission schedule of LINK tokens are designed, it might take multiple years before FDV is realized.\n\nHow does the price performance of Chainlink compare against its peers?\n\nWith a price decline of -4.00% in the last 7 days, Chainlink (LINK) is outperforming the global cryptocurrency market which is down -4.50%, while underperforming when compared to similar GMCI Index cryptocurrencies which are down -2.80%.\n\nHow to add Chainlink (LINK) to MetaMask?\n\nAdding Chainlink (LINK) to MetaMask allows you to view your token holdings, trade on decentralized exchanges, and more. To add them, you’ll need to import LINK as a token. You can copy LINK’s contract address (0x514910771af9ca656af840dff83e8264ecf986ca) and import it manually, or if you've installed MetaMask's chrome extension, add LINK to MetaMask with one click on CoinGecko.\n\nAdd LINK to MetaMask.\n\nRead more\nDo you find the content above helpful?\nChainlink Markets\nAffiliate disclosures\nAll\nCEX\nDEX\nSpot\n \nPerpetuals\n \nFutures\n# \tExchange \t\tPair \t Price\t Spread\t +2% Depth\t -2% Depth\t 24h Volume\t Volume %\tLast Updated \n\n1\t\nCoinbase Exchange\n\t\nCEX\n\t\nLINK/USD\n$8.79\t0.01%\t$522,698\t$776,693\t$12,459,700\t3.89%\t\nRecently\n\n2\t\nGate\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$1,327,078\t$978,927\t$3,626,560\t1.13%\t\nRecently\n\n3\t\nBitget\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$1,078,609\t$920,294\t$4,777,612\t1.49%\t\nRecently\n\n4\t\nOKX\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$442,002\t$389,625\t$5,719,003\t1.79%\t\nRecently\n\n5\t\nKuCoin\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$119,634\t$235,304\t$19,922,043\t6.22%\t\nRecently\n\n6\t\nMEXC\n\t\nCEX\n\t\nLINK/USDT\n$8.78\t0.02%\t$1,479,780\t$1,613,718\t$15,432,652\t4.82%\t\nRecently\n\n7\t\nHTX\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.01%\t$92,905\t$146,762\t$7,567,775\t2.36%\t\nRecently\n\n8\t\nBinance\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.11%\t$1,501,245\t$1,514,343\t$25,158,119\t7.86%\t\nRecently\n\n9\t\nKraken\n\t\nCEX\n\t\nLINK/USD\n$8.79\t0.03%\t$724,258\t$765,012\t$1,010,770\t0.32%\t\nRecently\n\n10\t\nDigiFinex\n\t\nCEX\n\t\nLINK/USDT\n$8.79\t0.02%\t$1,817,927\t$2,151,849\t$3,522,319\t1.1%\t\nRecently\nShowing 1 to 10 of 448 results\n1\n2\n3\n4\n5\n...\n45\nRows\n10\nChainlink Treasuries\nStay on top of the latest LINK treasury filings. Missing a transaction? Add or update here.\n\tDate \tEntities \t LINK Balance\t Net Change\t Transaction Value (USD)\t Average Cost\n\n\n\t2025-10-16\t\n🇺🇸\nCaliber\nCWD.US\n\t562,535\t+94,903\t$2M\t$21\n\n\t2025-09-25\t\n🇺🇸\nCaliber\nCWD.US\n\t467,632\t+183,421\t$4M\t$22\n\n\t2025-09-18\t\n🇺🇸\nCaliber\nCWD.US\n\t284,211\t+278,011\t$6.5M\t$23\n\n\t2025-09-09\t\n🇺🇸\nCaliber\nCWD.US\n\t6,200\t+6,200\t-\t-\nExplore Full Treasuries \nChainlink Latest News\nEurope’s Largest Asset Manager Just Chose Chainlink, But LINK Still Can’t Break $10\nBeInCrypto\n2 days ago\nChainlink Bears Take Control, But $9.55 Flip Could Change Everything\nNewsBTC\n3 days ago\nEurope’s largest asset manager Amundi debuts $100 million tokenized fund on Ethereum, Stellar\nThe Block\n3 days ago\nPolygon’s Next Step in Tokenization: Making Assets Work Across Markets\nBeInCrypto\n3 days ago\nRead more\nChainlink Guides\nGuides\nWhat Is Chainlink CCIP? Cross-Chain Protocol Explained\nJoel Agbo\n 4.55 (11 votes)\nAnalysis\n10 Projects Account for 92% of Token Buyback Spend in 2025\nYuqian Lim\n 4.77 (13 votes)\nSponsored Content\nSecond Altseason Phase Is Live — Are You Still Watching?\nCoinGecko\n 4.27 (11 votes)\nSponsored Content\nTop 5 Altcoins FBS Thinks Are Set to Explode in 2025\nCoinGecko\n 4.26 (34 votes)\nRead more\nGlobal Chainlink Prices\nLINK / USD US Dollar\n$8.79\nLINK / CAD Canadian Dollar\nCA$12.07\nLINK / AUD Australian Dollar\nA$12.48\nLINK / GBP British Pound Sterling\n£6.59\nLINK / INR Indian Rupee\n₹826.54\nLINK / PHP Philippine Peso\n₱528.84\nShow More\nRelated Coins You May Like\nUSDC\n$1\n0.0%\nPayPal USD\n$0.9998\n0.0%\nSpiko EU T-Bills Money Market Fund\n$1.22\n0.0%\nStarknet\n$0.03615\n8.6%\nSpiko US T-Bills Money Market Fund\n$1.08\n0.0%\nWant your token featured here?\nPromote it now\nTrending Coins\nSiren\n$2.29\n145.7%\nResolv USR\n$0.3347\n66.5%\nBitcoin\n$68,684.11\n2.5%\nBittensor\n$270.97\n0.8%\nSolana\n$87.39\n2.6%\nPudgy Penguins\n$0.006794\n4.0%\nFluid\n$1.94\n17.4%\nResolv\n$0.05496\n8.9%\nTether Gold\n$4,475.72\n0.4%\nMonad\n$0.02132\n2.7%\nChainlink (LINK) price has declined today.\nThe price of Chainlink (LINK) is $8.79 today with a 24-hour trading volume of $320,142,016. This represents a -3.18% price decline in the last 24 hours and a -3.98% price decline in the past 7 days. With a circulating supply of 710 Million LINK, Chainlink is valued at a market cap of $6,223,459,761.\nCoinGecko provides a fundamental analysis of the crypto market. In addition to tracking price, volume and market capitalisation, CoinGecko tracks community growth, open-source code development, major events and on-chain metrics.\n \nResources\nCrypto News\nCrypto Treasuries\nCrypto Heatmap\nCrypto API\nSupport\nRequest Form\nAdvertising\nCandy Rewards Listing\nHelp Center\nBug Bounty\nFAQ\nAbout CoinGecko\nAbout Us\nCareers \nJoin Us\nBranding Guide\nMethodology\nDisclaimer\nTerms of Service\nPrivacy Policy\nAd Policy\nCookie Preferences\nTrust Center\nCommunity\nX/Twitter\nTelegram Chat\nTelegram News\nInstagram\nReddit\nDiscord\nFacebook\nYoutube\nTikTok\nInterested to stay up-to-date with cryptocurrencies?\nGet the latest crypto news, updates, and reports by subscribing to our free newsletter.\nSubscribe\n© 2026 CoinGecko. All Rights Reserved.\nIMPORTANT DISCLAIMER: All content provided herein our website, hyperlinked sites, associated applications, forums, blogs, social media accounts and other platforms (“Site”) is for your general information only, procured from third party sources. We make no warranties of any kind in relation to our content, including but not limited to accuracy and updatedness. No part of the content that we provide constitutes financial advice, legal advice or any other form of advice meant for your specific reliance for any purpose. Any use or reliance on our content is solely at your own risk and discretion. You should conduct your own research, review, analyse and verify our content before relying on them. Trading is a highly risky activity that can lead to major losses, please therefore consult your financial advisor before making any decision. No content on our Site is meant to be a solicitation or offer.\nThis website uses cookies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners.More information\nDo Not Sell My Personal Information\nAccept Cookies\n\n--- Page Text Content ---\nChainlink Price: LINK Live Price Chart, Market Cap & News Today | CoinGecko\n📊 Now LIVE:\nCEX & DEX Trading Activity Report 2026\nCoins:\n18,050\nExchanges:\n1,481\nMarket Cap:\n$2.441T\n2.0%\n24h Vol:\n$70.35B\nDominance:\nBTC 56.3%\nETH 10.3%\nGas:\n0.051 GWEI\nFast:\nStandard:\nSafe:\nData by Etherscan\nLanguage\nEnglish\nCurrency\nUSD\nDark Mode\nMy Account\nLogin and Security\nUpgrade to Premium\nManage Subscription\nManage Communications\nFor Developers\nDeveloper's Dashboard\nFor Authors\nCreate New Post\nBuzz Dashboard\nSign Out\nGet the CoinGecko app\nScan the QR code above to track crypto prices on-the-go\nRemove Ads\nLogin\nSign up\nUse App\nGet App\nCryptocurrencies\nBy Market Cap\nCategories\nChains\nCrypto Treasuries\nRehypothecated\nPopular\nHighlights\nNew Cryptocurrencies\nGainers & Losers\nTools\nAll Coins\nCompare Coins and NFT\nConverter\nGlobal Chart\nExchanges\nCrypto Exchanges\nDecentralized Exchanges\nDerivatives\nPerp DEXs\nPrediction Markets\nAlpha\nNFT\nNFT Floor Price\nNFT Related Coins\nNFT Watchlist\nNFT Global Chart\nLearn\nLearn Crypto\nResearch Insights\nNews\nReports\nLearn & Earn\nVideos\nNewsletter\nGlossary\nProducts\nCrypto Portfolio\nCoinGecko App\nCoinGecko Premium\nFor Businesses\nAdvertising\nCrypto Widget\nOn-Chain\nGeckoTerminal\nAPI\nCrypto API\nOn-chain DEX API\nNFT API\nResources\nPricing\nDocumentation\nLearn API\nEnterprise\nAPI for Business\nCase Studies\nCandy\nMy Candies\nPortfolio\nMy Portfolio\n⭐ My Portfolio\nView more\nMy Coins\nMy NFTs\nCreate an account\nLog in\nEN\nSearch\n/\nClear\nTrending\nNFTs\nArticles\nTrending Search 🔥\nSiren\nSIREN\n144.34%\nSelect\nResolv USR\nUSR\n65.80%\nBittensor\nTAO\n0.82%\nBitcoin\nBTC\n2.42%\nSolana\nSOL\n2.54%\nPudgy Penguins\nPENGU\n3.90%\nMonad\nMON\n2.64%\nTrending NFT 💎\nOrdinal Maxi Biz (OMB)\n3.11%\nBitcoin Shrooms\n1.60%\nCryptoPunks\n0.09%\nMutant Ape Yacht Club\n0.79%\n1.86%\nOtherdeed for Otherside\n2.43%\nBored Ape Yacht Club\n2.44%\nTrending Categories ✨\nAI Framework\n0.33%\nAI Agents\n0.29%\nBinance HODLer Airdrops\n0.05%\nProof of Stake (PoS)\nDecentralized Finance (DeFi)\n0.01%\nSolana Meme\nSIREN Stats\nRank\n49\nPrice\n$2.27\n24h%\nMarket Cap\n$1,663,523,468\n24h Trading Volume\n$72,802,210\nLast 7 Days\nMove\nESC\nClose\nPortfolios\nAdd to New Portfolio\nTrack\non the go\nGet real-time updates via push notifications on the app.\nOpen App\nChainlink Price\nLINK\n$8.79\n3.2%\nBuy\nSponsored\nOverview\nInfo\nMarkets\nTreasuries\nSimilar Coins\nHistorical Data\nAdd\nChainlink\nLINK Price\n#18\nHow is the price of Chainlink (LINK) calculated?\nThe price of Chainlink (LINK) is calculated in real-time by aggregating the latest data across 215 exchanges and 448 markets, using a global volume-weighted average formula. Learn more about\nhow crypto prices are calculated\non CoinGecko.\n0.0001280 BTC\n0.8%\n0.004228 ETH\n0.1%\n$8.76\n24h Range\n$9.10\nAdd to Portfolio •\n632,079 added\nGet LINK Alerts within the CoinGecko app\nChainlink Price Chart (LINK)\nLive Chart\nCreated with Highcharts 9.3.3\nNo data to show\nChart by\nTradingView\n24H\n7D\n1M\n3M\nYTD\n1Y\nMax\nUse log scale\nView in full screen\nDownload as PNG\nDownload as SVG\nDownload as JPEG\nDownload as PDF\nCompare with:\nETH\nNeed more data?\nExplore our API\n1h\n24h\n7d\n14d\n30d\n1y\n4.0%\n2.4%\n2.1%\n37.9%\nLINK Converter\nChainlink Statistics\nMarket Cap = Current Price x Circulating Supply\nRefers to the total market value of a cryptocurrency’s circulating supply. It is similar to the stock market’s measurement of multiplying price per share by shares readily available in the market (not held & locked by insiders, governments)\nRead More\n$6,225,906,899\nMarket Cap / FDV\nThe proportion of current market capitalization compares to market capitalization when meeting max supply.\nThe closer the Mkt Cap/FDV to 1, the closer the current market capitalization to its fully diluted valuation and vice versa.\nLearn more about Mkt Cap/FDV here.\n0.71\nFully Diluted Valuation\nFully Diluted Valuation (FDV) = Current Price x Total Supply\nFully Diluted Valuation (FDV) is the theoretical market capitalization of a coin if the entirety of its supply is in circulation, based on its current market price. The FDV value is theoretical as increasing the circulating supply of a coin may impact its market price. Also depending on the tokenomics, emission schedule or lock-up period of a coin's supply, it may take a significant time before its entire supply is released into circulation.\nLearn more about FDV here.\n$8,792,412,313\n24 Hour Trading Vol\nA measure of a cryptocurrency trading volume across all tracked platforms in the last 24 hours. This is tracked on a rolling 24-hour basis with no open/closing times.\n$320,130,537\nCirculating Supply\nThe amount of coins that are circulating in the market and are tradeable by the public. It is comparable to looking at shares readily available in the market (not held & locked by insiders, governments).\n708,099,970\nhttps://supply.chain.link/supply\nEst. Circulating Supply\nTotal Supply\nThe amount of coins that have already been created, minus an\n\n[Page content truncated - use view_more action to see more content]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 2,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=jpm.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=jpm.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=jpm.us\n\nURL: https://stooq.com/q/?s=jpm.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 3,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=v.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=v.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=v.us\n\nURL: https://stooq.com/q/?s=v.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 4,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 500
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=v.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=v.us\n\nURL: https://stooq.com/q/?s=v.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=jpm.us",
+          "https://stooq.com/q/?s=v.us",
+          "https://www.coingecko.com/en/coins/binancecoin",
+          "https://www.coingecko.com/en/coins/chainlink"
+        ],
+        "stats": {
+          "trajectory_steps": 5,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [
+            "jpm.us",
+            "v.us"
+          ],
+          "stooq_page_fallback_attempted": 3,
+          "stooq_page_fallback_used": 3,
+          "stooq_page_fallback_failed": 0,
+          "stooq_last_failure_type": null,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 1.0,
+          "success": true,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "hybrid",
+              "template_name": "hybrid_ranking",
+              "score": 1.0,
+              "is_correct": true,
+              "expected": "Chainlink(+3.75%) > JPMorgan(+1.88%) > Visa(+1.78%) > BNB(+0.93%) | Order: ['Chainlink', 'JPMorgan', 'Visa', 'BNB']",
+              "actual": "Chainlink(+3.75%) > JPMorgan(+1.88%) > Visa(+1.78%) > BNB(+0.93%) | Order: ['Chainlink', 'JPMorgan', 'Visa', 'BNB']",
+              "details": "Oracle exact-match fallback"
+            }
+          ],
+          "failure_reason": null,
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 260009,
+          "subplans": [
+            {
+              "solver_name": "HybridTemplateSolver",
+              "plugin_name": "hybrid",
+              "template_name": "hybrid_ranking",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/en/coins/binancecoin"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/en/coins/chainlink"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=jpm.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=v.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 500
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "hybrid_ranking"
+                }
+              ],
+              "stop_condition": "Stop after visiting the canonical source pages needed by the hybrid template.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://www.coingecko.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for hybrid_ranking.",
+                  "subtask_template": "hybrid_ranking"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://www.coingecko.com/en/coins/binancecoin",
+                  "https://www.coingecko.com/en/coins/chainlink",
+                  "https://stooq.com/q/?s=jpm.us",
+                  "https://stooq.com/q/?s=v.us"
+                ],
+                "domains": [
+                  "www.coingecko.com",
+                  "www.coingecko.com",
+                  "stooq.com",
+                  "stooq.com"
+                ],
+                "page_kind": "composite",
+                "asset_keys": [
+                  "binancecoin",
+                  "chainlink",
+                  "jpm.us",
+                  "v.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://www.coingecko.com/"
+                ],
+                "template_hints": {
+                  "plugin": "hybrid",
+                  "shared_asset_keys": [
+                    "binancecoin",
+                    "chainlink",
+                    "jpm.us",
+                    "v.us"
+                  ]
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://www.coingecko.com/en/coins/binancecoin"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://www.coingecko.com/en/coins/chainlink"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=jpm.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=v.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for hybrid_ranking.",
+              "subtask_template": "hybrid_ranking"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 500
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "hybrid_ranking"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "www.coingecko.com"
+            ],
+            "deduped_gotos": 4,
+            "reused_urls": [],
+            "ordered_templates": [
+              "hybrid_ranking"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "template": "stooq_price",
+  "count": 3,
+  "strict_success_rate": 0.0,
+  "average_score": 0.0,
+  "avg_steps": 2.0,
+  "avg_wall_time": 25.671727021535236,
+  "failure_taxonomy": {
+    "stooq_api_data_missing": 3
+  },
+  "rows": [
+    {
+      "task_id": 1,
+      "seed": 0,
+      "template": "stooq_price",
+      "score": 0.0,
+      "success": false,
+      "steps": 2,
+      "wall_time": 46.30692219734192,
+      "failure_reason": "stooq_api_data_missing",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 2,
+        "evidence_url_count": 1,
+        "failure_reason": "stooq_api_data_missing"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=jpm.us"
+              }
+            },
+            "observation": {
+              "url": "about:blank",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=jpm.us\n\nURL: https://stooq.com/q/?s=jpm.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=jpm.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=jpm.us\n\nURL: https://stooq.com/q/?s=jpm.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=jpm.us"
+        ],
+        "stats": {
+          "trajectory_steps": 2,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "jpm.us"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_used": 0,
+          "stooq_last_failure_type": "request_error",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": "stooq_api_data_missing",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_price",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 1,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_price",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=jpm.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_price.",
+                  "subtask_template": "stooq_price"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_price"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=jpm.us"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_price.",
+                  "subtask_template": "stooq_price"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=jpm.us"
+                ],
+                "domains": [
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "jpm.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/q/?s=jpm.us"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "jpm.us"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=jpm.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_price.",
+              "subtask_template": "stooq_price"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_price"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_price"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 5,
+      "seed": 4,
+      "template": "stooq_price",
+      "score": 0.0,
+      "success": false,
+      "steps": 2,
+      "wall_time": 15.11250638961792,
+      "failure_reason": "stooq_api_data_missing",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 2,
+        "evidence_url_count": 1,
+        "failure_reason": "stooq_api_data_missing"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=^cac"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%5Ecac",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=^cac\n\nURL: https://stooq.com/q/?s=%5Ecac\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=%5Ecac",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=^cac\n\nURL: https://stooq.com/q/?s=%5Ecac\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=%5Ecac"
+        ],
+        "stats": {
+          "trajectory_steps": 2,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "^cac"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_used": 0,
+          "stooq_last_failure_type": "negative_cache",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": "stooq_api_data_missing",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_price",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 5,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_price",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=^cac"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_price.",
+                  "subtask_template": "stooq_price"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_price"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=^cac"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_price.",
+                  "subtask_template": "stooq_price"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=^cac"
+                ],
+                "domains": [
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "^cac"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/q/?s=^cac"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "^cac"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=^cac"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_price.",
+              "subtask_template": "stooq_price"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_price"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_price"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "task_id": 9,
+      "seed": 8,
+      "template": "stooq_price",
+      "score": 0.0,
+      "success": false,
+      "steps": 2,
+      "wall_time": 15.595752477645874,
+      "failure_reason": "stooq_api_data_missing",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 2,
+        "evidence_url_count": 1,
+        "failure_reason": "stooq_api_data_missing"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=intc.us"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=intc.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=intc.us\n\nURL: https://stooq.com/q/?s=intc.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=intc.us",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=intc.us\n\nURL: https://stooq.com/q/?s=intc.us\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=intc.us"
+        ],
+        "stats": {
+          "trajectory_steps": 2,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "intc.us"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "stooq_collected_symbols": [],
+          "stooq_page_fallback_used": 0,
+          "stooq_last_failure_type": "negative_cache",
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": "stooq_api_data_missing",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_price",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 9,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_price",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=intc.us"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_price.",
+                  "subtask_template": "stooq_price"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_price"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=intc.us"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_price.",
+                  "subtask_template": "stooq_price"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=intc.us"
+                ],
+                "domains": [
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "intc.us"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/q/?s=intc.us"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "intc.us"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=intc.us"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_price.",
+              "subtask_template": "stooq_price"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_price"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_price"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

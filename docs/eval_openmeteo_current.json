@@ -1,0 +1,161 @@
+{
+  "template": "openmeteo_current",
+  "count": 1,
+  "strict_success_rate": 0.0,
+  "average_score": 0.0,
+  "avg_steps": 1.0,
+  "avg_wall_time": 10.735748767852783,
+  "failure_taxonomy": {
+    "teacher_validation_failed": 1
+  },
+  "rows": [
+    {
+      "task_id": 107000001,
+      "seed": 0,
+      "template": "openmeteo_current",
+      "score": 0.0,
+      "success": false,
+      "steps": 1,
+      "wall_time": 10.735748767852783,
+      "failure_reason": "teacher_validation_failed",
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 1,
+        "evidence_url_count": 1,
+        "failure_reason": "teacher_validation_failed"
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+              }
+            },
+            "observation": {
+              "url": "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset",
+              "title": "🌦️ Docs | Open-Meteo.com",
+              "accessibility_tree": "{\n    \"latitude\": 52.52,\n    \"longitude\": 13.419,\n    \"elevation\": 44.812,\n    \"generationtime_ms\": 2.2119,\n    \"utc_offset_seconds\": 0,\n    \"timezone\": \"Europe/Berlin\",\n    \"timezone_abbreviation\": \"CEST\",\n    \"hourly\": {\n        \"time\": [\"2022-07-01T00:00\", \"2022-07-01T01:00\", \"2022-07-01T02:00\", ...],\n        \"temperature_2m\": [13, 12.7, 12.7, 12.5, 12.5, 12.8, 13, 12.9, 13.3, ...]\n    },\n    \"hourly_units\": {\n        \"temperature_2m\": \"°C\"\n    }\n}\n{\n    \"error\": true, \n    \"reason\": \"Cannot initialize WeatherVariable from invalid String value\n\t    tempeture_2m for key hourly\" \n}\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+        ],
+        "stats": {
+          "trajectory_steps": 1
+        },
+        "failure_reason": "teacher_validation_failed",
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "openmeteo",
+              "template_name": "openmeteo_current",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Use LLM validation"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 107000001,
+          "subplans": [
+            {
+              "solver_name": "OpenMeteoTemplateSolver",
+              "plugin_name": "openmeteo",
+              "template_name": "openmeteo_current",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for openmeteo_current.",
+                  "subtask_template": "openmeteo_current"
+                }
+              ],
+              "stop_condition": "Stop after visiting the docs URLs whose coordinates map to the required weather data.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://open-meteo.com/en/docs"
+                    }
+                  },
+                  "reason": "Fallback URL for openmeteo_current.",
+                  "subtask_template": "openmeteo_current"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+                ],
+                "domains": [
+                  "open-meteo.com"
+                ],
+                "page_kind": "api_docs",
+                "asset_keys": [
+                  "-13.83,-171.76"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://open-meteo.com/en/docs"
+                ],
+                "template_hints": {
+                  "plugin": "openmeteo"
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://open-meteo.com/en/docs?latitude=-13.83&longitude=-171.76#latitude=-13.83&longitude=-171.76&current=temperature_2m,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+                }
+              },
+              "reason": "Visit canonical teacher URL for openmeteo_current.",
+              "subtask_template": "openmeteo_current"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "open-meteo.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "openmeteo_current"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

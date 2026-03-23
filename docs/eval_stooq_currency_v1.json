@@ -1,0 +1,219 @@
+{
+  "template": "stooq_currency",
+  "count": 1,
+  "strict_success_rate": 0.0,
+  "average_score": 0.0,
+  "avg_steps": 2.0,
+  "avg_wall_time": 54.20973777770996,
+  "failure_taxonomy": {
+    "success": 1
+  },
+  "rows": [
+    {
+      "task_id": 40001,
+      "seed": 0,
+      "template": "stooq_currency",
+      "score": 0.0,
+      "success": false,
+      "steps": 2,
+      "wall_time": 54.20973777770996,
+      "failure_reason": null,
+      "summary": {
+        "success": false,
+        "score": 0.0,
+        "trajectory_steps": 2,
+        "evidence_url_count": 1,
+        "failure_reason": null
+      },
+      "result": {
+        "success": false,
+        "final_answer": {
+          "answer1": ""
+        },
+        "trajectory": [
+          {
+            "step_num": 0,
+            "action": {
+              "action_type": "goto",
+              "params": {
+                "url": "https://stooq.com/q/?s=eurusd"
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=eurusd",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=eurusd\n\nURL: https://stooq.com/q/?s=eurusd\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          },
+          {
+            "step_num": 1,
+            "action": {
+              "action_type": "wait",
+              "params": {
+                "ms": 250
+              }
+            },
+            "observation": {
+              "url": "https://stooq.com/q/?s=eurusd",
+              "title": "",
+              "accessibility_tree": "Page unavailable\n\nAPI data fetch failed (GT will be invalid): Stooq API returned no data for symbol=eurusd\n\nURL: https://stooq.com/q/?s=eurusd\n\nThis page could not be prefetched. You may retry or navigate elsewhere.\n\n[Page content complete - no need to scroll]",
+              "raw": {
+                "raw_type": "BrowserObservation"
+              }
+            },
+            "action_result": "Success",
+            "raw_response": null
+          }
+        ],
+        "evidence_urls": [
+          "https://stooq.com/q/?s=eurusd"
+        ],
+        "stats": {
+          "trajectory_steps": 2,
+          "openmeteo_required_coord_keys": [],
+          "arxiv_required_categories": [],
+          "hackernews_required_story_count": 0,
+          "stooq_expected_symbols": [
+            "eurusd"
+          ],
+          "stooq_prefetch_timeout": false,
+          "stooq_retry_count": 0,
+          "stooq_retry_succeeded": false,
+          "openmeteo_collected_keys": [],
+          "arxiv_collected_categories": [],
+          "hackernews_collected_categories": [],
+          "runtime_failure_taxonomy": [],
+          "hackernews_collected_story_count": 0
+        },
+        "failure_reason": null,
+        "validation_summary": {
+          "score": 0.0,
+          "success": false,
+          "answer_details": [
+            {
+              "answer_tag": "answer1",
+              "plugin_name": "stooq",
+              "template_name": "stooq_currency",
+              "score": 0.0,
+              "is_correct": false,
+              "expected": null,
+              "actual": "",
+              "details": "Ground truth unavailable"
+            }
+          ],
+          "failure_reason": "teacher_validation_failed",
+          "metadata": {
+            "num_subtasks": 1
+          }
+        },
+        "plan": {
+          "task_id": 40001,
+          "subplans": [
+            {
+              "solver_name": "StooqTemplateSolver",
+              "plugin_name": "stooq",
+              "template_name": "stooq_currency",
+              "actions": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/q/?s=eurusd"
+                    }
+                  },
+                  "reason": "Visit canonical teacher URL for stooq_currency.",
+                  "subtask_template": "stooq_currency"
+                },
+                {
+                  "action": {
+                    "action_type": "wait",
+                    "params": {
+                      "ms": 250
+                    }
+                  },
+                  "reason": "Allow the page state and GT collector to settle.",
+                  "subtask_template": "stooq_currency"
+                }
+              ],
+              "stop_condition": "Stop after collecting the required Stooq quote pages and let validator synthesize the answer.",
+              "fallback": [
+                {
+                  "action": {
+                    "action_type": "goto",
+                    "params": {
+                      "url": "https://stooq.com/"
+                    }
+                  },
+                  "reason": "Fallback URL for stooq_currency.",
+                  "subtask_template": "stooq_currency"
+                }
+              ],
+              "metadata": {
+                "urls": [
+                  "https://stooq.com/q/?s=eurusd"
+                ],
+                "domains": [
+                  "stooq.com"
+                ],
+                "page_kind": "detail",
+                "asset_keys": [
+                  "eurusd"
+                ],
+                "can_reuse": true,
+                "fallback_urls": [
+                  "https://stooq.com/"
+                ],
+                "template_hints": {
+                  "plugin": "stooq",
+                  "expected_symbols": [
+                    "eurusd"
+                  ],
+                  "stooq_retry_prefetch_timeout": true,
+                  "evidence_completion": "All required Stooq quote URLs should yield collected asset data."
+                }
+              }
+            }
+          ],
+          "actions": [
+            {
+              "action": {
+                "action_type": "goto",
+                "params": {
+                  "url": "https://stooq.com/q/?s=eurusd"
+                }
+              },
+              "reason": "Visit canonical teacher URL for stooq_currency.",
+              "subtask_template": "stooq_currency"
+            },
+            {
+              "action": {
+                "action_type": "wait",
+                "params": {
+                  "ms": 250
+                }
+              },
+              "reason": "Allow the page state and GT collector to settle.",
+              "subtask_template": "stooq_currency"
+            }
+          ],
+          "metadata": {
+            "planner": "domain_aware_v1",
+            "domains": [
+              "stooq.com"
+            ],
+            "deduped_gotos": 1,
+            "reused_urls": [],
+            "ordered_templates": [
+              "stooq_currency"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
