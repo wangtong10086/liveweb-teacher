@@ -30,6 +30,31 @@ class TaskRegistryBridge:
         self._task_manager = TaskManager(get_all_plugins())
 
     @property
+    def task_manager(self):
+        return self._task_manager
+
+    def _resolve_task_config(self, task_id: int, seed: Optional[int] = None) -> dict[str, Any]:
+        config = self._task_registry.parse_task_id(task_id)
+        return {
+            "variation_seed": config["variation_seed"] if seed is None else seed,
+            "templates": list(config["templates"]),
+            "num_tasks": int(config["num_tasks"]),
+        }
+
+    async def build_arena_task(
+        self,
+        task_id: int,
+        seed: Optional[int] = None,
+    ):
+        """Resolve task_id into the native liveweb-arena CompositeTask."""
+        task_config = self._resolve_task_config(task_id, seed=seed)
+        return await self._task_manager.generate_composite_task(
+            seed=task_config["variation_seed"],
+            num_subtasks=task_config["num_tasks"],
+            templates=task_config["templates"],
+        )
+
+    @property
     def registry_version(self) -> str:
         return self.config.task_registry_version
 
@@ -49,16 +74,10 @@ class TaskRegistryBridge:
         seed: Optional[int] = None,
     ) -> TeacherTaskSpec:
         """Resolve `task_id` into an environment-agnostic task spec."""
-        config = self._task_registry.parse_task_id(task_id)
-        variation_seed = config["variation_seed"] if seed is None else seed
-        templates = list(config["templates"])
-        num_tasks = int(config["num_tasks"])
-
-        composite = await self._task_manager.generate_composite_task(
-            seed=variation_seed,
-            num_subtasks=num_tasks,
-            templates=templates,
-        )
+        task_config = self._resolve_task_config(task_id, seed=seed)
+        variation_seed = int(task_config["variation_seed"])
+        templates = list(task_config["templates"])
+        composite = await self.build_arena_task(task_id, seed=variation_seed)
 
         subtasks: List[TeacherSubTaskSpec] = []
         required_domains: set[str] = set()

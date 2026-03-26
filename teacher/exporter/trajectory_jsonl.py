@@ -7,10 +7,12 @@ from pathlib import Path
 
 from teacher.core.config import TeacherConfig
 from teacher.core.types import SolveResult, TeacherTaskSpec
+from teacher.exporter.compaction import compact_teacher_result
 
 
 def trajectory_record(task: TeacherTaskSpec, result: SolveResult, config: TeacherConfig | None = None) -> dict:
     cfg = config or TeacherConfig()
+    result = compact_teacher_result(task, result)
     return {
         "task_id": task.task_id,
         "seed": task.seed,
@@ -18,6 +20,7 @@ def trajectory_record(task: TeacherTaskSpec, result: SolveResult, config: Teache
         "num_subtasks": task.num_subtasks,
         "success": result.success,
         "score": None if result.validation_summary is None else result.validation_summary.score,
+        "final_answer": dict(result.final_answer),
         "trajectory_steps": len(result.trajectory),
         "evidence_urls": list(result.evidence_urls),
         "failure_reason": result.failure_reason,

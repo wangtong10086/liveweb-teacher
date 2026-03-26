@@ -7,6 +7,7 @@ from pathlib import Path
 
 from teacher.core.config import TeacherConfig
 from teacher.core.types import SolveResult, TeacherTaskSpec
+from teacher.exporter.compaction import compact_teacher_result
 from teacher.exporter.sft_jsonl import is_online_export_allowed
 
 
@@ -26,7 +27,7 @@ def export_correction_jsonl(
         "task_id": task.task_id,
         "templates": task.templates,
         "bad_result": bad_result.to_dict(),
-        "teacher_result": teacher_result.to_dict(),
+        "teacher_result": compact_teacher_result(task, teacher_result).to_dict(),
         "teacher_source": cfg.teacher_source,
         "solver_version": cfg.solver_version,
     }

@@ -9,9 +9,10 @@ import logging
 import os
 import re
 from html import unescape
+from pathlib import Path
 from urllib.parse import unquote, urlparse
 from urllib.request import Request, urlopen
-from typing import Optional
+from typing import Any, Optional
 
 from teacher.bridge._imports import ensure_arena_on_path
 from teacher.core.config import TeacherConfig
@@ -44,6 +45,16 @@ class LiveWebArenaAdapter:
         self.episode_id: Optional[str] = None
         self._task_spec: Optional[TeacherTaskSpec] = None
         self._runtime_stats: dict[str, object] = {}
+        self._strict_cache_only: bool = False
+        self._strict_cache_manager: Any = None
+
+    def _arena_protocol_step_prompt(self, episode, arena_trajectory: list) -> str:
+        return episode.policy.build_step_prompt(
+            episode.last_observation,
+            arena_trajectory,
+            episode.current_step + 1,
+            episode.max_steps,
+        )
 
     @staticmethod
     def _ensure_subtask_template_property(subtask_cls: type, get_template) -> None:
@@ -89,12 +100,46 @@ class LiveWebArenaAdapter:
         return summarize_observation(episode.last_observation)
 
     async def close(self) -> None:
+        await self.reset_episode_only()
+        await self.actor.shutdown()
+
+    async def reset_episode_only(self) -> None:
         if self.episode_id is not None:
             await self.actor.stop(self.episode_id)
             self.episode_id = None
-        await self.actor.shutdown()
+        self._task_spec = None
+        self._strict_cache_only = False
+        self._strict_cache_manager = None
 
-    async def execute_browser_action(self, browser_action: BrowserAction) -> TrajectoryEvent:
+    @staticmethod
+    def _cached_page_complete(cache_manager, url: str) -> bool:
+        if cache_manager is None:
+            return False
+        cached = cache_manager.get_cached(url)
+        return bool(cached is not None and cached.is_complete())
+
+    def prepare_task(
+        self,
+        task_spec: TeacherTaskSpec,
+        composite_plan: CompositePlan,
+        *,
+        strict_cache_only: bool = False,
+        cache_manager: Any = None,
+    ) -> dict[str, Any]:
+        self._task_spec = task_spec
+        self._strict_cache_only = strict_cache_only
+        self._strict_cache_manager = cache_manager
+        return {
+            "task_id": task_spec.task_id,
+            "planned_urls": [
+                str(action.action.params.get("url", "")).strip()
+                for action in composite_plan.actions
+                if action.action.action_type == "goto" and str(action.action.params.get("url", "")).strip()
+            ],
+            "strict_cache_only": strict_cache_only,
+        }
+
+    async def execute_browser_action(self, browser_action: BrowserAction, *, prompt: str | None = None) -> TrajectoryEvent:
         if self.episode_id is None:
             raise RuntimeAdapterError("No active episode")
         episode = self.actor._episodes[self.episode_id]  # noqa: SLF001
@@ -121,6 +166,7 @@ class LiveWebArenaAdapter:
             action=browser_action,
             observation=summarize_observation(new_obs),
             action_result=action_result,
+            prompt=prompt,
             raw_response=None,
         )
 
@@ -312,6 +358,53 @@ class LiveWebArenaAdapter:
                 return
             if not plugin.needs_api_data(obs.url):
                 return
+            if self._strict_cache_only:
+                normalized = None
+                try:
+                    ensure_arena_on_path(self.config)
+                    from liveweb_arena.core.cache import normalize_url
+
+                    normalized = normalize_url(obs.url)
+                except Exception:
+                    normalized = obs.url
+                cached_page = episode.cached_pages.get(normalized) if normalized is not None else None
+                cached_api_data = None if cached_page is None else getattr(cached_page, "api_data", None)
+                if cached_api_data:
+                    await episode.gt_collector.on_page_visit(
+                        obs.url,
+                        getattr(obs, "accessibility_tree", "") or "",
+                        api_data=cached_api_data,
+                    )
+                    collected = getattr(episode.gt_collector, "_collected_api_data", None)
+                    if isinstance(collected, dict):
+                        plugin_name = getattr(plugin, "name", "")
+                        if plugin_name == "openmeteo":
+                            coord_key = str(cached_api_data.get("_location_key", "")).strip()
+                            if coord_key:
+                                collected[f"openmeteo:{coord_key}"] = dict(cached_api_data)
+                                keys = self._runtime_stats.setdefault("openmeteo_collected_keys", [])
+                                if isinstance(keys, list) and coord_key not in keys:
+                                    keys.append(coord_key)
+                        elif plugin_name == "arxiv":
+                            category = str(cached_api_data.get("category") or self._extract_arxiv_category(obs.url)).strip()
+                            if category:
+                                collected[f"arxiv:{category}"] = dict(cached_api_data)
+                                keys = self._runtime_stats.setdefault("arxiv_collected_categories", [])
+                                if isinstance(keys, list) and category not in keys:
+                                    keys.append(category)
+                        elif plugin_name == "hackernews":
+                            category = cached_api_data.get("category")
+                            if category:
+                                keys = self._runtime_stats.setdefault("hackernews_collected_categories", [])
+                                if isinstance(keys, list) and category not in keys:
+                                    keys.append(category)
+                        elif plugin_name == "stooq" or self._is_stooq_url(obs.url):
+                            symbol = str(cached_api_data.get("symbol", "")).strip().lower()
+                            if symbol:
+                                keys = self._runtime_stats.setdefault("stooq_collected_symbols", [])
+                                if isinstance(keys, list) and symbol not in keys:
+                                    keys.append(symbol)
+                    return
             if self._is_stooq_url(obs.url) and self._is_stooq_api_failure_observation(obs):
                 if await self._try_stooq_page_fallback(episode, obs):
                     return
@@ -363,8 +456,8 @@ class LiveWebArenaAdapter:
                     return
             logger.warning("Best-effort GT supplementation failed for %s: %s", getattr(obs, "url", None), exc)
 
-    async def _execute_with_guards(self, planned) -> TrajectoryEvent:
-        event = await self.execute_browser_action(planned.action)
+    async def _execute_with_guards(self, planned, *, prompt: str | None = None) -> TrajectoryEvent:
+        event = await self.execute_browser_action(planned.action, prompt=prompt)
         if (
             planned.action.action_type == "goto"
             and "stooq" in ((event.observation.url or planned.action.params.get("url", "")).lower())
@@ -374,7 +467,7 @@ class LiveWebArenaAdapter:
             self._record_runtime_failure("stooq_prefetch_timeout")
             self._runtime_stats["stooq_retry_count"] = int(self._runtime_stats.get("stooq_retry_count", 0)) + 1
             retry_action = BrowserAction("goto", {"url": planned.action.params.get("url", "")})
-            retry_event = await self.execute_browser_action(retry_action)
+            retry_event = await self.execute_browser_action(retry_action, prompt=prompt)
             if not self._is_stooq_prefetch_timeout(retry_event.observation):
                 self._runtime_stats["stooq_retry_succeeded"] = True
                 return retry_event
@@ -468,19 +561,67 @@ class LiveWebArenaAdapter:
         return await bridge.validate(self._task_spec, solve_result, gt_collector=episode.gt_collector)
 
     async def execute_plan(self, task_spec: TeacherTaskSpec, composite_plan: CompositePlan) -> SolveResult:
+        return await self.execute_prepared_task(task_spec, composite_plan)
+
+    async def execute_prepared_task(
+        self,
+        task_spec: TeacherTaskSpec,
+        composite_plan: CompositePlan,
+        *,
+        strict_cache_only: bool = False,
+        cache_manager: Any = None,
+    ) -> SolveResult:
+        await self.reset_episode_only()
+        self.prepare_task(
+            task_spec,
+            composite_plan,
+            strict_cache_only=strict_cache_only,
+            cache_manager=cache_manager,
+        )
         await self.reset(task_spec)
         trajectory: list[TrajectoryEvent] = []
         evidence_urls: list[str] = []
         try:
             expected = self._collect_expected_metadata(composite_plan)
+            episode = self.actor._episodes[self.episode_id]  # noqa: SLF001
+            arena_trajectory: list = []
             for planned in composite_plan.actions:
-                event = await self._execute_with_guards(planned)
+                if (
+                    self._strict_cache_only
+                    and planned.action.action_type == "goto"
+                    and not self._cached_page_complete(self._strict_cache_manager, str(planned.action.params.get("url", "")))
+                ):
+                    return SolveResult(
+                        success=False,
+                        final_answer={},
+                        trajectory=trajectory,
+                        evidence_urls=sorted(set(evidence_urls)),
+                        stats={
+                            "trajectory_steps": len(trajectory),
+                            "cache_miss_reclassified": True,
+                            "arena_system_prompt": episode.system_prompt,
+                            "prompt_serialization_mode": "arena_protocol",
+                            **expected,
+                            **self._runtime_stats,
+                        },
+                        failure_reason="cache_miss_reclassified",
+                        validation_summary=None,
+                        plan=composite_plan,
+                    )
+                prompt = self._arena_protocol_step_prompt(episode, arena_trajectory)
+                event = await self._execute_with_guards(planned, prompt=prompt)
                 trajectory.append(event)
                 if event.observation.url and event.observation.url != "about:blank":
                     evidence_urls.append(event.observation.url)
+                arena_trajectory.append(
+                    self._trajectory_event_to_arena_step(
+                        event,
+                        prompt=prompt,
+                    )
+                )
             final_answer = await self.build_oracle_answers()
-            episode = self.actor._episodes[self.episode_id]  # noqa: SLF001
             self._runtime_stats["hackernews_collected_story_count"] = self._collected_story_count(episode.gt_collector)
+            gt_collected_api_keys = sorted(getattr(episode.gt_collector, "get_collected_api_data", lambda: {})().keys())
             result = SolveResult(
                 success=False,
                 final_answer=final_answer,
@@ -488,6 +629,9 @@ class LiveWebArenaAdapter:
                 evidence_urls=sorted(set(evidence_urls)),
                 stats={
                     "trajectory_steps": len(trajectory),
+                    "arena_system_prompt": episode.system_prompt,
+                    "prompt_serialization_mode": "arena_protocol",
+                    "gt_collected_api_keys": gt_collected_api_keys,
                     **expected,
                     **self._runtime_stats,
                 },
@@ -500,4 +644,29 @@ class LiveWebArenaAdapter:
                 result.failure_reason = self._classify_failure(result, expected)
             return result
         finally:
-            await self.close()
+            await self.reset_episode_only()
+
+    def _trajectory_event_to_arena_step(self, event: TrajectoryEvent, *, prompt: str | None = None):
+        from liveweb_arena.core.models import BrowserAction as ArenaBrowserAction
+        from liveweb_arena.core.models import BrowserObservation as ArenaBrowserObservation
+        from liveweb_arena.core.models import TrajectoryStep as ArenaTrajectoryStep
+
+        observation = ArenaBrowserObservation(
+            url=event.observation.url,
+            title=event.observation.title,
+            accessibility_tree=event.observation.accessibility_tree,
+        )
+        action = None
+        if event.action is not None:
+            action = ArenaBrowserAction(
+                action_type=event.action.action_type,
+                params=dict(event.action.params),
+            )
+        return ArenaTrajectoryStep(
+            step_num=event.step_num,
+            observation=observation,
+            action=action,
+            action_result=event.action_result,
+            prompt=prompt,
+            raw_response=event.raw_response,
+        )
